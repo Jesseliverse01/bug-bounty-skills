@@ -1,0 +1,2 @@
+# Subdomain permutation pipeline (subperm.sh)
+scripts/subperm.sh <tld> [extra-domain] with BUNDLE_DIR=env for target-specific words from JS bundles. altdns (venv) permutations with built-in resolver (-r -d 1.1.1.1), httpx liveness. dnsgen for combo perms; shuffledns installed but needs massdns (failed to build — clone-block). Smoke OK 2026-12-25 on bexc.io: 1123 words from 320 chunks -> perms -> api.bexc.io confirmed live. Lesson: filter CSS-class noise from word extraction.
