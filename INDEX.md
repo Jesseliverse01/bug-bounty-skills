@@ -4,111 +4,111 @@ Auto-generated: one line per skill. Browse before digging into folders.
 
 ## agentic-bug-hunter (26)
 
-- `agentic-bug-hunter/agentic-app-audit` — Black-box security audit of a DEPLOYED AI agent (not the MCP server behind it) — tool-call hijacking
-- `agentic-bug-hunter/argus` — Argus — the all-seeing scanner suite. Six automated scanners for high-value web + LLM bug classes — 
-- `agentic-bug-hunter/bb-methodology` — Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost abo
-- `agentic-bug-hunter/bug-bounty` — Complete bug bounty workflow — recon, pre-hunt learning, vulnerability hunting (IDOR, SSRF, XSS, aut
-- `agentic-bug-hunter/bug-chaining` — >
-- `agentic-bug-hunter/bugcrowd-reporting` — "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback 
-- `agentic-bug-hunter/cicd-security` — CI/CD pipeline security hunting — GitHub Actions workflow injection, secret exfiltration, self-hoste
-- `agentic-bug-hunter/client-reverse` — 'Client-side request-signing and anti-bot token reversal for bug bounty — when a request carries a s
-- `agentic-bug-hunter/cloud-pentest` — Post-access cloud exploitation for AWS, GCP, and Azure — what to do AFTER you obtain credentials or 
-- `agentic-bug-hunter/credential-attack` — Password spray methodology for bug bounty — when to do it vs web-vuln hunting, the wordlist-gen + br
-- `agentic-bug-hunter/graphql-audit` — GraphQL security hunting — introspection abuse, field suggestion enumeration (clairvoyance), batchin
-- `agentic-bug-hunter/johnwick` — Use when the user says "run johnwick" / "/johnwick", hands you a bug-bounty target or scope and want
-- `agentic-bug-hunter/jsmax` — High-impact JavaScript analysis and exploitation engine. Use when you have a list of JS URLs and nee
-- `agentic-bug-hunter/llm-redteam` — LLM application red-teaming — prompt injection (direct + indirect), jailbreak, system-prompt leak, d
-- `agentic-bug-hunter/mcp-server-audit` — Security audit of Model Context Protocol (MCP) servers — tool poisoning, prompt injection via tool d
-- `agentic-bug-hunter/meme-coin-audit` — Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP
-- `agentic-bug-hunter/mobile-pentest` — 'Mobile app pentest for bug bounty (Android APK + iOS IPA) — runtime-first workflow: install app, pr
-- `agentic-bug-hunter/omni-killchain` — >
-- `agentic-bug-hunter/overview` — "AwareXone Agentic-Bug-Hunter skills — full bug bounty hunting workflow (Web2 + Web3): recon, vuln c
-- `agentic-bug-hunter/pii-hunter` — >
-- `agentic-bug-hunter/report-writing` — Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelin
-- `agentic-bug-hunter/security-arsenal` — Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditi
-- `agentic-bug-hunter/triage-validation` — Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission g
-- `agentic-bug-hunter/web2-recon` — Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery
-- `agentic-bug-hunter/web2-vuln-classes` — Complete reference for 26 web2 bug classes with root causes, detection patterns, bypass tables, expl
-- `agentic-bug-hunter/web3-audit` — Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete p
+- `agentic-bug-hunter/agentic-app-audit` — Black-box security audit of a DEPLOYED AI agent (not the MCP server behind it) — tool-call hijacking, cross-session memory poisoning, confus
+- `agentic-bug-hunter/argus` — Argus — the all-seeing scanner suite. Six automated scanners for high-value web + LLM bug classes — CORS misconfiguration (origin reflection
+- `agentic-bug-hunter/bb-methodology` — Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator 
+- `agentic-bug-hunter/bug-bounty` — Complete bug bounty workflow — recon, pre-hunt learning, vulnerability hunting (IDOR, SSRF, XSS, auth bypass, CSRF, race conditions, SQLi, X
+- `agentic-bug-hunter/bug-chaining` — Standalone bug chaining skill — synthesized from omni-killchain, omni-references/chaining-impact, triage-validation, apex-hunter, web2-vuln-
+- `agentic-bug-hunter/bugcrowd-reporting` — Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manu
+- `agentic-bug-hunter/cicd-security` — CI/CD pipeline security hunting — GitHub Actions workflow injection, secret exfiltration, self-hosted runner poisoning, dependency confusion
+- `agentic-bug-hunter/client-reverse` — Client-side request-signing and anti-bot token reversal for bug bounty — when a request carries a sign/sig/hmac/token/nonce/timestamp/X-Sens
+- `agentic-bug-hunter/cloud-pentest` — Post-access cloud exploitation for AWS, GCP, and Azure — what to do AFTER you obtain credentials or reach a metadata endpoint. Covers IAM en
+- `agentic-bug-hunter/credential-attack` — Password spray methodology for bug bounty — when to do it vs web-vuln hunting, the wordlist-gen + breach-check + osint-employees + spray pip
+- `agentic-bug-hunter/graphql-audit` — GraphQL security hunting — introspection abuse, field suggestion enumeration (clairvoyance), batching DoS, IDOR via aliasing, auth bypass, i
+- `agentic-bug-hunter/johnwick` — Use when the user says "run johnwick" / "/johnwick", hands you a bug-bounty target or scope and wants the full manual+recon+automated hunt r
+- `agentic-bug-hunter/jsmax` — High-impact JavaScript analysis and exploitation engine. Use when you have a list of JS URLs and need to extract secrets, endpoints, JWTs, M
+- `agentic-bug-hunter/llm-redteam` — LLM application red-teaming — prompt injection (direct + indirect), jailbreak, system-prompt leak, data exfiltration, guardrail bypass, mult
+- `agentic-bug-hunter/mcp-server-audit` — Security audit of Model Context Protocol (MCP) servers — tool poisoning, prompt injection via tool descriptions and results, unscoped/over-p
+- `agentic-bug-hunter/meme-coin-audit` — Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis
+- `agentic-bug-hunter/mobile-pentest` — Mobile app pentest for bug bounty (Android APK + iOS IPA) — runtime-first workflow: install app, proxy through Burp/mitmproxy, drive the UI,
+- `agentic-bug-hunter/omni-killchain` — Elite end-to-end offensive bug-bounty hunting orchestrator. ALWAYS activate for: full-scope recon, killchain, bug hunting strategy, target t
+- `agentic-bug-hunter/overview` — AwareXone Agentic-Bug-Hunter skills — full bug bounty hunting workflow (Web2 + Web3): recon, vuln classes, bug chaining, triage/validation, 
+- `agentic-bug-hunter/pii-hunter` — Elite PII (Personally Identifiable Information) leak hunting skill for authorized bug bounty and pentests. ALWAYS activate for: mass PII exp
+- `agentic-bug-hunter/report-writing` — Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scori
+- `agentic-bug-hunter/security-arsenal` — Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table. Use when 
+- `agentic-bug-hunter/triage-validation` — Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionall
+- `agentic-bug-hunter/web2-recon` — Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, wa
+- `agentic-bug-hunter/web2-vuln-classes` — Complete reference for 26 web2 bug classes with root causes, detection patterns, bypass tables, exploit techniques, and real paid examples. 
+- `agentic-bug-hunter/web3-audit` — Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentr
 
 ## anthropic-cybersecurity (818)
 
-- `anthropic-cybersecurity/abusing-dpapi-for-credential-access` — Extract and decrypt Windows DPAPI-protected secrets (Credential Manager, browser logins/cookies, Wi-
-- `anthropic-cybersecurity/abusing-shadow-credentials-for-privesc` — Take over Active Directory accounts by writing attacker-controlled public keys to msDS-KeyCredential
-- `anthropic-cybersecurity/achieving-cmmc-level-2-compliance` — >-
-- `anthropic-cybersecurity/acquiring-disk-image-with-dd-and-dcfldd` — Create forensically sound bit-for-bit disk images with dd or dcfldd on a Linux forensic workstation,
+- `anthropic-cybersecurity/abusing-dpapi-for-credential-access` — Extract and decrypt Windows DPAPI-protected secrets (Credential Manager, browser logins/cookies, Wi-Fi credentials, KeePass keys) online or 
+- `anthropic-cybersecurity/abusing-shadow-credentials-for-privesc` — Take over Active Directory accounts by writing attacker-controlled public keys to msDS-KeyCredentialLink (Shadow Credentials) with pyWhisker
+- `anthropic-cybersecurity/achieving-cmmc-level-2-compliance` — Prepare a defense-contractor environment for CMMC Level 2 certification: scope CUI and FCI, implement the 110 NIST SP 800-171 Rev 2 security
+- `anthropic-cybersecurity/acquiring-disk-image-with-dd-and-dcfldd` — Create forensically sound bit-for-bit disk images with dd or dcfldd on a Linux forensic workstation, preserving evidence integrity through h
 - `anthropic-cybersecurity/analyzing-active-directory-acl-abuse` — Detect dangerous ACL misconfigurations in Active Directory using ldap3
-- `anthropic-cybersecurity/analyzing-android-malware-with-apktool` — Perform static analysis of Android APK malware using apktool for resource decompilation, jadx for Ja
-- `anthropic-cybersecurity/analyzing-api-gateway-access-logs` — 'Parses API Gateway access logs (AWS API Gateway, Kong, Nginx) to detect
-- `anthropic-cybersecurity/analyzing-apt-group-with-mitre-navigator` — Query ATT&CK data with attackcti, mitreattack-python, and stix2, then build MITRE ATT&CK Navigator l
-- `anthropic-cybersecurity/analyzing-azure-activity-logs-for-threats` — 'Queries Azure Monitor activity logs and sign-in logs via azure-monitor-query
-- `anthropic-cybersecurity/analyzing-bootkit-and-rootkit-samples` — 'Analyzes bootkit and advanced rootkit malware infecting the Master
-- `anthropic-cybersecurity/analyzing-browser-forensics-with-hindsight` — Parse Chromium-based browser databases with Hindsight to extract and correlate browsing history, dow
-- `anthropic-cybersecurity/analyzing-campaign-attribution-evidence` — Systematically evaluate cyber-campaign evidence to attribute an operation to a threat actor, using t
+- `anthropic-cybersecurity/analyzing-android-malware-with-apktool` — Perform static analysis of Android APK malware using apktool for resource decompilation, jadx for Java source recovery, and androguard for m
+- `anthropic-cybersecurity/analyzing-api-gateway-access-logs` — Parses API Gateway access logs (AWS API Gateway, Kong, Nginx) to detect
+- `anthropic-cybersecurity/analyzing-apt-group-with-mitre-navigator` — Query ATT&CK data with attackcti, mitreattack-python, and stix2, then build MITRE ATT&CK Navigator layers and multi-layer heatmap overlays m
+- `anthropic-cybersecurity/analyzing-azure-activity-logs-for-threats` — Queries Azure Monitor activity logs and sign-in logs via azure-monitor-query
+- `anthropic-cybersecurity/analyzing-bootkit-and-rootkit-samples` — Analyzes bootkit and advanced rootkit malware infecting the Master
+- `anthropic-cybersecurity/analyzing-browser-forensics-with-hindsight` — Parse Chromium-based browser databases with Hindsight to extract and correlate browsing history, downloads, cookies, cached content, autofil
+- `anthropic-cybersecurity/analyzing-campaign-attribution-evidence` — Systematically evaluate cyber-campaign evidence to attribute an operation to a threat actor, using the Diamond Model and Analysis of Competi
 - `anthropic-cybersecurity/analyzing-certificate-transparency-for-phishing` — Monitor Certificate Transparency logs using crt.sh and Certstream to
-- `anthropic-cybersecurity/analyzing-cloud-storage-access-patterns` — Detect abnormal access in AWS S3, GCS, and Azure Blob Storage by analyzing CloudTrail Data Events, G
+- `anthropic-cybersecurity/analyzing-cloud-storage-access-patterns` — Detect abnormal access in AWS S3, GCS, and Azure Blob Storage by analyzing CloudTrail Data Events, GCS audit logs, and Azure Storage Analyti
 - `anthropic-cybersecurity/analyzing-cobalt-strike-beacon-configuration` — Extract and analyze Cobalt Strike beacon configuration from PE files
-- `anthropic-cybersecurity/analyzing-cobaltstrike-malleable-c2-profiles` — Parse and analyze Cobalt Strike Malleable C2 profiles with dissect.cobaltstrike (profiles and beacon
-- `anthropic-cybersecurity/analyzing-command-and-control-communication` — 'Analyzes malware C2 communication over HTTP, HTTPS, DNS, and custom
-- `anthropic-cybersecurity/analyzing-cyber-kill-chain` — 'Analyzes intrusion activity against the Lockheed Martin Cyber Kill Chain
-- `anthropic-cybersecurity/analyzing-disk-image-with-autopsy` — Perform comprehensive forensic analysis of raw (dd), E01, or AFF disk images with Autopsy and The Sl
-- `anthropic-cybersecurity/analyzing-dns-logs-for-exfiltration` — 'Analyzes DNS query logs to detect data exfiltration via DNS tunneling,
+- `anthropic-cybersecurity/analyzing-cobaltstrike-malleable-c2-profiles` — Parse and analyze Cobalt Strike Malleable C2 profiles with dissect.cobaltstrike (profiles and beacon-payload configs) and pyMalleableC2 (AST
+- `anthropic-cybersecurity/analyzing-command-and-control-communication` — Analyzes malware C2 communication over HTTP, HTTPS, DNS, and custom
+- `anthropic-cybersecurity/analyzing-cyber-kill-chain` — Analyzes intrusion activity against the Lockheed Martin Cyber Kill Chain
+- `anthropic-cybersecurity/analyzing-disk-image-with-autopsy` — Perform comprehensive forensic analysis of raw (dd), E01, or AFF disk images with Autopsy and The Sleuth Kit, recovering deleted files, exam
+- `anthropic-cybersecurity/analyzing-dns-logs-for-exfiltration` — Analyzes DNS query logs to detect data exfiltration via DNS tunneling,
 - `anthropic-cybersecurity/analyzing-docker-container-forensics` — Investigate compromised Docker containers by analyzing images, layers,
 - `anthropic-cybersecurity/analyzing-email-headers-for-phishing-investigation` — Parse and analyze email headers (Received chain, Return-Path, Message-ID)
 - `anthropic-cybersecurity/analyzing-ethereum-smart-contract-vulnerabilities` — Perform static and symbolic analysis of Solidity smart contracts using
 - `anthropic-cybersecurity/analyzing-golang-malware-with-ghidra` — Reverse engineer Go-compiled malware in Ghidra by parsing Go buildinfo
 - `anthropic-cybersecurity/analyzing-heap-spray-exploitation` — Detect and analyze heap spray attacks in memory dumps using Volatility3
-- `anthropic-cybersecurity/analyzing-indicators-of-compromise` — 'Analyzes indicators of compromise (IOCs) including IP addresses, domains,
-- `anthropic-cybersecurity/analyzing-ios-app-security-with-objection` — >-
-- `anthropic-cybersecurity/analyzing-kubernetes-audit-logs` — >-
-- `anthropic-cybersecurity/analyzing-linux-audit-logs-for-intrusion` — 'Uses the Linux Audit framework (auditd) with ausearch and aureport utilities
-- `anthropic-cybersecurity/analyzing-linux-elf-malware` — 'Analyze malicious Linux ELF binaries — botnets, cryptominers, ransomware,
+- `anthropic-cybersecurity/analyzing-indicators-of-compromise` — Analyzes indicators of compromise (IOCs) including IP addresses, domains,
+- `anthropic-cybersecurity/analyzing-ios-app-security-with-objection` — Runtime iOS app security testing with Objection (Frida): inspect keychain and filesystem data, explore app internals at runtime, and validat
+- `anthropic-cybersecurity/analyzing-kubernetes-audit-logs` — Parses Kubernetes API server audit logs (JSON lines) to detect exec-into-pod, secret access, RBAC modifications, privileged pod creation, an
+- `anthropic-cybersecurity/analyzing-linux-audit-logs-for-intrusion` — Uses the Linux Audit framework (auditd) with ausearch and aureport utilities
+- `anthropic-cybersecurity/analyzing-linux-elf-malware` — Analyze malicious Linux ELF binaries — botnets, cryptominers, ransomware,
 - `anthropic-cybersecurity/analyzing-linux-kernel-rootkits` — Detect kernel-level rootkits in Linux memory dumps using Volatility3
 - `anthropic-cybersecurity/analyzing-linux-system-artifacts` — Examine Linux system artifacts (auth logs, cron/systemd persistence,
 - `anthropic-cybersecurity/analyzing-lnk-file-and-jump-list-artifacts` — Analyze Windows LNK shortcut files and Jump List artifacts with LECmd,
-- `anthropic-cybersecurity/analyzing-macro-malware-in-office-documents` — 'Analyzes malicious VBA macros embedded in Microsoft Office documents
+- `anthropic-cybersecurity/analyzing-macro-malware-in-office-documents` — Analyzes malicious VBA macros embedded in Microsoft Office documents
 - `anthropic-cybersecurity/analyzing-malicious-pdf-with-peepdf` — Perform static analysis of malicious PDF documents using peepdf, pdfid,
 - `anthropic-cybersecurity/analyzing-malicious-url-with-urlscan` — URLScan.io is a free service for scanning and analyzing suspicious URLs.
-- `anthropic-cybersecurity/analyzing-malware-behavior-with-cuckoo-sandbox` — 'Detonate malware samples in Cuckoo Sandbox to observe runtime behavior
+- `anthropic-cybersecurity/analyzing-malware-behavior-with-cuckoo-sandbox` — Detonate malware samples in Cuckoo Sandbox to observe runtime behavior
 - `anthropic-cybersecurity/analyzing-malware-family-relationships-with-malpedia` — Query the Malpedia API to look up malware family aliases and naming
 - `anthropic-cybersecurity/analyzing-malware-persistence-with-autoruns` — Use Sysinternals Autoruns to systematically enumerate and analyze malware
 - `anthropic-cybersecurity/analyzing-malware-sandbox-evasion-techniques` — Detect sandbox and VM evasion techniques in malware samples by analyzing
-- `anthropic-cybersecurity/analyzing-memory-dumps-with-volatility` — 'Analyzes RAM memory dumps from compromised systems using the Volatility framework to identify malic
-- `anthropic-cybersecurity/analyzing-memory-forensics-with-lime-and-volatility` — 'Performs Linux memory acquisition using LiME (Linux Memory Extractor)
+- `anthropic-cybersecurity/analyzing-memory-dumps-with-volatility` — Analyzes RAM memory dumps from compromised systems using the Volatility framework to identify malicious processes,
+- `anthropic-cybersecurity/analyzing-memory-forensics-with-lime-and-volatility` — Performs Linux memory acquisition using LiME (Linux Memory Extractor)
 - `anthropic-cybersecurity/analyzing-mft-for-deleted-file-recovery` — Analyze the NTFS Master File Table ($MFT) with MFTECmd, analyzeMFT,
 - `anthropic-cybersecurity/analyzing-network-covert-channels-in-malware` — Detect and analyze covert communication channels used by malware, including
 - `anthropic-cybersecurity/analyzing-network-flow-data-with-netflow` — Parse NetFlow v9 and IPFIX records to detect volumetric anomalies, port
-- `anthropic-cybersecurity/analyzing-network-packets-with-scapy` — Use Scapy to craft, send, sniff, and dissect TCP/UDP/ICMP/DNS packets, analyze pcap files, implement
-- `anthropic-cybersecurity/analyzing-network-traffic-for-incidents` — 'Analyzes network traffic captures and flow data to identify adversary activity during security inci
-- `anthropic-cybersecurity/analyzing-network-traffic-of-malware` — 'Analyzes network traffic generated by malware during sandbox execution
-- `anthropic-cybersecurity/analyzing-network-traffic-with-wireshark` — 'Captures and analyzes network packet data using Wireshark and tshark
+- `anthropic-cybersecurity/analyzing-network-packets-with-scapy` — Use Scapy to craft, send, sniff, and dissect TCP/UDP/ICMP/DNS packets, analyze pcap files, implement SYN scans, and detect anomalous traffic
+- `anthropic-cybersecurity/analyzing-network-traffic-for-incidents` — Analyzes network traffic captures and flow data to identify adversary activity during security incidents, including
+- `anthropic-cybersecurity/analyzing-network-traffic-of-malware` — Analyzes network traffic generated by malware during sandbox execution
+- `anthropic-cybersecurity/analyzing-network-traffic-with-wireshark` — Captures and analyzes network packet data using Wireshark and tshark
 - `anthropic-cybersecurity/analyzing-office365-audit-logs-for-compromise` — Parse Office 365 Unified Audit Logs via Microsoft Graph API to detect
-- `anthropic-cybersecurity/analyzing-outlook-pst-for-email-forensics` — Parse Microsoft Outlook PST and OST files using libpff and pst-utils to extract message content, hea
-- `anthropic-cybersecurity/analyzing-packed-malware-with-upx-unpacker` — 'Identifies and unpacks UPX-packed malware samples, including binaries with modified UPX magic bytes
-- `anthropic-cybersecurity/analyzing-pdf-malware-with-pdfid` — 'Analyzes malicious PDF files using PDFiD, pdf-parser, and peepdf to
-- `anthropic-cybersecurity/analyzing-persistence-mechanisms-in-linux` — Scan Linux systems for persistence mechanisms including crontab/systemd entries, LD_PRELOAD injectio
-- `anthropic-cybersecurity/analyzing-powershell-empire-artifacts` — Detect PowerShell Empire post-exploitation framework artifacts in Windows Script Block Logging (Even
+- `anthropic-cybersecurity/analyzing-outlook-pst-for-email-forensics` — Parse Microsoft Outlook PST and OST files using libpff and pst-utils to extract message content, headers, attachments, deleted items, and MA
+- `anthropic-cybersecurity/analyzing-packed-malware-with-upx-unpacker` — Identifies and unpacks UPX-packed malware samples, including binaries with modified UPX magic bytes or headers that block automated decompre
+- `anthropic-cybersecurity/analyzing-pdf-malware-with-pdfid` — Analyzes malicious PDF files using PDFiD, pdf-parser, and peepdf to
+- `anthropic-cybersecurity/analyzing-persistence-mechanisms-in-linux` — Scan Linux systems for persistence mechanisms including crontab/systemd entries, LD_PRELOAD injection, shell profile modifications (.bashrc,
+- `anthropic-cybersecurity/analyzing-powershell-empire-artifacts` — Detect PowerShell Empire post-exploitation framework artifacts in Windows Script Block Logging (Event ID 4104) and Module Logging (Event ID 
 - `anthropic-cybersecurity/analyzing-powershell-script-block-logging` — Parse Windows PowerShell Script Block Logs (Event ID 4104) from EVTX
-- `anthropic-cybersecurity/analyzing-prefetch-files-for-execution-history` — Parse Windows Prefetch files (versions 17, 23, 26, 30) with tools like PECmd, WinPrefetchView, or py
-- `anthropic-cybersecurity/analyzing-ransomware-encryption-mechanisms` — 'Analyzes encryption algorithms, key management, and file encryption
-- `anthropic-cybersecurity/analyzing-ransomware-leak-site-intelligence` — Safely monitor ransomware group Tor-hosted data leak sites (DLS) to collect and extract structured v
-- `anthropic-cybersecurity/analyzing-ransomware-network-indicators` — Identify ransomware-related network indicators, including C2 beaconing patterns, TOR exit node conne
-- `anthropic-cybersecurity/analyzing-ransomware-payment-wallets` — 'Traces ransomware cryptocurrency payment flows using blockchain analysis tools such as Chainalysis 
-- `anthropic-cybersecurity/analyzing-sbom-for-supply-chain-vulnerabilities` — 'Parses Software Bill of Materials (SBOM) in CycloneDX and SPDX JSON
-- `anthropic-cybersecurity/analyzing-security-logs-with-splunk` — 'Leverages Splunk Enterprise Security and SPL (Search Processing Language)
-- `anthropic-cybersecurity/analyzing-slack-space-and-file-system-artifacts` — Examine NTFS slack space, MFT entries, the USN Change Journal, and Alternate Data Streams (ADS) to r
+- `anthropic-cybersecurity/analyzing-prefetch-files-for-execution-history` — Parse Windows Prefetch files (versions 17, 23, 26, 30) with tools like PECmd, WinPrefetchView, or python-prefetch to determine program execu
+- `anthropic-cybersecurity/analyzing-ransomware-encryption-mechanisms` — Analyzes encryption algorithms, key management, and file encryption
+- `anthropic-cybersecurity/analyzing-ransomware-leak-site-intelligence` — Safely monitor ransomware group Tor-hosted data leak sites (DLS) to collect and extract structured victim posting data, track group activity
+- `anthropic-cybersecurity/analyzing-ransomware-network-indicators` — Identify ransomware-related network indicators, including C2 beaconing patterns, TOR exit node connections, data exfiltration flows, and enc
+- `anthropic-cybersecurity/analyzing-ransomware-payment-wallets` — Traces ransomware cryptocurrency payment flows using blockchain analysis tools such as Chainalysis Reactor, WalletExplorer, and blockchain.c
+- `anthropic-cybersecurity/analyzing-sbom-for-supply-chain-vulnerabilities` — Parses Software Bill of Materials (SBOM) in CycloneDX and SPDX JSON
+- `anthropic-cybersecurity/analyzing-security-logs-with-splunk` — Leverages Splunk Enterprise Security and SPL (Search Processing Language)
+- `anthropic-cybersecurity/analyzing-slack-space-and-file-system-artifacts` — Examine NTFS slack space, MFT entries, the USN Change Journal, and Alternate Data Streams (ADS) to recover hidden or residual data, reconstr
 - `anthropic-cybersecurity/analyzing-supply-chain-malware-artifacts` — Investigate supply chain attack artifacts including trojanized software
-- `anthropic-cybersecurity/analyzing-threat-actor-ttps-with-mitre-attack` — Systematically map threat actor behavior and observed IOCs to the MITRE ATT&CK framework, build tech
-- `anthropic-cybersecurity/analyzing-threat-actor-ttps-with-mitre-navigator` — 'Map advanced persistent threat (APT) group TTPs to the MITRE ATT&CK framework using the attackcti P
-- `anthropic-cybersecurity/analyzing-threat-intelligence-feeds` — 'Analyzes structured and unstructured threat intelligence feeds to extract
+- `anthropic-cybersecurity/analyzing-threat-actor-ttps-with-mitre-attack` — Systematically map threat actor behavior and observed IOCs to the MITRE ATT&CK framework, build technique coverage heatmaps with the ATT&CK 
+- `anthropic-cybersecurity/analyzing-threat-actor-ttps-with-mitre-navigator` — Map advanced persistent threat (APT) group TTPs to the MITRE ATT&CK framework using the attackcti Python library to query STIX/TAXII data fo
+- `anthropic-cybersecurity/analyzing-threat-intelligence-feeds` — Analyzes structured and unstructured threat intelligence feeds to extract
 - `anthropic-cybersecurity/analyzing-threat-landscape-with-misp` — Query a MISP (Malware Information Sharing Platform) instance via PyMISP
-- `anthropic-cybersecurity/analyzing-tls-certificate-transparency-logs` — 'Queries Certificate Transparency logs via crt.sh and pycrtsh to detect
+- `anthropic-cybersecurity/analyzing-tls-certificate-transparency-logs` — Queries Certificate Transparency logs via crt.sh and pycrtsh to detect
 - `anthropic-cybersecurity/analyzing-typosquatting-domains-with-dnstwist` — Generate domain permutations with dnstwist and check DNS resolution
-- `anthropic-cybersecurity/analyzing-uefi-bootkit-persistence` — 'Analyzes UEFI bootkit persistence (SPI flash implants, ESP modifications,
+- `anthropic-cybersecurity/analyzing-uefi-bootkit-persistence` — Analyzes UEFI bootkit persistence (SPI flash implants, ESP modifications,
 - `anthropic-cybersecurity/analyzing-usb-device-connection-history` — Correlate Windows registry keys (USBSTOR, MountedDevices), Event Logs,
 - `anthropic-cybersecurity/analyzing-web-server-logs-for-intrusion` — Parse Apache and Nginx access logs to detect SQL injection attempts,
-- `anthropic-cybersecurity/analyzing-windows-amcache-artifacts` — 'Parses the Windows Amcache.hve registry hive with Eric Zimmerman''s
-- `anthropic-cybersecurity/analyzing-windows-event-logs-in-splunk` — 'Analyzes Windows Security, System, and Sysmon event logs in Splunk to
+- `anthropic-cybersecurity/analyzing-windows-amcache-artifacts` — Parses the Windows Amcache.hve registry hive with Eric Zimmerman''s
+- `anthropic-cybersecurity/analyzing-windows-event-logs-in-splunk` — Analyzes Windows Security, System, and Sysmon event logs in Splunk to
 - `anthropic-cybersecurity/analyzing-windows-lnk-files-for-artifacts` — Parse Windows LNK shortcut files to extract target paths, MAC timestamps,
 - `anthropic-cybersecurity/analyzing-windows-prefetch-with-python` — Parse Windows Prefetch (.pf) files with the windowsprefetch Python
 - `anthropic-cybersecurity/analyzing-windows-registry-for-artifacts` — Extract and analyze Windows Registry hives with tools like RegRipper
@@ -116,32 +116,32 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/assessing-vector-and-embedding-weaknesses` — Test RAG vector stores (Pinecone, Qdrant, Weaviate, Chroma, pgvector,
 - `anthropic-cybersecurity/attacking-entra-id-with-roadtools` — Enumerate Microsoft Entra ID (Azure AD) tenants with ROADrecon and
 - `anthropic-cybersecurity/attacking-oauth-with-device-code-phishing` — Run OAuth 2.0 device-code and illicit-consent phishing attacks against
-- `anthropic-cybersecurity/auditing-aws-s3-bucket-permissions` — 'Systematically audit AWS S3 bucket permissions to identify publicly
-- `anthropic-cybersecurity/auditing-azure-active-directory-configuration` — 'Auditing Microsoft Entra ID (Azure Active Directory) configuration to
-- `anthropic-cybersecurity/auditing-cloud-with-cis-benchmarks` — Audit AWS, Azure, and GCP environments against the CIS Foundations Benchmarks by running automated s
-- `anthropic-cybersecurity/auditing-entra-id-with-aadinternals` — Drive the AADInternals PowerShell toolkit to perform Microsoft Entra ID tenant reconnaissance, acces
-- `anthropic-cybersecurity/auditing-foundry-smart-contract-security` — >-
-- `anthropic-cybersecurity/auditing-gcp-iam-permissions` — 'Auditing Google Cloud Platform IAM permissions to identify overly permissive
-- `anthropic-cybersecurity/auditing-kubernetes-cluster-rbac` — 'Auditing Kubernetes cluster RBAC configurations to identify overly permissive
-- `anthropic-cybersecurity/auditing-kubernetes-rbac-privilege-escalation` — >-
-- `anthropic-cybersecurity/auditing-mcp-servers-for-tool-poisoning` — Audit MCP servers for tool poisoning, tool shadowing, rug pulls, SSRF, and unauthenticated exposure 
-- `anthropic-cybersecurity/auditing-terraform-infrastructure-for-security` — 'Auditing Terraform infrastructure-as-code for security misconfigurations
-- `anthropic-cybersecurity/auditing-tls-certificate-transparency-logs` — 'Monitors Certificate Transparency (CT) logs to detect unauthorized certificate
-- `anthropic-cybersecurity/auditing-uefi-firmware-with-chipsec` — Use Intel CHIPSEC to assess platform firmware configuration, SPI flash write protection, BIOS lock, 
-- `anthropic-cybersecurity/automating-ioc-enrichment` — 'Automates the enrichment of raw indicators of compromise with multi-source
-- `anthropic-cybersecurity/benchmarking-kubernetes-with-kube-bench` — >-
-- `anthropic-cybersecurity/building-adversary-infrastructure-tracking-system` — Build an automated adversary infrastructure tracking system in Python (dnspython, python-whois, shod
-- `anthropic-cybersecurity/building-attack-pattern-library-from-cti-reports` — Parse cyber threat intelligence reports (Mandiant, CrowdStrike, Talos, Microsoft) with stix2, mitrea
-- `anthropic-cybersecurity/building-automated-malware-submission-pipeline` — 'Builds an automated malware submission and analysis pipeline that collects
-- `anthropic-cybersecurity/building-c2-infrastructure-with-sliver-framework` — Deploy and harden a Sliver C2 team server (BishopFox's Go-based adversary emulation framework) with 
-- `anthropic-cybersecurity/building-c2-redirector-infrastructure` — Build dumb-pipe and traffic-filtering C2 redirectors with nginx (proxy_pass) and Apache (mod_rewrite
-- `anthropic-cybersecurity/building-cloud-siem-with-sentinel` — Deploy Microsoft Sentinel as a cloud-native SIEM/SOAR by configuring multi-cloud data connectors (AW
+- `anthropic-cybersecurity/auditing-aws-s3-bucket-permissions` — Systematically audit AWS S3 bucket permissions to identify publicly
+- `anthropic-cybersecurity/auditing-azure-active-directory-configuration` — Auditing Microsoft Entra ID (Azure Active Directory) configuration to
+- `anthropic-cybersecurity/auditing-cloud-with-cis-benchmarks` — Audit AWS, Azure, and GCP environments against the CIS Foundations Benchmarks by running automated scans with tools like Prowler and ScoutSu
+- `anthropic-cybersecurity/auditing-entra-id-with-aadinternals` — Drive the AADInternals PowerShell toolkit to perform Microsoft Entra ID tenant reconnaissance, access-token acquisition across Microsoft API
+- `anthropic-cybersecurity/auditing-foundry-smart-contract-security` — Pre-deployment security audit of Solidity smart contracts in a Foundry project. Combines static analysis (Slither, Aderyn), symbolic executi
+- `anthropic-cybersecurity/auditing-gcp-iam-permissions` — Auditing Google Cloud Platform IAM permissions to identify overly permissive
+- `anthropic-cybersecurity/auditing-kubernetes-cluster-rbac` — Auditing Kubernetes cluster RBAC configurations to identify overly permissive
+- `anthropic-cybersecurity/auditing-kubernetes-rbac-privilege-escalation` — Finds over-permissive RBAC roles and service-account token abuse paths in a Kubernetes cluster using kubectl auth can-i, rbac-police, kubect
+- `anthropic-cybersecurity/auditing-mcp-servers-for-tool-poisoning` — Audit MCP servers for tool poisoning, tool shadowing, rug pulls, SSRF, and unauthenticated exposure using Invariant Labs' mcp-scan for stati
+- `anthropic-cybersecurity/auditing-terraform-infrastructure-for-security` — Auditing Terraform infrastructure-as-code for security misconfigurations
+- `anthropic-cybersecurity/auditing-tls-certificate-transparency-logs` — Monitors Certificate Transparency (CT) logs to detect unauthorized certificate
+- `anthropic-cybersecurity/auditing-uefi-firmware-with-chipsec` — Use Intel CHIPSEC to assess platform firmware configuration, SPI flash write protection, BIOS lock, SMM/SMRR, and Secure Boot variable state
+- `anthropic-cybersecurity/automating-ioc-enrichment` — Automates the enrichment of raw indicators of compromise with multi-source
+- `anthropic-cybersecurity/benchmarking-kubernetes-with-kube-bench` — Installs and runs the kube-bench tool against a Kubernetes cluster as a Job, DaemonSet, or standalone binary, selecting the correct benchmar
+- `anthropic-cybersecurity/building-adversary-infrastructure-tracking-system` — Build an automated adversary infrastructure tracking system in Python (dnspython, python-whois, shodan, networkx) that pivots across passive
+- `anthropic-cybersecurity/building-attack-pattern-library-from-cti-reports` — Parse cyber threat intelligence reports (Mandiant, CrowdStrike, Talos, Microsoft) with stix2, mitreattack-python, and spaCy to extract adver
+- `anthropic-cybersecurity/building-automated-malware-submission-pipeline` — Builds an automated malware submission and analysis pipeline that collects
+- `anthropic-cybersecurity/building-c2-infrastructure-with-sliver-framework` — Deploy and harden a Sliver C2 team server (BishopFox's Go-based adversary emulation framework) with multi-protocol listeners (mTLS, HTTP/S, 
+- `anthropic-cybersecurity/building-c2-redirector-infrastructure` — Build dumb-pipe and traffic-filtering C2 redirectors with nginx (proxy_pass) and Apache (mod_rewrite), deriving filter rules from a Malleabl
+- `anthropic-cybersecurity/building-cloud-siem-with-sentinel` — Deploy Microsoft Sentinel as a cloud-native SIEM/SOAR by configuring multi-cloud data connectors (AWS, Azure, GCP), writing KQL detection an
 - `anthropic-cybersecurity/building-detection-rule-with-splunk-spl` — Build effective detection rules using Splunk Search Processing Language
-- `anthropic-cybersecurity/building-detection-rules-with-sigma` — 'Builds vendor-agnostic detection rules using the Sigma rule format for
-- `anthropic-cybersecurity/building-devsecops-pipeline-with-gitlab-ci` — Configure a GitLab CI/CD pipeline that embeds SAST (Semgrep, SpotBugs, Gosec, Bandit, NodeJsScan), D
-- `anthropic-cybersecurity/building-identity-federation-with-saml-azure-ad` — Configure SAML 2.0 identity federation between on-premises Active Directory (via AD FS or a third-pa
-- `anthropic-cybersecurity/building-identity-governance-lifecycle-process` — Design identity governance and lifecycle (IGA) programs on platforms like SailPoint, Saviynt, or Ent
-- `anthropic-cybersecurity/building-incident-response-dashboard` — 'Builds real-time incident response dashboards in Splunk, Elastic, or
+- `anthropic-cybersecurity/building-detection-rules-with-sigma` — Builds vendor-agnostic detection rules using the Sigma rule format for
+- `anthropic-cybersecurity/building-devsecops-pipeline-with-gitlab-ci` — Configure a GitLab CI/CD pipeline that embeds SAST (Semgrep, SpotBugs, Gosec, Bandit, NodeJsScan), DAST, container scanning, dependency scan
+- `anthropic-cybersecurity/building-identity-federation-with-saml-azure-ad` — Configure SAML 2.0 identity federation between on-premises Active Directory (via AD FS or a third-party IdP) and Microsoft Entra ID, coverin
+- `anthropic-cybersecurity/building-identity-governance-lifecycle-process` — Design identity governance and lifecycle (IGA) programs on platforms like SailPoint, Saviynt, or Entra ID Governance, covering joiner-mover-
+- `anthropic-cybersecurity/building-incident-response-dashboard` — Builds real-time incident response dashboards in Splunk, Elastic, or
 - `anthropic-cybersecurity/building-incident-response-playbook` — Designs and documents structured incident response playbooks with step-by-step
 - `anthropic-cybersecurity/building-incident-timeline-with-timesketch` — Build collaborative forensic incident timelines using Timesketch to ingest,
 - `anthropic-cybersecurity/building-ioc-defanging-and-sharing-pipeline` — Build an automated pipeline that ingests raw IOCs (URLs, IPs, domains,
@@ -153,218 +153,218 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/building-red-team-c2-infrastructure-with-havoc` — Deploy and configure the Havoc C2 framework (teamserver, HTTPS/HTTP/SMB
 - `anthropic-cybersecurity/building-role-mining-for-rbac-optimization` — Apply bottom-up and top-down role mining techniques, including clustering
 - `anthropic-cybersecurity/building-soc-escalation-matrix` — Build a structured SOC escalation matrix defining severity tiers, response
-- `anthropic-cybersecurity/building-soc-metrics-and-kpi-tracking` — 'Builds SOC performance metrics and KPI tracking dashboards measuring
-- `anthropic-cybersecurity/building-soc-playbook-for-ransomware` — 'Builds a structured SOC incident response playbook for ransomware attacks
+- `anthropic-cybersecurity/building-soc-metrics-and-kpi-tracking` — Builds SOC performance metrics and KPI tracking dashboards measuring
+- `anthropic-cybersecurity/building-soc-playbook-for-ransomware` — Builds a structured SOC incident response playbook for ransomware attacks
 - `anthropic-cybersecurity/building-super-timelines-with-plaso` — Generate forensic super-timelines with Plaso's log2timeline.py, pinfo.py,
-- `anthropic-cybersecurity/building-threat-actor-profile-from-osint` — Build threat actor profiles by collecting OSINT from vendor reports, paste sites, dark web forums, s
-- `anthropic-cybersecurity/building-threat-feed-aggregation-with-misp` — Deploy MISP via Docker and configure feeds from sources like abuse.ch, AlienVault OTX, and CIRCL to 
-- `anthropic-cybersecurity/building-threat-hunt-hypothesis-framework` — Build a systematic threat-hunt workflow that turns threat intelligence and ATT&CK gap analysis into 
-- `anthropic-cybersecurity/building-threat-intelligence-enrichment-in-splunk` — Build automated IOC enrichment pipelines in Splunk Enterprise Security by ingesting threat feeds int
-- `anthropic-cybersecurity/building-threat-intelligence-feed-integration` — 'Builds automated threat intelligence feed integration pipelines connecting
-- `anthropic-cybersecurity/building-threat-intelligence-platform` — Design and deploy a Threat Intelligence Platform (TIP) by integrating open-source CTI tools (MISP, O
-- `anthropic-cybersecurity/building-vulnerability-aging-and-sla-tracking` — Implement a vulnerability aging dashboard and SLA tracking system that measures time-to-remediation 
-- `anthropic-cybersecurity/building-vulnerability-dashboard-with-defectdojo` — Deploy DefectDojo as a centralized vulnerability management dashboard that ingests findings from 200
-- `anthropic-cybersecurity/building-vulnerability-exception-tracking-system` — Build a vulnerability exception and risk acceptance tracking system covering approval workflows, com
-- `anthropic-cybersecurity/building-vulnerability-scanning-workflow` — 'Builds a structured vulnerability scanning workflow using tools like
+- `anthropic-cybersecurity/building-threat-actor-profile-from-osint` — Build threat actor profiles by collecting OSINT from vendor reports, paste sites, dark web forums, social media, and code repos, correlating
+- `anthropic-cybersecurity/building-threat-feed-aggregation-with-misp` — Deploy MISP via Docker and configure feeds from sources like abuse.ch, AlienVault OTX, and CIRCL to aggregate, correlate, and distribute thr
+- `anthropic-cybersecurity/building-threat-hunt-hypothesis-framework` — Build a systematic threat-hunt workflow that turns threat intelligence and ATT&CK gap analysis into testable hypotheses, then executes and v
+- `anthropic-cybersecurity/building-threat-intelligence-enrichment-in-splunk` — Build automated IOC enrichment pipelines in Splunk Enterprise Security by ingesting threat feeds into KV Store collections and correlating t
+- `anthropic-cybersecurity/building-threat-intelligence-feed-integration` — Builds automated threat intelligence feed integration pipelines connecting
+- `anthropic-cybersecurity/building-threat-intelligence-platform` — Design and deploy a Threat Intelligence Platform (TIP) by integrating open-source CTI tools (MISP, OpenCTI, TheHive, Cortex) into a unified 
+- `anthropic-cybersecurity/building-vulnerability-aging-and-sla-tracking` — Implement a vulnerability aging dashboard and SLA tracking system that measures time-to-remediation against severity-based deadlines (e.g. 1
+- `anthropic-cybersecurity/building-vulnerability-dashboard-with-defectdojo` — Deploy DefectDojo as a centralized vulnerability management dashboard that ingests findings from 200+ security scanners, deduplicates result
+- `anthropic-cybersecurity/building-vulnerability-exception-tracking-system` — Build a vulnerability exception and risk acceptance tracking system covering approval workflows, compensating controls documentation, and au
+- `anthropic-cybersecurity/building-vulnerability-scanning-workflow` — Builds a structured vulnerability scanning workflow using tools like
 - `anthropic-cybersecurity/bypassing-authentication-with-forced-browsing` — Discovering and accessing unprotected pages, APIs, and administrative
-- `anthropic-cybersecurity/coercing-authentication-with-coercer-petitpotam` — Trigger machine account authentication with PetitPotam (MS-EFSR) and Coercer (MS-RPRN, MS-DFSNM, MS-
-- `anthropic-cybersecurity/collecting-indicators-of-compromise` — 'Systematically collects, categorizes, and distributes indicators of
-- `anthropic-cybersecurity/collecting-open-source-intelligence` — 'Collects and synthesizes open-source intelligence (OSINT) about threat
-- `anthropic-cybersecurity/collecting-threat-intelligence-with-misp` — Deploy MISP, configure threat feeds (MISP community, freetext, TAXII, CSV), and use the PyMISP API t
-- `anthropic-cybersecurity/collecting-volatile-evidence-from-compromised-host` — Collect volatile forensic evidence from a compromised host by following the order of volatility, pre
-- `anthropic-cybersecurity/conducting-api-security-testing` — 'Conducts security testing of REST, GraphQL, and gRPC APIs to identify
-- `anthropic-cybersecurity/conducting-cloud-incident-response` — Respond to security incidents in AWS, Azure, and GCP via identity-based containment, cloud-native lo
-- `anthropic-cybersecurity/conducting-cloud-penetration-testing` — 'This skill outlines methodologies for performing authorized penetration
-- `anthropic-cybersecurity/conducting-cyber-risk-assessment-with-nist-800-30` — >-
-- `anthropic-cybersecurity/conducting-domain-persistence-with-dcsync` — Perform DCSync attacks by abusing MS-DRSR replication rights (DS-Replication-Get-Changes/-All) to im
-- `anthropic-cybersecurity/conducting-external-reconnaissance-with-osint` — Conduct external recon using OSINT techniques to map an organization's external attack surface witho
-- `anthropic-cybersecurity/conducting-full-scope-red-team-engagement` — Plan and execute a comprehensive, MITRE ATT&CK-aligned red team engagement spanning threat modeling,
-- `anthropic-cybersecurity/conducting-gdpr-compliance-assessment` — >-
+- `anthropic-cybersecurity/coercing-authentication-with-coercer-petitpotam` — Trigger machine account authentication with PetitPotam (MS-EFSR) and Coercer (MS-RPRN, MS-DFSNM, MS-FSRVP, MS-EVEN) via Coercer's scan/coerc
+- `anthropic-cybersecurity/collecting-indicators-of-compromise` — Systematically collects, categorizes, and distributes indicators of
+- `anthropic-cybersecurity/collecting-open-source-intelligence` — Collects and synthesizes open-source intelligence (OSINT) about threat
+- `anthropic-cybersecurity/collecting-threat-intelligence-with-misp` — Deploy MISP, configure threat feeds (MISP community, freetext, TAXII, CSV), and use the PyMISP API to programmatically fetch, add, and searc
+- `anthropic-cybersecurity/collecting-volatile-evidence-from-compromised-host` — Collect volatile forensic evidence from a compromised host by following the order of volatility, preserving memory, network connections, run
+- `anthropic-cybersecurity/conducting-api-security-testing` — Conducts security testing of REST, GraphQL, and gRPC APIs to identify
+- `anthropic-cybersecurity/conducting-cloud-incident-response` — Respond to security incidents in AWS, Azure, and GCP via identity-based containment, cloud-native log analysis (CloudTrail, Azure Activity L
+- `anthropic-cybersecurity/conducting-cloud-penetration-testing` — This skill outlines methodologies for performing authorized penetration
+- `anthropic-cybersecurity/conducting-cyber-risk-assessment-with-nist-800-30` — Conduct a defensible cybersecurity risk assessment using the NIST SP 800-30 Rev 1 methodology: prepare scope and a risk model, identify thre
+- `anthropic-cybersecurity/conducting-domain-persistence-with-dcsync` — Perform DCSync attacks by abusing MS-DRSR replication rights (DS-Replication-Get-Changes/-All) to impersonate a Domain Controller and extrac
+- `anthropic-cybersecurity/conducting-external-reconnaissance-with-osint` — Conduct external recon using OSINT techniques to map an organization's external attack surface without touching target systems, gathering DN
+- `anthropic-cybersecurity/conducting-full-scope-red-team-engagement` — Plan and execute a comprehensive, MITRE ATT&CK-aligned red team engagement spanning threat modeling, reconnaissance, initial access, and pos
+- `anthropic-cybersecurity/conducting-gdpr-compliance-assessment` — Conduct comprehensive GDPR compliance assessments by evaluating data processing activities against EU Regulation 2016/679, including Article
 - `anthropic-cybersecurity/conducting-internal-network-penetration-test` — Execute an internal network penetration test simulating an insider threat
-- `anthropic-cybersecurity/conducting-internal-reconnaissance-with-bloodhound-ce` — Conduct internal Active Directory reconnaissance using BloodHound Community Edition's graph database
-- `anthropic-cybersecurity/conducting-malware-incident-response` — Respond to malware infections across enterprise endpoints by identifying the malware family, determi
-- `anthropic-cybersecurity/conducting-man-in-the-middle-attack-simulation` — 'Simulates man-in-the-middle attacks using Ettercap, mitmproxy, and Bettercap
-- `anthropic-cybersecurity/conducting-memory-forensics-with-volatility` — 'Performs memory forensics analysis using Volatility 3 to extract evidence
-- `anthropic-cybersecurity/conducting-mobile-app-penetration-test` — 'Conducts penetration testing of iOS and Android mobile applications
-- `anthropic-cybersecurity/conducting-network-penetration-test` — 'Conducts comprehensive network penetration tests against authorized
-- `anthropic-cybersecurity/conducting-pass-the-ticket-attack` — Perform Pass-the-Ticket (PtT) lateral movement by extracting Kerberos TGT/TGS tickets from LSASS mem
-- `anthropic-cybersecurity/conducting-phishing-incident-response` — Respond to phishing incidents by analyzing reported emails, extracting indicators, sandboxing URLs/a
+- `anthropic-cybersecurity/conducting-internal-reconnaissance-with-bloodhound-ce` — Conduct internal Active Directory reconnaissance using BloodHound Community Edition's graph database with the SharpHound (AD) and AzureHound
+- `anthropic-cybersecurity/conducting-malware-incident-response` — Respond to malware infections across enterprise endpoints by identifying the malware family, determining infection vectors, assessing spread
+- `anthropic-cybersecurity/conducting-man-in-the-middle-attack-simulation` — Simulates man-in-the-middle attacks using Ettercap, mitmproxy, and Bettercap
+- `anthropic-cybersecurity/conducting-memory-forensics-with-volatility` — Performs memory forensics analysis using Volatility 3 to extract evidence
+- `anthropic-cybersecurity/conducting-mobile-app-penetration-test` — Conducts penetration testing of iOS and Android mobile applications
+- `anthropic-cybersecurity/conducting-network-penetration-test` — Conducts comprehensive network penetration tests against authorized
+- `anthropic-cybersecurity/conducting-pass-the-ticket-attack` — Perform Pass-the-Ticket (PtT) lateral movement by extracting Kerberos TGT/TGS tickets from LSASS memory on a compromised host and injecting 
+- `anthropic-cybersecurity/conducting-phishing-incident-response` — Respond to phishing incidents by analyzing reported emails, extracting indicators, sandboxing URLs/attachments, assessing credential comprom
 - `anthropic-cybersecurity/conducting-post-incident-lessons-learned` — Facilitate structured post-incident reviews to identify root causes,
-- `anthropic-cybersecurity/conducting-social-engineering-penetration-test` — Design and execute a social engineering penetration test combining OSINT-driven target profiling wit
+- `anthropic-cybersecurity/conducting-social-engineering-penetration-test` — Design and execute a social engineering penetration test combining OSINT-driven target profiling with phishing, vishing, smishing, and physi
 - `anthropic-cybersecurity/conducting-social-engineering-pretext-call` — Plan and execute authorized vishing (voice phishing) pretext calls to
-- `anthropic-cybersecurity/conducting-spearphishing-simulation-campaign` — Run a targeted spearphishing simulation for initial access by developing OSINT-derived pretexts, bui
-- `anthropic-cybersecurity/conducting-wireless-network-penetration-test` — 'Conducts authorized wireless network penetration tests to assess the
+- `anthropic-cybersecurity/conducting-spearphishing-simulation-campaign` — Run a targeted spearphishing simulation for initial access by developing OSINT-derived pretexts, building payloads (HTML smuggling, macro do
+- `anthropic-cybersecurity/conducting-wireless-network-penetration-test` — Conducts authorized wireless network penetration tests to assess the
 - `anthropic-cybersecurity/configuring-active-directory-tiered-model` — Implement Microsoft's Enhanced Security Admin Environment (ESAE) tiered
 - `anthropic-cybersecurity/configuring-aws-verified-access-for-ztna` — Configure AWS Verified Access to provide VPN-less zero trust network
 - `anthropic-cybersecurity/configuring-certificate-authority-with-openssl` — Build a two-tier PKI Certificate Authority hierarchy (offline Root CA
-- `anthropic-cybersecurity/configuring-host-based-intrusion-detection` — 'Configures host-based intrusion detection systems (HIDS) to monitor
+- `anthropic-cybersecurity/configuring-host-based-intrusion-detection` — Configures host-based intrusion detection systems (HIDS) to monitor
 - `anthropic-cybersecurity/configuring-hsm-for-key-storage` — Configures Hardware Security Modules for cryptographic key storage
-- `anthropic-cybersecurity/configuring-identity-aware-proxy-with-google-iap` — 'Configures Google Cloud Identity-Aware Proxy (IAP) via gcloud to enforce
+- `anthropic-cybersecurity/configuring-identity-aware-proxy-with-google-iap` — Configures Google Cloud Identity-Aware Proxy (IAP) via gcloud to enforce
 - `anthropic-cybersecurity/configuring-ldap-security-hardening` — Hardens LDAP directory services against credential harvesting, LDAP
 - `anthropic-cybersecurity/configuring-microsegmentation-for-zero-trust` — Configures microsegmentation policies to enforce least-privilege workload-to-workload
 - `anthropic-cybersecurity/configuring-multi-factor-authentication-with-duo` — Deploys Cisco Duo multi-factor authentication across enterprise applications,
-- `anthropic-cybersecurity/configuring-network-segmentation-with-vlans` — 'Designs and implements VLAN-based (802.1Q) network segmentation on
+- `anthropic-cybersecurity/configuring-network-segmentation-with-vlans` — Designs and implements VLAN-based (802.1Q) network segmentation on
 - `anthropic-cybersecurity/configuring-oauth2-authorization-flow` — Configures secure OAuth 2.0 authorization flows, including Authorization
-- `anthropic-cybersecurity/configuring-pfsense-firewall-rules` — 'Configures pfSense firewall rules, NAT policies, IPsec/OpenVPN tunnels,
-- `anthropic-cybersecurity/configuring-snort-ids-for-intrusion-detection` — 'Installs, configures, and tunes Snort 3 to monitor network traffic
-- `anthropic-cybersecurity/configuring-suricata-for-network-monitoring` — 'Deploys and configures Suricata IDS/IPS with Emerging Threats rulesets,
+- `anthropic-cybersecurity/configuring-pfsense-firewall-rules` — Configures pfSense firewall rules, NAT policies, IPsec/OpenVPN tunnels,
+- `anthropic-cybersecurity/configuring-snort-ids-for-intrusion-detection` — Installs, configures, and tunes Snort 3 to monitor network traffic
+- `anthropic-cybersecurity/configuring-suricata-for-network-monitoring` — Deploys and configures Suricata IDS/IPS with Emerging Threats rulesets,
 - `anthropic-cybersecurity/configuring-tls-1-3-for-secure-communications` — Configures TLS 1.3 (RFC 8446) on servers, covering cipher suite and
-- `anthropic-cybersecurity/configuring-windows-defender-advanced-settings` — 'Configures Microsoft Defender for Endpoint (MDE) advanced protection
-- `anthropic-cybersecurity/configuring-windows-event-logging-for-detection` — 'Configures Windows Event Logging with advanced audit policies to generate
-- `anthropic-cybersecurity/configuring-zscaler-private-access-for-ztna` — 'Configures Zscaler Private Access (ZPA) to replace traditional VPN
-- `anthropic-cybersecurity/containing-active-breach` — 'Executes containment strategies to stop active adversary operations
-- `anthropic-cybersecurity/continuous-llm-red-teaming-with-promptfoo` — Wires Promptfoo and DeepTeam into CI/CD for automated, repeatable red-teaming of LLM apps against OW
-- `anthropic-cybersecurity/correlating-security-events-in-qradar` — 'Correlates security events in IBM QRadar SIEM using AQL (Ariel Query
-- `anthropic-cybersecurity/correlating-threat-campaigns` — 'Correlates disparate security incidents, IOCs, and adversary behaviors
-- `anthropic-cybersecurity/defending-llms-with-guardrails` — Deploys Llama Guard 3 safety classification, NeMo Guardrails programmable dialogue rails, and LLM Gu
-- `anthropic-cybersecurity/deobfuscating-javascript-malware` — Deobfuscates malicious JavaScript found in phishing pages, web skimmers, and dropper scripts by reve
-- `anthropic-cybersecurity/deobfuscating-powershell-obfuscated-malware` — Systematically deobfuscates multi-layer PowerShell malware using AST analysis, dynamic tracing, and 
-- `anthropic-cybersecurity/deploying-active-directory-honeytokens` — 'Deploys deception-based honeytokens in Active Directory including fake
-- `anthropic-cybersecurity/deploying-cloud-deception-with-decoy-resources` — >-
-- `anthropic-cybersecurity/deploying-cloudflare-access-for-zero-trust` — Deploys Cloudflare Access with Cloudflare Tunnel for zero trust access to self-hosted apps, configur
-- `anthropic-cybersecurity/deploying-decoy-files-for-ransomware-detection` — 'Deploys canary files (honeytokens) across file systems to detect ransomware
-- `anthropic-cybersecurity/deploying-edr-agent-with-crowdstrike` — 'Deploys and configures CrowdStrike Falcon EDR agents across enterprise
-- `anthropic-cybersecurity/deploying-honeytokens-and-canarytokens` — Plants Canarytokens-based decoy artifacts (honey credentials, DNS tokens, web-bug URLs, AWS keys, do
-- `anthropic-cybersecurity/deploying-osquery-for-endpoint-monitoring` — 'Deploys and configures osquery for real-time endpoint monitoring using
-- `anthropic-cybersecurity/deploying-palo-alto-prisma-access-zero-trust` — Deploys Palo Alto Networks Prisma Access for SASE-based zero trust network access, configuring Globa
-- `anthropic-cybersecurity/deploying-ransomware-canary-files` — Deploys and monitors ransomware canary files using Python's watchdog library, placing decoy files mi
-- `anthropic-cybersecurity/deploying-software-defined-perimeter` — Deploys a Software-Defined Perimeter per the CSA v2.0 specification, configuring Single Packet Autho
-- `anthropic-cybersecurity/deploying-tailscale-for-zero-trust-vpn` — Deploys and configures Tailscale (or self-hosted Headscale) as a WireGuard-based zero trust mesh VPN
-- `anthropic-cybersecurity/designing-adversary-engagement-with-mitre-engage` — >-
-- `anthropic-cybersecurity/detecting-ai-model-prompt-injection-attacks` — Detects prompt injection using regex signature matching, heuristic scoring for structural anomalies,
-- `anthropic-cybersecurity/detecting-anomalies-in-industrial-control-systems` — Deploys anomaly detection for OT/ICS environments using machine learning on OT network baselines, ph
-- `anthropic-cybersecurity/detecting-anomalous-authentication-patterns` — 'Detects anomalous authentication patterns using UEBA analytics, statistical
+- `anthropic-cybersecurity/configuring-windows-defender-advanced-settings` — Configures Microsoft Defender for Endpoint (MDE) advanced protection
+- `anthropic-cybersecurity/configuring-windows-event-logging-for-detection` — Configures Windows Event Logging with advanced audit policies to generate
+- `anthropic-cybersecurity/configuring-zscaler-private-access-for-ztna` — Configures Zscaler Private Access (ZPA) to replace traditional VPN
+- `anthropic-cybersecurity/containing-active-breach` — Executes containment strategies to stop active adversary operations
+- `anthropic-cybersecurity/continuous-llm-red-teaming-with-promptfoo` — Wires Promptfoo and DeepTeam into CI/CD for automated, repeatable red-teaming of LLM apps against OWASP LLM Top 10, OWASP Agentic, and MITRE
+- `anthropic-cybersecurity/correlating-security-events-in-qradar` — Correlates security events in IBM QRadar SIEM using AQL (Ariel Query
+- `anthropic-cybersecurity/correlating-threat-campaigns` — Correlates disparate security incidents, IOCs, and adversary behaviors
+- `anthropic-cybersecurity/defending-llms-with-guardrails` — Deploys Llama Guard 3 safety classification, NeMo Guardrails programmable dialogue rails, and LLM Guard input/output scanner pipelines as co
+- `anthropic-cybersecurity/deobfuscating-javascript-malware` — Deobfuscates malicious JavaScript found in phishing pages, web skimmers, and dropper scripts by reversing encoding layers, eval chains, stri
+- `anthropic-cybersecurity/deobfuscating-powershell-obfuscated-malware` — Systematically deobfuscates multi-layer PowerShell malware using AST analysis, dynamic tracing, and tools like PSDecode and PowerDecode to r
+- `anthropic-cybersecurity/deploying-active-directory-honeytokens` — Deploys deception-based honeytokens in Active Directory including fake
+- `anthropic-cybersecurity/deploying-cloud-deception-with-decoy-resources` — Deploy cloud-native deception across AWS, Azure, and GCP using decoy (honey) resources whose only purpose is to generate a high-fidelity ale
+- `anthropic-cybersecurity/deploying-cloudflare-access-for-zero-trust` — Deploys Cloudflare Access with Cloudflare Tunnel for zero trust access to self-hosted apps, configuring identity-aware policies, device post
+- `anthropic-cybersecurity/deploying-decoy-files-for-ransomware-detection` — Deploys canary files (honeytokens) across file systems to detect ransomware
+- `anthropic-cybersecurity/deploying-edr-agent-with-crowdstrike` — Deploys and configures CrowdStrike Falcon EDR agents across enterprise
+- `anthropic-cybersecurity/deploying-honeytokens-and-canarytokens` — Plants Canarytokens-based decoy artifacts (honey credentials, DNS tokens, web-bug URLs, AWS keys, documents, kubeconfigs) using Thinkst's op
+- `anthropic-cybersecurity/deploying-osquery-for-endpoint-monitoring` — Deploys and configures osquery for real-time endpoint monitoring using
+- `anthropic-cybersecurity/deploying-palo-alto-prisma-access-zero-trust` — Deploys Palo Alto Networks Prisma Access for SASE-based zero trust network access, configuring GlobalProtect agents, ZTNA Connectors, securi
+- `anthropic-cybersecurity/deploying-ransomware-canary-files` — Deploys and monitors ransomware canary files using Python's watchdog library, placing decoy files mimicking high-value targets (financial re
+- `anthropic-cybersecurity/deploying-software-defined-perimeter` — Deploys a Software-Defined Perimeter per the CSA v2.0 specification, configuring Single Packet Authorization, mutual TLS, and SDP controller
+- `anthropic-cybersecurity/deploying-tailscale-for-zero-trust-vpn` — Deploys and configures Tailscale (or self-hosted Headscale) as a WireGuard-based zero trust mesh VPN, setting up identity-aware ACLs, exit n
+- `anthropic-cybersecurity/designing-adversary-engagement-with-mitre-engage` — Plan, run, and measure an adversary engagement operation using the MITRE Engage framework so that deployed deception is driven by strategy i
+- `anthropic-cybersecurity/detecting-ai-model-prompt-injection-attacks` — Detects prompt injection using regex signature matching, heuristic scoring for structural anomalies, and DeBERTa-based transformer classific
+- `anthropic-cybersecurity/detecting-anomalies-in-industrial-control-systems` — Deploys anomaly detection for OT/ICS environments using machine learning on OT network baselines, physics-based process models, and Modbus/D
+- `anthropic-cybersecurity/detecting-anomalous-authentication-patterns` — Detects anomalous authentication patterns using UEBA analytics, statistical
 - `anthropic-cybersecurity/detecting-api-enumeration-attacks` — Detect API enumeration attacks (BOLA/IDOR, OWASP API1:2023) by writing SIEM
 - `anthropic-cybersecurity/detecting-arp-poisoning-in-network-traffic` — Detect Layer 2 ARP poisoning/spoofing by deploying ARPWatch, Dynamic ARP
-- `anthropic-cybersecurity/detecting-attacks-on-historian-servers` — 'Detect cyber attacks on OT historian servers (OSIsoft PI, Ignition, GE
-- `anthropic-cybersecurity/detecting-attacks-on-scada-systems` — 'This skill covers detecting cyber attacks targeting Supervisory Control
+- `anthropic-cybersecurity/detecting-attacks-on-historian-servers` — Detect cyber attacks on OT historian servers (OSIsoft PI, Ignition, GE
+- `anthropic-cybersecurity/detecting-attacks-on-scada-systems` — This skill covers detecting cyber attacks targeting Supervisory Control
 - `anthropic-cybersecurity/detecting-aws-cloudtrail-anomalies` — Detect unusual API call patterns in AWS CloudTrail logs using boto3,
-- `anthropic-cybersecurity/detecting-aws-credential-exposure-with-trufflehog` — 'Scan source code repositories, CI/CD pipelines, and configuration files
+- `anthropic-cybersecurity/detecting-aws-credential-exposure-with-trufflehog` — Scan source code repositories, CI/CD pipelines, and configuration files
 - `anthropic-cybersecurity/detecting-aws-guardduty-findings-automation` — Build automated AWS GuardDuty finding response pipelines using EventBridge
 - `anthropic-cybersecurity/detecting-aws-iam-privilege-escalation` — Detect AWS IAM privilege escalation paths using boto3 and Cloudsplaining
 - `anthropic-cybersecurity/detecting-azure-lateral-movement` — Detect lateral movement in Azure AD/Entra ID environments using Microsoft
 - `anthropic-cybersecurity/detecting-azure-service-principal-abuse` — Detect Azure service principal abuse in Microsoft Entra ID using KQL detection
 - `anthropic-cybersecurity/detecting-azure-storage-account-misconfigurations` — Audit Azure Blob and ADLS storage accounts for public access exposure, weak
-- `anthropic-cybersecurity/detecting-beaconing-patterns-with-zeek` — 'Performs statistical analysis of Zeek conn.log connection intervals
-- `anthropic-cybersecurity/detecting-bluetooth-low-energy-attacks` — 'Detects and analyzes Bluetooth Low Energy (BLE) security attacks including
+- `anthropic-cybersecurity/detecting-beaconing-patterns-with-zeek` — Performs statistical analysis of Zeek conn.log connection intervals
+- `anthropic-cybersecurity/detecting-bluetooth-low-energy-attacks` — Detects and analyzes Bluetooth Low Energy (BLE) security attacks including
 - `anthropic-cybersecurity/detecting-broken-object-property-level-authorization` — Detect and test for OWASP API3:2023 Broken Object Property Level Authorization
 - `anthropic-cybersecurity/detecting-business-email-compromise-with-ai` — Deploy AI and NLP-powered detection systems to identify business email
 - `anthropic-cybersecurity/detecting-business-email-compromise` — Detect Business Email Compromise (BEC) fraud, where attackers impersonate
-- `anthropic-cybersecurity/detecting-cloud-threats-with-guardduty` — 'Deploy and operationalize Amazon GuardDuty, covering protection plans
-- `anthropic-cybersecurity/detecting-command-and-control-over-dns` — 'Detect command-and-control (C2) traffic tunneled over DNS from tools like
-- `anthropic-cybersecurity/detecting-compromised-cloud-credentials` — 'Detect compromised cloud credentials across AWS, Azure, and GCP by analyzing
-- `anthropic-cybersecurity/detecting-container-drift-at-runtime` — >-
-- `anthropic-cybersecurity/detecting-container-escape-attempts` — >-
-- `anthropic-cybersecurity/detecting-container-escape-with-falco-rules` — >-
-- `anthropic-cybersecurity/detecting-container-runtime-threats-with-falco` — >-
-- `anthropic-cybersecurity/detecting-credential-dumping-techniques` — Detect LSASS credential dumping, SAM database extraction, and NTDS.dit theft (e.g. via Mimikatz) usi
-- `anthropic-cybersecurity/detecting-cryptomining-in-cloud` — 'This skill teaches security teams how to detect and respond to unauthorized
-- `anthropic-cybersecurity/detecting-data-and-model-poisoning` — Identify poisoned training data and backdoored ML models across the pipeline using IBM's Adversarial
-- `anthropic-cybersecurity/detecting-dcsync-attack-in-active-directory` — Detect DCSync attacks (MITRE T1003.006) where adversaries abuse Active Directory replication privile
-- `anthropic-cybersecurity/detecting-deepfake-audio-in-vishing-attacks` — Detect AI-generated deepfake audio used in voice phishing (vishing) by extracting spectral features 
-- `anthropic-cybersecurity/detecting-dependency-confusion` — Detect and prevent dependency confusion (public-over-private package name resolution) in npm, PyPI, 
-- `anthropic-cybersecurity/detecting-dll-sideloading-attacks` — Detect DLL side-loading and search-order hijacking (MITRE T1574) where adversaries plant malicious D
-- `anthropic-cybersecurity/detecting-dnp3-protocol-anomalies` — Detect anomalies in DNP3 communications used in SCADA/ICS systems by monitoring unauthorized control
-- `anthropic-cybersecurity/detecting-dns-exfiltration-with-dns-query-analysis` — Detect data exfiltration via DNS tunneling (tools like iodine, dnscat2, dns2tcp) by analyzing query 
-- `anthropic-cybersecurity/detecting-email-account-compromise` — Detect compromised O365 and Google Workspace email accounts by analyzing Unified Audit Logs and Azur
+- `anthropic-cybersecurity/detecting-cloud-threats-with-guardduty` — Deploy and operationalize Amazon GuardDuty, covering protection plans
+- `anthropic-cybersecurity/detecting-command-and-control-over-dns` — Detect command-and-control (C2) traffic tunneled over DNS from tools like
+- `anthropic-cybersecurity/detecting-compromised-cloud-credentials` — Detect compromised cloud credentials across AWS, Azure, and GCP by analyzing
+- `anthropic-cybersecurity/detecting-container-drift-at-runtime` — Detects unauthorized runtime drift in containers by monitoring binary execution, filesystem changes, and configuration deviation from the or
+- `anthropic-cybersecurity/detecting-container-escape-attempts` — Detects container escape at runtime across tooling - namespace manipulation, capability abuse, kernel exploits, sensitive host mounts, and a
+- `anthropic-cybersecurity/detecting-container-escape-with-falco-rules` — Writes and tunes Falco rule syntax for container escape detection - conditions, macros, lists, priorities, and output fields - covering host
+- `anthropic-cybersecurity/detecting-container-runtime-threats-with-falco` — Deploys and operates Falco with the modern eBPF driver in Kubernetes and Docker, covering driver selection, Helm installation, output channe
+- `anthropic-cybersecurity/detecting-credential-dumping-techniques` — Detect LSASS credential dumping, SAM database extraction, and NTDS.dit theft (e.g. via Mimikatz) using Sysmon Event ID 10 process-access log
+- `anthropic-cybersecurity/detecting-cryptomining-in-cloud` — This skill teaches security teams how to detect and respond to unauthorized
+- `anthropic-cybersecurity/detecting-data-and-model-poisoning` — Identify poisoned training data and backdoored ML models across the pipeline using IBM's Adversarial Robustness Toolbox (activation clusteri
+- `anthropic-cybersecurity/detecting-dcsync-attack-in-active-directory` — Detect DCSync attacks (MITRE T1003.006) where adversaries abuse Active Directory replication privileges to extract password hashes, by audit
+- `anthropic-cybersecurity/detecting-deepfake-audio-in-vishing-attacks` — Detect AI-generated deepfake audio used in voice phishing (vishing) by extracting spectral features (MFCC, spectral centroid, spectral contr
+- `anthropic-cybersecurity/detecting-dependency-confusion` — Detect and prevent dependency confusion (public-over-private package name resolution) in npm, PyPI, and Maven by enumerating claimable inter
+- `anthropic-cybersecurity/detecting-dll-sideloading-attacks` — Detect DLL side-loading and search-order hijacking (MITRE T1574) where adversaries plant malicious DLLs for legitimate signed applications t
+- `anthropic-cybersecurity/detecting-dnp3-protocol-anomalies` — Detect anomalies in DNP3 communications used in SCADA/ICS systems by monitoring unauthorized control commands, firmware update attempts, pro
+- `anthropic-cybersecurity/detecting-dns-exfiltration-with-dns-query-analysis` — Detect data exfiltration via DNS tunneling (tools like iodine, dnscat2, dns2tcp) by analyzing query entropy, subdomain length, query volume 
+- `anthropic-cybersecurity/detecting-email-account-compromise` — Detect compromised O365 and Google Workspace email accounts by analyzing Unified Audit Logs and Azure AD sign-in logs for impossible travel,
 - `anthropic-cybersecurity/detecting-email-forwarding-rules-attack` — Detect malicious inbox/mail-flow forwarding rules that adversaries create to maintain
-- `anthropic-cybersecurity/detecting-entra-offensive-tools-in-graph-logs` — Hunt AADGraphActivityLogs and MicrosoftGraphActivityLogs in Microsoft Sentinel/Log Analytics using K
-- `anthropic-cybersecurity/detecting-evasion-techniques-in-endpoint-logs` — 'Detects defense evasion techniques used by adversaries in endpoint logs
+- `anthropic-cybersecurity/detecting-entra-offensive-tools-in-graph-logs` — Hunt AADGraphActivityLogs and MicrosoftGraphActivityLogs in Microsoft Sentinel/Log Analytics using KQL to fingerprint offensive Entra ID enu
+- `anthropic-cybersecurity/detecting-evasion-techniques-in-endpoint-logs` — Detects defense evasion techniques used by adversaries in endpoint logs
 - `anthropic-cybersecurity/detecting-exfiltration-over-dns-with-zeek` — Detect DNS-based data exfiltration by analyzing Zeek dns.log for high-entropy
-- `anthropic-cybersecurity/detecting-fileless-attacks-on-endpoints` — 'Detects fileless malware and in-memory attacks that execute entirely
-- `anthropic-cybersecurity/detecting-fileless-malware-techniques` — 'Detects and analyzes fileless malware that operates entirely in memory
+- `anthropic-cybersecurity/detecting-fileless-attacks-on-endpoints` — Detects fileless malware and in-memory attacks that execute entirely
+- `anthropic-cybersecurity/detecting-fileless-malware-techniques` — Detects and analyzes fileless malware that operates entirely in memory
 - `anthropic-cybersecurity/detecting-golden-ticket-attacks-in-kerberos-logs` — Detect Golden Ticket attacks in Active Directory using Splunk and KQL queries
 - `anthropic-cybersecurity/detecting-golden-ticket-forgery` — Detect Kerberos Golden Ticket forgery (e.g. Mimikatz-forged tickets) by analyzing
 - `anthropic-cybersecurity/detecting-indirect-prompt-injection` — Detect and defend against indirect prompt injection hidden in web pages, documents,
-- `anthropic-cybersecurity/detecting-insider-data-exfiltration-via-dlp` — 'Detects insider data exfiltration by analyzing DLP policy violations,
+- `anthropic-cybersecurity/detecting-insider-data-exfiltration-via-dlp` — Detects insider data exfiltration by analyzing DLP policy violations,
 - `anthropic-cybersecurity/detecting-insider-threat-behaviors` — Detect insider threat behavioral indicators including unusual data access,
 - `anthropic-cybersecurity/detecting-insider-threat-with-ueba` — Implement User and Entity Behavior Analytics (UEBA) using Elasticsearch/OpenSearch
 - `anthropic-cybersecurity/detecting-kerberoasting-attacks` — Detect Kerberoasting attacks by monitoring for anomalous Kerberos TGS
-- `anthropic-cybersecurity/detecting-lateral-movement-in-network` — 'Identifies lateral movement techniques in enterprise networks by analyzing
+- `anthropic-cybersecurity/detecting-lateral-movement-in-network` — Identifies lateral movement techniques in enterprise networks by analyzing
 - `anthropic-cybersecurity/detecting-lateral-movement-with-splunk` — Detect adversary lateral movement across networks using Splunk SPL queries
-- `anthropic-cybersecurity/detecting-lateral-movement-with-zeek` — 'Detect lateral movement in network traffic using Zeek (formerly Bro)
-- `anthropic-cybersecurity/detecting-living-off-the-land-attacks` — 'Detect abuse of legitimate Windows binaries (LOLBins) used for living
+- `anthropic-cybersecurity/detecting-lateral-movement-with-zeek` — Detect lateral movement in network traffic using Zeek (formerly Bro)
+- `anthropic-cybersecurity/detecting-living-off-the-land-attacks` — Detect abuse of legitimate Windows binaries (LOLBins) used for living
 - `anthropic-cybersecurity/detecting-living-off-the-land-with-lolbas` — Detect Living Off the Land Binaries (LOLBins/LOLBAS) abuse including
-- `anthropic-cybersecurity/detecting-malicious-npm-packages` — Triage npm packages and lockfiles for install-script malware, credential exfiltration, and worming b
-- `anthropic-cybersecurity/detecting-malicious-scheduled-tasks-with-sysmon` — 'Detect malicious scheduled task creation and modification using Sysmon
-- `anthropic-cybersecurity/detecting-mimikatz-execution-patterns` — Detect Mimikatz credential-dumping activity via command-line pattern matching, LSASS access signatur
-- `anthropic-cybersecurity/detecting-misconfigured-azure-storage` — Audit Azure Storage accounts for public blob containers, missing encryption, overly permissive SAS t
-- `anthropic-cybersecurity/detecting-mobile-malware-behavior` — 'Detects and analyzes malicious behavior in mobile applications through
-- `anthropic-cybersecurity/detecting-modbus-command-injection-attacks` — Detect command injection against Modbus TCP/RTU in ICS/SCADA environments by monitoring unauthorized
-- `anthropic-cybersecurity/detecting-modbus-protocol-anomalies` — Detect anomalies in Modbus/TCP and Modbus RTU industrial traffic via function code monitoring, regis
-- `anthropic-cybersecurity/detecting-model-extraction-attacks` — Detect MITRE ATLAS AML.T0024 attacks (model stealing, inversion, membership inference) performed via
-- `anthropic-cybersecurity/detecting-network-anomalies-with-zeek` — Deploy and configure Zeek (formerly Bro) to passively analyze network traffic, generate structured c
+- `anthropic-cybersecurity/detecting-malicious-npm-packages` — Triage npm packages and lockfiles for install-script malware, credential exfiltration, and worming behavior using GuardDog, manual tarball i
+- `anthropic-cybersecurity/detecting-malicious-scheduled-tasks-with-sysmon` — Detect malicious scheduled task creation and modification using Sysmon
+- `anthropic-cybersecurity/detecting-mimikatz-execution-patterns` — Detect Mimikatz credential-dumping activity via command-line pattern matching, LSASS access signatures, binary/hash indicators, and in-memor
+- `anthropic-cybersecurity/detecting-misconfigured-azure-storage` — Audit Azure Storage accounts for public blob containers, missing encryption, overly permissive SAS tokens, disabled logging, and network acc
+- `anthropic-cybersecurity/detecting-mobile-malware-behavior` — Detects and analyzes malicious behavior in mobile applications through
+- `anthropic-cybersecurity/detecting-modbus-command-injection-attacks` — Detect command injection against Modbus TCP/RTU in ICS/SCADA environments by monitoring unauthorized writes, anomalous function codes, malfo
+- `anthropic-cybersecurity/detecting-modbus-protocol-anomalies` — Detect anomalies in Modbus/TCP and Modbus RTU industrial traffic via function code monitoring, register range validation, timing analysis, a
+- `anthropic-cybersecurity/detecting-model-extraction-attacks` — Detect MITRE ATLAS AML.T0024 attacks (model stealing, inversion, membership inference) performed via inference-API abuse, by monitoring per-
+- `anthropic-cybersecurity/detecting-network-anomalies-with-zeek` — Deploy and configure Zeek (formerly Bro) to passively analyze network traffic, generate structured connection/DNS/HTTP/SSL/file logs, detect
 - `anthropic-cybersecurity/detecting-network-scanning-with-ids-signatures` — Detect network reconnaissance and port scanning using Suricata and Snort
-- `anthropic-cybersecurity/detecting-ntlm-relay-with-event-correlation` — Detect NTLM relay attacks (T1557.001) by correlating Windows Event 4624 LogonType 3 for IP-to-hostna
-- `anthropic-cybersecurity/detecting-oauth-token-theft` — Detect and respond to OAuth token theft and replay in Microsoft Entra ID (Azure AD), covering access
-- `anthropic-cybersecurity/detecting-pass-the-hash-attacks` — Detect Pass-the-Hash (T1550.002) attacks by analyzing NTLM authentication patterns, flagging Type 3 
-- `anthropic-cybersecurity/detecting-pass-the-ticket-attacks` — Detect Kerberos Pass-the-Ticket (PtT) attacks by analyzing Windows Event IDs 4768, 4769, and 4771 fo
-- `anthropic-cybersecurity/detecting-port-scanning-with-fail2ban` — 'Configures Fail2ban with custom filters and actions to detect port scanning
-- `anthropic-cybersecurity/detecting-privilege-escalation-attempts` — Detect privilege escalation attempts across Windows and Linux, including access token manipulation, 
-- `anthropic-cybersecurity/detecting-privilege-escalation-in-kubernetes-pods` — >-
+- `anthropic-cybersecurity/detecting-ntlm-relay-with-event-correlation` — Detect NTLM relay attacks (T1557.001) by correlating Windows Event 4624 LogonType 3 for IP-to-hostname mismatches, identifying Responder/LLM
+- `anthropic-cybersecurity/detecting-oauth-token-theft` — Detect and respond to OAuth token theft and replay in Microsoft Entra ID (Azure AD), covering access token theft, refresh token replay, Prim
+- `anthropic-cybersecurity/detecting-pass-the-hash-attacks` — Detect Pass-the-Hash (T1550.002) attacks by analyzing NTLM authentication patterns, flagging Type 3 logons using NTLM where Kerberos would b
+- `anthropic-cybersecurity/detecting-pass-the-ticket-attacks` — Detect Kerberos Pass-the-Ticket (PtT) attacks by analyzing Windows Event IDs 4768, 4769, and 4771 for anomalous ticket usage patterns, with 
+- `anthropic-cybersecurity/detecting-port-scanning-with-fail2ban` — Configures Fail2ban with custom filters and actions to detect port scanning
+- `anthropic-cybersecurity/detecting-privilege-escalation-attempts` — Detect privilege escalation attempts across Windows and Linux, including access token manipulation, UAC bypass, unquoted service path abuse,
+- `anthropic-cybersecurity/detecting-privilege-escalation-in-kubernetes-pods` — Detects and prevents privilege escalation inside Kubernetes pods by combining admission control (OPA policies), runtime monitoring (Falco), 
 - `anthropic-cybersecurity/detecting-process-hollowing-technique` — Detect process hollowing (MITRE T1055.012) by analyzing memory-mapped
-- `anthropic-cybersecurity/detecting-process-injection-techniques` — 'Detects and analyzes process injection techniques used by malware including
+- `anthropic-cybersecurity/detecting-process-injection-techniques` — Detects and analyzes process injection techniques used by malware including
 - `anthropic-cybersecurity/detecting-qr-code-phishing-with-email-security` — Detect and prevent QR code phishing (quishing) attacks that embed
-- `anthropic-cybersecurity/detecting-ransomware-encryption-behavior` — 'Detects ransomware encryption activity in real time using entropy
-- `anthropic-cybersecurity/detecting-ransomware-precursors-in-network` — 'Detects early-stage ransomware indicators in network traffic before
+- `anthropic-cybersecurity/detecting-ransomware-encryption-behavior` — Detects ransomware encryption activity in real time using entropy
+- `anthropic-cybersecurity/detecting-ransomware-precursors-in-network` — Detects early-stage ransomware indicators in network traffic before
 - `anthropic-cybersecurity/detecting-rdp-brute-force-attacks` — Detect RDP brute force attacks by parsing Windows Security Event Logs
-- `anthropic-cybersecurity/detecting-rootkit-activity` — 'Detects rootkit presence on compromised systems by identifying hidden
-- `anthropic-cybersecurity/detecting-s3-data-exfiltration-attempts` — 'Detecting data exfiltration attempts from AWS S3 buckets by analyzing
+- `anthropic-cybersecurity/detecting-rootkit-activity` — Detects rootkit presence on compromised systems by identifying hidden
+- `anthropic-cybersecurity/detecting-s3-data-exfiltration-attempts` — Detecting data exfiltration attempts from AWS S3 buckets by analyzing
 - `anthropic-cybersecurity/detecting-secure-boot-bypass` — Detect UEFI Secure Boot bypasses and bootkits such as BlackLotus and
-- `anthropic-cybersecurity/detecting-serverless-function-injection` — 'Detects and prevents code injection attacks targeting serverless functions
+- `anthropic-cybersecurity/detecting-serverless-function-injection` — Detects and prevents code injection attacks targeting serverless functions
 - `anthropic-cybersecurity/detecting-service-account-abuse` — Detect abuse of service accounts by hunting for anomalous interactive
 - `anthropic-cybersecurity/detecting-shadow-api-endpoints` — Discover and inventory shadow API endpoints that operate outside
 - `anthropic-cybersecurity/detecting-shadow-it-cloud-usage` — Detect unauthorized SaaS and cloud service usage (shadow IT) by parsing
 - `anthropic-cybersecurity/detecting-spearphishing-with-email-gateway` — Detect and block spearphishing emails that use personalized, researched
 - `anthropic-cybersecurity/detecting-sql-injection-via-waf-logs` — Analyze WAF (ModSecurity/AWS WAF/Cloudflare) logs to detect SQL injection
-- `anthropic-cybersecurity/detecting-stuxnet-style-attacks` — 'Detects sophisticated cyber-physical attacks that follow the Stuxnet
-- `anthropic-cybersecurity/detecting-supply-chain-attacks-in-ci-cd` — 'Scans GitHub Actions workflows and CI/CD pipeline configurations for
+- `anthropic-cybersecurity/detecting-stuxnet-style-attacks` — Detects sophisticated cyber-physical attacks that follow the Stuxnet
+- `anthropic-cybersecurity/detecting-supply-chain-attacks-in-ci-cd` — Scans GitHub Actions workflows and CI/CD pipeline configurations for
 - `anthropic-cybersecurity/detecting-suspicious-oauth-application-consent` — Detect risky OAuth application consent grants in Azure AD / Microsoft
 - `anthropic-cybersecurity/detecting-suspicious-powershell-execution` — Hunt for suspicious PowerShell execution (T1059.001) such as encoded commands,
 - `anthropic-cybersecurity/detecting-t1003-credential-dumping-with-edr` — Detect OS credential dumping (MITRE T1003) targeting LSASS memory, the SAM
 - `anthropic-cybersecurity/detecting-t1055-process-injection-with-sysmon` — Detect process injection techniques (T1055) - including DLL injection, process
 - `anthropic-cybersecurity/detecting-t1548-abuse-elevation-control-mechanism` — Detect abuse of elevation control mechanisms (T1548), including Windows UAC
-- `anthropic-cybersecurity/detecting-typosquatting-packages-in-npm-pypi` — 'Detects typosquatting attacks in npm and PyPI package registries by
-- `anthropic-cybersecurity/detecting-typosquatting-packages` — Flag misspelled, brandjacked, and typosquatted package names across npm, PyPI, and crates.io before 
+- `anthropic-cybersecurity/detecting-typosquatting-packages-in-npm-pypi` — Detects typosquatting attacks in npm and PyPI package registries by
+- `anthropic-cybersecurity/detecting-typosquatting-packages` — Flag misspelled, brandjacked, and typosquatted package names across npm, PyPI, and crates.io before installation, using edit-distance, keybo
 - `anthropic-cybersecurity/detecting-wmi-persistence` — Detect WMI event subscription persistence (MITRE T1546.003) by analyzing Sysmon
 - `anthropic-cybersecurity/emulating-cloud-attacks-with-stratus-red-team` — Install and run Stratus Red Team to detonate granular, MITRE ATT&CK-mapped
 - `anthropic-cybersecurity/enumerating-cloud-with-cloudfox` — Run CloudFox's read-only Describe/List/Get enumeration (all-checks,
 - `anthropic-cybersecurity/eradicating-malware-from-infected-systems` — Systematically map and remove malware, backdoors, and attacker persistence
-- `anthropic-cybersecurity/escaping-containers-to-host` — >-
-- `anthropic-cybersecurity/evaluating-threat-intelligence-platforms` — 'Evaluates and selects Threat Intelligence Platform (TIP) products based
-- `anthropic-cybersecurity/executing-active-directory-attack-simulation` — 'Executes authorized attack simulations against Active Directory environments
-- `anthropic-cybersecurity/executing-nist-rmf-authorization-to-operate` — >-
-- `anthropic-cybersecurity/executing-phishing-simulation-campaign` — 'Executes authorized phishing simulation campaigns to assess an organization''s
+- `anthropic-cybersecurity/escaping-containers-to-host` — Exploits privileged pods, host mounts, runC CVEs, and exposed Docker sockets to break out of a container and reach the underlying host durin
+- `anthropic-cybersecurity/evaluating-threat-intelligence-platforms` — Evaluates and selects Threat Intelligence Platform (TIP) products based
+- `anthropic-cybersecurity/executing-active-directory-attack-simulation` — Executes authorized attack simulations against Active Directory environments
+- `anthropic-cybersecurity/executing-nist-rmf-authorization-to-operate` — Drive a federal system through the NIST Risk Management Framework (SP 800-37 Rev 2) to an Authorization to Operate (ATO): Prepare, Categoriz
+- `anthropic-cybersecurity/executing-phishing-simulation-campaign` — Executes authorized phishing simulation campaigns to assess an organization''s
 - `anthropic-cybersecurity/executing-red-team-engagement-planning` — Build the foundational red team engagement plan - scope definition, Rules
-- `anthropic-cybersecurity/executing-red-team-exercise` — 'Run a stealthy, MITRE ATT&CK-mapped adversary emulation against an organization''s
+- `anthropic-cybersecurity/executing-red-team-exercise` — Run a stealthy, MITRE ATT&CK-mapped adversary emulation against an organization''s
 - `anthropic-cybersecurity/exploiting-active-directory-certificate-services-esc1` — Exploit misconfigured Active Directory Certificate Services (AD CS) ESC1
 - `anthropic-cybersecurity/exploiting-active-directory-with-bloodhound` — BloodHound is a graph-based Active Directory reconnaissance tool that
-- `anthropic-cybersecurity/exploiting-adcs-with-certipy` — Use Certipy to enumerate AD CS certificate authorities and templates over LDAP/RPC, then exploit ESC
-- `anthropic-cybersecurity/exploiting-api-injection-vulnerabilities` — >-
-- `anthropic-cybersecurity/exploiting-aws-with-pacu` — >-
-- `anthropic-cybersecurity/exploiting-bgp-hijacking-vulnerabilities` — 'Analyzes and simulates BGP hijacking scenarios in authorized lab environments
-- `anthropic-cybersecurity/exploiting-broken-function-level-authorization` — >-
-- `anthropic-cybersecurity/exploiting-broken-link-hijacking` — >-
-- `anthropic-cybersecurity/exploiting-constrained-delegation-abuse` — >-
-- `anthropic-cybersecurity/exploiting-deeplink-vulnerabilities` — 'Tests and exploits deep link (URL scheme and App Link) vulnerabilities
-- `anthropic-cybersecurity/exploiting-excessive-data-exposure-in-api` — >-
-- `anthropic-cybersecurity/exploiting-http-request-smuggling` — >-
-- `anthropic-cybersecurity/exploiting-idor-vulnerabilities` — >-
-- `anthropic-cybersecurity/exploiting-insecure-data-storage-in-mobile` — 'Identifies and exploits insecure local data storage vulnerabilities
+- `anthropic-cybersecurity/exploiting-adcs-with-certipy` — Use Certipy to enumerate AD CS certificate authorities and templates over LDAP/RPC, then exploit ESC1-ESC16 misconfigurations - SAN abuse, N
+- `anthropic-cybersecurity/exploiting-api-injection-vulnerabilities` — Tests API parameters, headers, and request bodies for injection flaws — SQL injection, NoSQL injection, OS command injection, LDAP injection
+- `anthropic-cybersecurity/exploiting-aws-with-pacu` — Runs the Pacu AWS exploitation framework end-to-end — session and credential setup, IAM enumeration, automated privilege-escalation scanning
+- `anthropic-cybersecurity/exploiting-bgp-hijacking-vulnerabilities` — Analyzes and simulates BGP hijacking scenarios in authorized lab environments
+- `anthropic-cybersecurity/exploiting-broken-function-level-authorization` — Tests APIs for Broken Function Level Authorization (OWASP API5:2023) by identifying admin and privileged endpoints, then reaching them with 
+- `anthropic-cybersecurity/exploiting-broken-link-hijacking` — Discovers and exploits broken link hijacking by spidering a site (Burp Suite Spider, Scrapy, curl scraping), extracting referenced external 
+- `anthropic-cybersecurity/exploiting-constrained-delegation-abuse` — Exploits Kerberos Constrained Delegation misconfigurations in Active Directory using Impacket's findDelegation.py and getST.py (or Rubeus/Ke
+- `anthropic-cybersecurity/exploiting-deeplink-vulnerabilities` — Tests and exploits deep link (URL scheme and App Link) vulnerabilities
+- `anthropic-cybersecurity/exploiting-excessive-data-exposure-in-api` — Tests APIs for excessive data exposure (OWASP API3:2023) by intercepting raw API responses and comparing them against what the UI actually r
+- `anthropic-cybersecurity/exploiting-http-request-smuggling` — Detects and exploits HTTP request smuggling caused by Content-Length/Transfer-Encoding parsing discrepancies between front-end and back-end 
+- `anthropic-cybersecurity/exploiting-idor-vulnerabilities` — Identifies and exploits Insecure Direct Object Reference (IDOR) vulnerabilities by manipulating object identifiers (numeric IDs, UUIDs, slug
+- `anthropic-cybersecurity/exploiting-insecure-data-storage-in-mobile` — Identifies and exploits insecure local data storage vulnerabilities
 - `anthropic-cybersecurity/exploiting-insecure-deserialization` — Identifying and exploiting insecure deserialization vulnerabilities in
-- `anthropic-cybersecurity/exploiting-ipv6-vulnerabilities` — 'Identifies and exploits IPv6-specific vulnerabilities including SLAAC
-- `anthropic-cybersecurity/exploiting-jwt-algorithm-confusion-attack` — >-
-- `anthropic-cybersecurity/exploiting-kerberoasting-with-impacket` — >-
-- `anthropic-cybersecurity/exploiting-mass-assignment-in-rest-apis` — >-
-- `anthropic-cybersecurity/exploiting-ms17-010-eternalblue-vulnerability` — >-
+- `anthropic-cybersecurity/exploiting-ipv6-vulnerabilities` — Identifies and exploits IPv6-specific vulnerabilities including SLAAC
+- `anthropic-cybersecurity/exploiting-jwt-algorithm-confusion-attack` — Exploits JWT algorithm confusion where the server's verification library trusts the alg named in the token header, by switching RS256 to HS2
+- `anthropic-cybersecurity/exploiting-kerberoasting-with-impacket` — Performs Kerberoasting (MITRE ATT&CK T1558.003) using Impacket's GetUserSPNs.py to request Kerberos TGS tickets for SPN-registered service a
+- `anthropic-cybersecurity/exploiting-mass-assignment-in-rest-apis` — Discovers and exploits mass assignment (autobinding) in REST APIs by injecting unexpected or hidden parameters (e.g. role, isAdmin, plan) in
+- `anthropic-cybersecurity/exploiting-ms17-010-eternalblue-vulnerability` — Detects and exploits MS17-010 (EternalBlue), a critical remote code execution flaw in Microsoft's SMBv1 implementation, using Nmap's ms-17-0
 - `anthropic-cybersecurity/exploiting-nopac-cve-2021-42278-42287` — Exploits the noPac Active Directory privilege-escalation chain (CVE-2021-42278
 - `anthropic-cybersecurity/exploiting-nosql-injection-vulnerabilities` — Detects and exploits NoSQL injection vulnerabilities in MongoDB, CouchDB,
 - `anthropic-cybersecurity/exploiting-oauth-misconfiguration` — Identifying and exploiting OAuth 2.0 and OpenID Connect misconfigurations
 - `anthropic-cybersecurity/exploiting-prototype-pollution-in-javascript` — Detects and exploits JavaScript prototype pollution vulnerabilities
 - `anthropic-cybersecurity/exploiting-race-condition-vulnerabilities` — Detects and exploits race condition (TOCTOU) vulnerabilities in web
 - `anthropic-cybersecurity/exploiting-server-side-request-forgery` — Identifying and exploiting SSRF vulnerabilities to access internal services,
-- `anthropic-cybersecurity/exploiting-smb-vulnerabilities-with-metasploit` — 'Identifies and exploits SMB protocol vulnerabilities using Metasploit
-- `anthropic-cybersecurity/exploiting-sql-injection-vulnerabilities` — 'Identifies and exploits SQL injection vulnerabilities in web applications
+- `anthropic-cybersecurity/exploiting-smb-vulnerabilities-with-metasploit` — Identifies and exploits SMB protocol vulnerabilities using Metasploit
+- `anthropic-cybersecurity/exploiting-sql-injection-vulnerabilities` — Identifies and exploits SQL injection vulnerabilities in web applications
 - `anthropic-cybersecurity/exploiting-sql-injection-with-sqlmap` — Detecting and exploiting SQL injection vulnerabilities using sqlmap to
 - `anthropic-cybersecurity/exploiting-template-injection-vulnerabilities` — Detects and exploits Server-Side Template Injection (SSTI) vulnerabilities
 - `anthropic-cybersecurity/exploiting-type-juggling-vulnerabilities` — Exploits PHP type juggling vulnerabilities caused by loose (==) comparison
@@ -375,29 +375,29 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/extracting-config-from-agent-tesla-rat` — Extracts embedded configuration from Agent Tesla RAT samples, including
 - `anthropic-cybersecurity/extracting-credentials-from-memory-dump` — Extracts cached credentials, password hashes, Kerberos tickets, and
 - `anthropic-cybersecurity/extracting-iocs-from-malware-samples` — Extracts indicators of compromise (IOCs) from malware samples, including
-- `anthropic-cybersecurity/extracting-memory-artifacts-with-rekall` — 'Uses Rekall memory forensics framework to analyze memory dumps for process
+- `anthropic-cybersecurity/extracting-memory-artifacts-with-rekall` — Uses Rekall memory forensics framework to analyze memory dumps for process
 - `anthropic-cybersecurity/extracting-windows-event-logs-artifacts` — Extract, parse, and analyze Windows Event Logs (EVTX) using Chainsaw,
-- `anthropic-cybersecurity/fleet-hunting-with-velociraptor` — Deploy a Velociraptor server and agents, then author VQL (Velociraptor Query Language) artifacts and
-- `anthropic-cybersecurity/generating-and-analyzing-sboms` — Generate CycloneDX and SPDX SBOMs from container images and filesystems with Syft, correlate them to
-- `anthropic-cybersecurity/generating-forensic-timelines-with-hayabusa` — Run Hayabusa against collected Windows EVTX files to apply Sigma detection rules and produce a prior
-- `anthropic-cybersecurity/generating-threat-intelligence-reports` — 'Generates structured cyber threat intelligence reports at strategic,
-- `anthropic-cybersecurity/hardening-docker-containers-for-production` — >-
-- `anthropic-cybersecurity/hardening-docker-daemon-configuration` — >-
-- `anthropic-cybersecurity/hardening-linux-endpoint-with-cis-benchmark` — 'Hardens Linux endpoints using CIS Benchmark recommendations for Ubuntu,
-- `anthropic-cybersecurity/hardening-windows-endpoint-with-cis-benchmark` — 'Hardens Windows endpoints using CIS (Center for Internet Security) Benchmark
-- `anthropic-cybersecurity/hunting-advanced-persistent-threats` — 'Proactively hunts for Advanced Persistent Threat (APT) activity within
-- `anthropic-cybersecurity/hunting-bootkits-in-efi-system-partition` — Baseline the EFI System Partition and hunt malicious EFI binaries such as ESPecter, BlackLotus, Boot
-- `anthropic-cybersecurity/hunting-credential-stuffing-attacks` — 'Detects credential stuffing attacks by analyzing authentication logs
-- `anthropic-cybersecurity/hunting-evtx-with-chainsaw` — Run Chainsaw against collected Windows EVTX files to hunt with the SigmaHQ rule corpus, built-in det
-- `anthropic-cybersecurity/hunting-for-anomalous-powershell-execution` — 'Hunt for malicious PowerShell activity by analyzing Script Block Logging
+- `anthropic-cybersecurity/fleet-hunting-with-velociraptor` — Deploy a Velociraptor server and agents, then author VQL (Velociraptor Query Language) artifacts and run them as fleet-wide hunts, on-demand
+- `anthropic-cybersecurity/generating-and-analyzing-sboms` — Generate CycloneDX and SPDX SBOMs from container images and filesystems with Syft, correlate them to CVEs with Grype, and sign/attest them w
+- `anthropic-cybersecurity/generating-forensic-timelines-with-hayabusa` — Run Hayabusa against collected Windows EVTX files to apply Sigma detection rules and produce a prioritized, chronological CSV/JSON timeline 
+- `anthropic-cybersecurity/generating-threat-intelligence-reports` — Generates structured cyber threat intelligence reports at strategic,
+- `anthropic-cybersecurity/hardening-docker-containers-for-production` — Hardens Dockerfiles, images, and per-container runtime settings against the CIS Docker Benchmark v1.8.0: non-root users, dropped capabilitie
+- `anthropic-cybersecurity/hardening-docker-daemon-configuration` — Hardens the Docker daemon (dockerd) through /etc/docker/daemon.json with user namespace remapping, TLS client authentication, seccomp profil
+- `anthropic-cybersecurity/hardening-linux-endpoint-with-cis-benchmark` — Hardens Linux endpoints using CIS Benchmark recommendations for Ubuntu,
+- `anthropic-cybersecurity/hardening-windows-endpoint-with-cis-benchmark` — Hardens Windows endpoints using CIS (Center for Internet Security) Benchmark
+- `anthropic-cybersecurity/hunting-advanced-persistent-threats` — Proactively hunts for Advanced Persistent Threat (APT) activity within
+- `anthropic-cybersecurity/hunting-bootkits-in-efi-system-partition` — Baseline the EFI System Partition and hunt malicious EFI binaries such as ESPecter, BlackLotus, Bootkitty, and Glupteba by mounting the ESP,
+- `anthropic-cybersecurity/hunting-credential-stuffing-attacks` — Detects credential stuffing attacks by analyzing authentication logs
+- `anthropic-cybersecurity/hunting-evtx-with-chainsaw` — Run Chainsaw against collected Windows EVTX files to hunt with the SigmaHQ rule corpus, built-in detection rules, and high-speed keyword/reg
+- `anthropic-cybersecurity/hunting-for-anomalous-powershell-execution` — Hunt for malicious PowerShell activity by analyzing Script Block Logging
 - `anthropic-cybersecurity/hunting-for-beaconing-with-frequency-analysis` — Identify command-and-control beaconing patterns in network traffic by
-- `anthropic-cybersecurity/hunting-for-cobalt-strike-beacons` — Detect Cobalt Strike beacon command-and-control traffic using default TLS certificate signatures (se
+- `anthropic-cybersecurity/hunting-for-cobalt-strike-beacons` — Detect Cobalt Strike beacon command-and-control traffic using default TLS certificate signatures (serial 8BB00EE), JA3/JA3S/JARM fingerprint
 - `anthropic-cybersecurity/hunting-for-command-and-control-beaconing` — Detect C2 beaconing patterns in network traffic using frequency analysis,
-- `anthropic-cybersecurity/hunting-for-data-exfiltration-indicators` — Hunt for data exfiltration by analyzing Zeek and Suricata network telemetry for unusual data flows, 
-- `anthropic-cybersecurity/hunting-for-data-staging-before-exfiltration` — Detect data-staging activity (MITRE ATT&CK T1074) by analyzing EDR/Sysmon process-creation and file-
-- `anthropic-cybersecurity/hunting-for-dcom-lateral-movement` — 'Hunt for DCOM-based lateral movement (MITRE ATT&CK T1021.003) by detecting
-- `anthropic-cybersecurity/hunting-for-dcsync-attacks` — Detect DCSync attacks (MITRE ATT&CK T1003.006) by analyzing Windows Event ID 4662 (AccessMask 0x100)
-- `anthropic-cybersecurity/hunting-for-defense-evasion-via-timestomping` — 'Detect NTFS timestamp manipulation (MITRE T1070.006) by comparing $STANDARD_INFORMATION
+- `anthropic-cybersecurity/hunting-for-data-exfiltration-indicators` — Hunt for data exfiltration by analyzing Zeek and Suricata network telemetry for unusual data flows, DNS tunneling via large/frequent TXT que
+- `anthropic-cybersecurity/hunting-for-data-staging-before-exfiltration` — Detect data-staging activity (MITRE ATT&CK T1074) by analyzing EDR/Sysmon process-creation and file-system telemetry (Event ID 4688, Sysmon 
+- `anthropic-cybersecurity/hunting-for-dcom-lateral-movement` — Hunt for DCOM-based lateral movement (MITRE ATT&CK T1021.003) by detecting
+- `anthropic-cybersecurity/hunting-for-dcsync-attacks` — Detect DCSync attacks (MITRE ATT&CK T1003.006) by analyzing Windows Event ID 4662 (AccessMask 0x100) for DS-Replication-Get-Changes and DS-R
+- `anthropic-cybersecurity/hunting-for-defense-evasion-via-timestomping` — Detect NTFS timestamp manipulation (MITRE T1070.006) by comparing $STANDARD_INFORMATION
 - `anthropic-cybersecurity/hunting-for-dns-based-persistence` — Hunts for DNS-based persistence mechanisms such as DNS hijacking, dangling
 - `anthropic-cybersecurity/hunting-for-dns-tunneling-with-zeek` — Detects DNS tunneling and covert-channel data exfiltration by analyzing
 - `anthropic-cybersecurity/hunting-for-domain-fronting-c2-traffic` — Detects domain fronting C2 traffic by analyzing SNI-vs-HTTP-Host-header
@@ -411,206 +411,206 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/hunting-for-process-injection-techniques` — Detects process injection techniques (MITRE T1055) — including
 - `anthropic-cybersecurity/hunting-for-registry-persistence-mechanisms` — Hunts for registry-based persistence mechanisms (MITRE T1547) in Windows
 - `anthropic-cybersecurity/hunting-for-registry-run-key-persistence` — Detect MITRE ATT&CK T1547.001 registry Run key persistence by analyzing
-- `anthropic-cybersecurity/hunting-for-scheduled-task-persistence` — Runs a hypothesis-driven threat hunt for Windows Scheduled Task persistence (T1053), guiding SIEM/ED
-- `anthropic-cybersecurity/hunting-for-shadow-copy-deletion` — Runs a hypothesis-driven threat hunt for Volume Shadow Copy deletion (T1490) by querying SIEM/EDR te
+- `anthropic-cybersecurity/hunting-for-scheduled-task-persistence` — Runs a hypothesis-driven threat hunt for Windows Scheduled Task persistence (T1053), guiding SIEM/EDR queries against task creation events (
+- `anthropic-cybersecurity/hunting-for-shadow-copy-deletion` — Runs a hypothesis-driven threat hunt for Volume Shadow Copy deletion (T1490) by querying SIEM/EDR telemetry for vssadmin, wmic shadowcopy, a
 - `anthropic-cybersecurity/hunting-for-spearphishing-indicators` — Hunt for spearphishing campaign indicators across email logs, endpoint
-- `anthropic-cybersecurity/hunting-for-startup-folder-persistence` — Detects T1547.001 startup folder persistence by monitoring Windows startup directories for suspiciou
-- `anthropic-cybersecurity/hunting-for-supply-chain-compromise` — Runs a hypothesis-driven threat hunt for supply-chain compromise (T1195) by querying SIEM/EDR logs f
-- `anthropic-cybersecurity/hunting-for-suspicious-scheduled-tasks` — Hunts for adversary persistence and execution via Windows scheduled tasks (T1053.005) by analyzing S
-- `anthropic-cybersecurity/hunting-for-t1098-account-manipulation` — Hunts for MITRE ATT&CK T1098 account manipulation - shadow admin creation, SID history injection, gr
-- `anthropic-cybersecurity/hunting-for-unusual-network-connections` — Runs a hypothesis-driven threat hunt for command-and-control activity (T1071) by querying SIEM/EDR n
-- `anthropic-cybersecurity/hunting-for-unusual-service-installations` — Detects suspicious Windows service installations (MITRE ATT&CK T1543.003) by parsing System event lo
-- `anthropic-cybersecurity/hunting-for-webshell-activity` — Runs a hypothesis-driven threat hunt for web shell deployment (T1505.003) on internet-facing servers
-- `anthropic-cybersecurity/hunting-saas-sso-token-abuse` — Hunts for stolen-session and OAuth/PRT token replay (T1550.001) by correlating Microsoft Entra ID Si
-- `anthropic-cybersecurity/implementing-aes-encryption-for-data-at-rest` — Guides implementing AES-256 encryption in GCM mode (FIPS 197) for files and data stores at rest, cov
-- `anthropic-cybersecurity/implementing-alert-fatigue-reduction` — 'Implements strategies to reduce SOC alert fatigue by tuning detection
-- `anthropic-cybersecurity/implementing-anti-phishing-training-program` — Guides designing, deploying, and measuring an anti-phishing security awareness program - baseline ph
-- `anthropic-cybersecurity/implementing-anti-ransomware-group-policy` — 'Configures Windows Group Policy Objects to block ransomware execution
+- `anthropic-cybersecurity/hunting-for-startup-folder-persistence` — Detects T1547.001 startup folder persistence by monitoring Windows startup directories for suspicious file creation, cross-referencing Autor
+- `anthropic-cybersecurity/hunting-for-supply-chain-compromise` — Runs a hypothesis-driven threat hunt for supply-chain compromise (T1195) by querying SIEM/EDR logs for trojanized software updates, compromi
+- `anthropic-cybersecurity/hunting-for-suspicious-scheduled-tasks` — Hunts for adversary persistence and execution via Windows scheduled tasks (T1053.005) by analyzing Security Event ID 4698 task-creation even
+- `anthropic-cybersecurity/hunting-for-t1098-account-manipulation` — Hunts for MITRE ATT&CK T1098 account manipulation - shadow admin creation, SID history injection, group membership changes, and credential m
+- `anthropic-cybersecurity/hunting-for-unusual-network-connections` — Runs a hypothesis-driven threat hunt for command-and-control activity (T1071) by querying SIEM/EDR network telemetry for anomalous outbound 
+- `anthropic-cybersecurity/hunting-for-unusual-service-installations` — Detects suspicious Windows service installations (MITRE ATT&CK T1543.003) by parsing System event log Event ID 7045, analyzing service binar
+- `anthropic-cybersecurity/hunting-for-webshell-activity` — Runs a hypothesis-driven threat hunt for web shell deployment (T1505.003) on internet-facing servers by analyzing file creation in web direc
+- `anthropic-cybersecurity/hunting-saas-sso-token-abuse` — Hunts for stolen-session and OAuth/PRT token replay (T1550.001) by correlating Microsoft Entra ID SigninLogs SessionId/UniqueTokenIdentifier
+- `anthropic-cybersecurity/implementing-aes-encryption-for-data-at-rest` — Guides implementing AES-256 encryption in GCM mode (FIPS 197) for files and data stores at rest, covering key derivation, IV/nonce managemen
+- `anthropic-cybersecurity/implementing-alert-fatigue-reduction` — Implements strategies to reduce SOC alert fatigue by tuning detection
+- `anthropic-cybersecurity/implementing-anti-phishing-training-program` — Guides designing, deploying, and measuring an anti-phishing security awareness program - baseline phishing simulations, interactive training
+- `anthropic-cybersecurity/implementing-anti-ransomware-group-policy` — Configures Windows Group Policy Objects to block ransomware execution
 - `anthropic-cybersecurity/implementing-api-abuse-detection-with-rate-limiting` — Implements API abuse detection using token bucket, sliding window, and
-- `anthropic-cybersecurity/implementing-api-gateway-security-controls` — 'Configures API gateways such as Kong, AWS API Gateway, Azure APIM,
-- `anthropic-cybersecurity/implementing-api-key-security-controls` — 'Implements secure API key generation with sufficient entropy, server-side
-- `anthropic-cybersecurity/implementing-api-rate-limiting-and-throttling` — 'Implements API rate limiting and throttling with token bucket, sliding
+- `anthropic-cybersecurity/implementing-api-gateway-security-controls` — Configures API gateways such as Kong, AWS API Gateway, Azure APIM,
+- `anthropic-cybersecurity/implementing-api-key-security-controls` — Implements secure API key generation with sufficient entropy, server-side
+- `anthropic-cybersecurity/implementing-api-rate-limiting-and-throttling` — Implements API rate limiting and throttling with token bucket, sliding
 - `anthropic-cybersecurity/implementing-api-schema-validation-security` — Implements API schema validation using OpenAPI Specification and JSON
 - `anthropic-cybersecurity/implementing-api-security-posture-management` — Implements API Security Posture Management (API-SPM) to continuously
 - `anthropic-cybersecurity/implementing-api-security-testing-with-42crunch` — Implements API security testing on the 42Crunch platform, combining
 - `anthropic-cybersecurity/implementing-api-threat-protection-with-apigee` — Implements API threat protection using Google Apigee reverse-proxy
-- `anthropic-cybersecurity/implementing-application-whitelisting-with-applocker` — 'Implements application whitelisting using Windows AppLocker to restrict
+- `anthropic-cybersecurity/implementing-application-whitelisting-with-applocker` — Implements application whitelisting using Windows AppLocker to restrict
 - `anthropic-cybersecurity/implementing-aqua-security-for-container-scanning` — Deploy Aqua Security's Trivy scanner to detect vulnerabilities, misconfigurations,
 - `anthropic-cybersecurity/implementing-attack-path-analysis-with-xm-cyber` — Deploys XM Cyber's continuous exposure management platform to build
-- `anthropic-cybersecurity/implementing-attack-surface-management` — 'Implements external attack surface management (EASM) using Shodan, Censys,
-- `anthropic-cybersecurity/implementing-aws-config-rules-for-compliance` — 'Implements AWS Config managed and custom rules for continuous compliance
+- `anthropic-cybersecurity/implementing-attack-surface-management` — Implements external attack surface management (EASM) using Shodan, Censys,
+- `anthropic-cybersecurity/implementing-aws-config-rules-for-compliance` — Implements AWS Config managed and custom rules for continuous compliance
 - `anthropic-cybersecurity/implementing-aws-iam-permission-boundaries` — Configures AWS IAM permission boundaries that cap the maximum permissions
-- `anthropic-cybersecurity/implementing-aws-macie-for-data-classification` — Enable and configure Amazon Macie via AWS CLI/Terraform to discover, classify, and protect sensitive
-- `anthropic-cybersecurity/implementing-aws-nitro-enclave-security` — 'Build AWS Nitro Enclave confidential computing environments using nitro-cli
-- `anthropic-cybersecurity/implementing-aws-security-hub-compliance` — 'Deploy AWS Security Hub, backed by AWS Config, to aggregate findings
-- `anthropic-cybersecurity/implementing-aws-security-hub` — 'Deploy AWS Security Hub as a centralized CSPM platform, backed by AWS
+- `anthropic-cybersecurity/implementing-aws-macie-for-data-classification` — Enable and configure Amazon Macie via AWS CLI/Terraform to discover, classify, and protect sensitive data (PII, financial data, credentials)
+- `anthropic-cybersecurity/implementing-aws-nitro-enclave-security` — Build AWS Nitro Enclave confidential computing environments using nitro-cli
+- `anthropic-cybersecurity/implementing-aws-security-hub-compliance` — Deploy AWS Security Hub, backed by AWS Config, to aggregate findings
+- `anthropic-cybersecurity/implementing-aws-security-hub` — Deploy AWS Security Hub as a centralized CSPM platform, backed by AWS
 - `anthropic-cybersecurity/implementing-azure-ad-privileged-identity-management` — Configure Microsoft Entra Privileged Identity Management (PIM) to convert
-- `anthropic-cybersecurity/implementing-azure-defender-for-cloud` — 'Enable Microsoft Defender for Cloud (CSPM + CWPP) across VMs, containers,
-- `anthropic-cybersecurity/implementing-beyondcorp-zero-trust-access-model` — 'Implement Google''s BeyondCorp zero trust access model using Cloud
+- `anthropic-cybersecurity/implementing-azure-defender-for-cloud` — Enable Microsoft Defender for Cloud (CSPM + CWPP) across VMs, containers,
+- `anthropic-cybersecurity/implementing-beyondcorp-zero-trust-access-model` — Implement Google''s BeyondCorp zero trust access model using Cloud
 - `anthropic-cybersecurity/implementing-bgp-security-with-rpki` — Implement RPKI-based BGP route origin validation by creating Route Origin
-- `anthropic-cybersecurity/implementing-browser-isolation-for-zero-trust` — 'Deploys remote browser isolation (RBI) as a core component of a Zero
-- `anthropic-cybersecurity/implementing-canary-tokens-for-network-intrusion` — 'Deploys DNS, HTTP, and AWS API key canary tokens across network infrastructure
+- `anthropic-cybersecurity/implementing-browser-isolation-for-zero-trust` — Deploys remote browser isolation (RBI) as a core component of a Zero
+- `anthropic-cybersecurity/implementing-canary-tokens-for-network-intrusion` — Deploys DNS, HTTP, and AWS API key canary tokens across network infrastructure
 - `anthropic-cybersecurity/implementing-cisa-zero-trust-maturity-model` — Assess, gap-analyze, and progressively implement the CISA Zero Trust
-- `anthropic-cybersecurity/implementing-cloud-dlp-for-data-protection` — 'Implement cloud DLP using Amazon Macie, Google Cloud DLP API, Microsoft
-- `anthropic-cybersecurity/implementing-cloud-security-posture-management` — 'Continuously monitor multi-cloud environments (AWS, Azure, GCP) for
-- `anthropic-cybersecurity/implementing-cloud-trail-log-analysis` — 'Implementing AWS CloudTrail log analysis for security monitoring, threat
+- `anthropic-cybersecurity/implementing-cloud-dlp-for-data-protection` — Implement cloud DLP using Amazon Macie, Google Cloud DLP API, Microsoft
+- `anthropic-cybersecurity/implementing-cloud-security-posture-management` — Continuously monitor multi-cloud environments (AWS, Azure, GCP) for
+- `anthropic-cybersecurity/implementing-cloud-trail-log-analysis` — Implementing AWS CloudTrail log analysis for security monitoring, threat
 - `anthropic-cybersecurity/implementing-cloud-vulnerability-posture-management` — Implement multi-cloud CSPM to detect cloud-native misconfigurations
-- `anthropic-cybersecurity/implementing-cloud-waf-rules` — 'Deploys and tunes Web Application Firewall rules on AWS WAF, Azure WAF,
-- `anthropic-cybersecurity/implementing-cloud-workload-protection` — 'Implements cloud workload protection using boto3 and google-cloud APIs
-- `anthropic-cybersecurity/implementing-code-signing-for-artifacts` — 'Implements code signing for build artifacts (binaries, packages, containers)
+- `anthropic-cybersecurity/implementing-cloud-waf-rules` — Deploys and tunes Web Application Firewall rules on AWS WAF, Azure WAF,
+- `anthropic-cybersecurity/implementing-cloud-workload-protection` — Implements cloud workload protection using boto3 and google-cloud APIs
+- `anthropic-cybersecurity/implementing-code-signing-for-artifacts` — Implements code signing for build artifacts (binaries, packages, containers)
 - `anthropic-cybersecurity/implementing-conditional-access-policies-azure-ad` — Configures Microsoft Entra ID (Azure AD) Conditional Access policies for
-- `anthropic-cybersecurity/implementing-conduit-security-for-ot-remote-access` — 'Implements secure conduit architecture for OT remote access under the
-- `anthropic-cybersecurity/implementing-container-image-minimal-base-with-distroless` — >-
-- `anthropic-cybersecurity/implementing-container-network-policies-with-calico` — >-
+- `anthropic-cybersecurity/implementing-conduit-security-for-ot-remote-access` — Implements secure conduit architecture for OT remote access under the
+- `anthropic-cybersecurity/implementing-container-image-minimal-base-with-distroless` — Reduces container attack surface by building application images on Google distroless base images that ship only the application runtime - no
+- `anthropic-cybersecurity/implementing-container-network-policies-with-calico` — Uses Calico's own policy CRDs beyond the upstream Kubernetes API - GlobalNetworkPolicy, HostEndpoint, NetworkSet, policy tiers, and DNS-base
 - `anthropic-cybersecurity/implementing-continuous-security-validation-with-bas` — Deploys Breach and Attack Simulation (BAS) platforms such as SafeBreach,
-- `anthropic-cybersecurity/implementing-data-loss-prevention-with-microsoft-purview` — 'Implements DLP policies using Microsoft Purview PowerShell cmdlets and
+- `anthropic-cybersecurity/implementing-data-loss-prevention-with-microsoft-purview` — Implements DLP policies using Microsoft Purview PowerShell cmdlets and
 - `anthropic-cybersecurity/implementing-ddos-mitigation-with-cloudflare` — Configure Cloudflare DDoS protection with managed rulesets, rate limiting,
 - `anthropic-cybersecurity/implementing-deception-based-detection-with-canarytoken` — Deploys and monitors Canary Tokens via the Thinkst Canary REST API for
-- `anthropic-cybersecurity/implementing-delinea-secret-server-for-pam` — 'Implements Delinea Secret Server for privileged access management,
-- `anthropic-cybersecurity/implementing-device-posture-assessment-in-zero-trust` — 'Implements device posture assessment as a zero trust access control
-- `anthropic-cybersecurity/implementing-devsecops-security-scanning` — 'Integrates SAST, DAST, and SCA into CI/CD pipelines using Semgrep for
+- `anthropic-cybersecurity/implementing-delinea-secret-server-for-pam` — Implements Delinea Secret Server for privileged access management,
+- `anthropic-cybersecurity/implementing-device-posture-assessment-in-zero-trust` — Implements device posture assessment as a zero trust access control
+- `anthropic-cybersecurity/implementing-devsecops-security-scanning` — Integrates SAST, DAST, and SCA into CI/CD pipelines using Semgrep for
 - `anthropic-cybersecurity/implementing-diamond-model-analysis` — The Diamond Model of Intrusion Analysis provides a structured framework
-- `anthropic-cybersecurity/implementing-digital-signatures-with-ed25519` — Implements digital signatures using the Ed25519 algorithm (Curve25519), covering key-pair generation
-- `anthropic-cybersecurity/implementing-disk-encryption-with-bitlocker` — 'Implements full disk encryption using Microsoft BitLocker on Windows
-- `anthropic-cybersecurity/implementing-dmarc-dkim-spf-email-security` — Configures SPF, DKIM, and DMARC DNS TXT records to authenticate outbound email, prevent domain spoof
-- `anthropic-cybersecurity/implementing-dragos-platform-for-ot-monitoring` — Deploys and configures Dragos Platform sensors and detection analytics for OT/ICS network monitoring
-- `anthropic-cybersecurity/implementing-ebpf-security-monitoring` — 'Implements eBPF-based security monitoring using Cilium Tetragon for
+- `anthropic-cybersecurity/implementing-digital-signatures-with-ed25519` — Implements digital signatures using the Ed25519 algorithm (Curve25519), covering key-pair generation, signing, signature verification, and s
+- `anthropic-cybersecurity/implementing-disk-encryption-with-bitlocker` — Implements full disk encryption using Microsoft BitLocker on Windows
+- `anthropic-cybersecurity/implementing-dmarc-dkim-spf-email-security` — Configures SPF, DKIM, and DMARC DNS TXT records to authenticate outbound email, prevent domain spoofing, and enforce a rejection/quarantine 
+- `anthropic-cybersecurity/implementing-dragos-platform-for-ot-monitoring` — Deploys and configures Dragos Platform sensors and detection analytics for OT/ICS network monitoring, using industrial protocol parsers and 
+- `anthropic-cybersecurity/implementing-ebpf-security-monitoring` — Implements eBPF-based security monitoring using Cilium Tetragon for
 - `anthropic-cybersecurity/implementing-email-sandboxing-with-proofpoint` — Email sandboxing detonates suspicious attachments and URLs in isolated
-- `anthropic-cybersecurity/implementing-end-to-end-encryption-for-messaging` — Implements a simplified Signal Protocol-style end-to-end encryption scheme for messaging, covering k
-- `anthropic-cybersecurity/implementing-endpoint-detection-with-wazuh` — Deploys and configures Wazuh SIEM/XDR for endpoint detection, covering agent authentication and mana
-- `anthropic-cybersecurity/implementing-endpoint-dlp-controls` — 'Implements endpoint Data Loss Prevention (DLP) controls to detect and
-- `anthropic-cybersecurity/implementing-envelope-encryption-with-aws-kms` — Implements envelope encryption with AWS KMS, encrypting data locally with a data encryption key (DEK
-- `anthropic-cybersecurity/implementing-epss-score-for-vulnerability-prioritization` — Queries FIRST's Exploit Prediction Scoring System (EPSS) API to fetch exploitation-probability and p
-- `anthropic-cybersecurity/implementing-file-integrity-monitoring-with-aide` — Configures AIDE (Advanced Intrusion Detection Environment) for file integrity monitoring on Linux, c
-- `anthropic-cybersecurity/implementing-fuzz-testing-in-cicd-with-aflplusplus` — Integrates AFL++ coverage-guided fuzzing into CI/CD pipelines, covering harness construction, AFL++/
-- `anthropic-cybersecurity/implementing-gcp-binary-authorization` — Implements GCP Binary Authorization end to end, including creating KMS-backed attestors, Container A
-- `anthropic-cybersecurity/implementing-gcp-organization-policy-constraints` — Implements GCP Organization Policy constraints via gcloud and Terraform, such as restricting externa
-- `anthropic-cybersecurity/implementing-gcp-vpc-firewall-rules` — Implements and audits GCP VPC firewall rules using gcloud, covering auditing overly permissive rules
-- `anthropic-cybersecurity/implementing-gdpr-data-protection-controls` — Implements GDPR (EU 2016/679) technical and organizational measures — privacy by design/default, DPI
-- `anthropic-cybersecurity/implementing-gdpr-data-subject-access-request` — 'Automates GDPR Data Subject Access Request (DSAR) workflows including
-- `anthropic-cybersecurity/implementing-github-advanced-security-for-code-scanning` — Configures GitHub Advanced Security (code scanning with CodeQL, secret scanning, dependency review, 
-- `anthropic-cybersecurity/implementing-google-workspace-admin-security` — 'Hardens a Google Workspace tenant via Admin Console configuration:
-- `anthropic-cybersecurity/implementing-google-workspace-phishing-protection` — Configures Google Workspace advanced phishing and malware protection settings in the Admin Console —
+- `anthropic-cybersecurity/implementing-end-to-end-encryption-for-messaging` — Implements a simplified Signal Protocol-style end-to-end encryption scheme for messaging, covering key exchange, forward secrecy, and the co
+- `anthropic-cybersecurity/implementing-endpoint-detection-with-wazuh` — Deploys and configures Wazuh SIEM/XDR for endpoint detection, covering agent authentication and management, custom decoder and rule XML crea
+- `anthropic-cybersecurity/implementing-endpoint-dlp-controls` — Implements endpoint Data Loss Prevention (DLP) controls to detect and
+- `anthropic-cybersecurity/implementing-envelope-encryption-with-aws-kms` — Implements envelope encryption with AWS KMS, encrypting data locally with a data encryption key (DEK) and protecting that DEK with a KMS-man
+- `anthropic-cybersecurity/implementing-epss-score-for-vulnerability-prioritization` — Queries FIRST's Exploit Prediction Scoring System (EPSS) API to fetch exploitation-probability and percentile scores for CVEs, then uses tho
+- `anthropic-cybersecurity/implementing-file-integrity-monitoring-with-aide` — Configures AIDE (Advanced Intrusion Detection Environment) for file integrity monitoring on Linux, covering baseline database creation, sche
+- `anthropic-cybersecurity/implementing-fuzz-testing-in-cicd-with-aflplusplus` — Integrates AFL++ coverage-guided fuzzing into CI/CD pipelines, covering harness construction, AFL++/AddressSanitizer/CmpLog instrumentation 
+- `anthropic-cybersecurity/implementing-gcp-binary-authorization` — Implements GCP Binary Authorization end to end, including creating KMS-backed attestors, Container Analysis notes, deploy-time policies, and
+- `anthropic-cybersecurity/implementing-gcp-organization-policy-constraints` — Implements GCP Organization Policy constraints via gcloud and Terraform, such as restricting external IPs, resource locations, default servi
+- `anthropic-cybersecurity/implementing-gcp-vpc-firewall-rules` — Implements and audits GCP VPC firewall rules using gcloud, covering auditing overly permissive rules, creating restrictive ingress/egress ru
+- `anthropic-cybersecurity/implementing-gdpr-data-protection-controls` — Implements GDPR (EU 2016/679) technical and organizational measures — privacy by design/default, DPIAs, data subject rights management, 72-h
+- `anthropic-cybersecurity/implementing-gdpr-data-subject-access-request` — Automates GDPR Data Subject Access Request (DSAR) workflows including
+- `anthropic-cybersecurity/implementing-github-advanced-security-for-code-scanning` — Configures GitHub Advanced Security (code scanning with CodeQL, secret scanning, dependency review, and Dependabot alerts) to perform automa
+- `anthropic-cybersecurity/implementing-google-workspace-admin-security` — Hardens a Google Workspace tenant via Admin Console configuration:
+- `anthropic-cybersecurity/implementing-google-workspace-phishing-protection` — Configures Google Workspace advanced phishing and malware protection settings in the Admin Console — pre-delivery message scanning, attachme
 - `anthropic-cybersecurity/implementing-google-workspace-sso-configuration` — Configures SAML 2.0 single sign-on for Google Workspace against a third-party
-- `anthropic-cybersecurity/implementing-hardware-security-key-authentication` — 'Builds a FIDO2/WebAuthn relying party server with the python-fido2
-- `anthropic-cybersecurity/implementing-hashicorp-vault-dynamic-secrets` — 'Configures HashiCorp Vault dynamic secrets engines for database credentials,
-- `anthropic-cybersecurity/implementing-hipaa-security-rule-safeguards` — >-
-- `anthropic-cybersecurity/implementing-honeypot-for-ransomware-detection` — 'Deploys canary files, honeypot shares, and decoy systems to detect ransomware
-- `anthropic-cybersecurity/implementing-honeytokens-for-breach-detection` — 'Deploys canary tokens and honeytokens (fake AWS credentials, DNS canaries,
-- `anthropic-cybersecurity/implementing-ics-firewall-with-tofino` — 'Deploys and configures Tofino industrial firewalls (Belden/Hirschmann)
+- `anthropic-cybersecurity/implementing-hardware-security-key-authentication` — Builds a FIDO2/WebAuthn relying party server with the python-fido2
+- `anthropic-cybersecurity/implementing-hashicorp-vault-dynamic-secrets` — Configures HashiCorp Vault dynamic secrets engines for database credentials,
+- `anthropic-cybersecurity/implementing-hipaa-security-rule-safeguards` — Implement the HIPAA Security Rule (45 CFR Part 164 Subpart C) to protect electronic protected health information (ePHI): conduct the require
+- `anthropic-cybersecurity/implementing-honeypot-for-ransomware-detection` — Deploys canary files, honeypot shares, and decoy systems to detect ransomware
+- `anthropic-cybersecurity/implementing-honeytokens-for-breach-detection` — Deploys canary tokens and honeytokens (fake AWS credentials, DNS canaries,
+- `anthropic-cybersecurity/implementing-ics-firewall-with-tofino` — Deploys and configures Tofino industrial firewalls (Belden/Hirschmann)
 - `anthropic-cybersecurity/implementing-identity-governance-with-sailpoint` — Deploys SailPoint IdentityNow or IdentityIQ for identity governance and
 - `anthropic-cybersecurity/implementing-identity-verification-for-zero-trust` — Implements continuous, risk-adaptive identity verification for zero trust
-- `anthropic-cybersecurity/implementing-iec-62443-security-zones` — 'Designs security zones and conduits for industrial control systems
-- `anthropic-cybersecurity/implementing-image-provenance-verification-with-cosign` — >-
-- `anthropic-cybersecurity/implementing-immutable-backup-with-restic` — 'Implements ransomware-resistant backups using restic with S3-compatible
-- `anthropic-cybersecurity/implementing-infrastructure-as-code-security-scanning` — 'Implements automated security scanning for Infrastructure as Code using
-- `anthropic-cybersecurity/implementing-iso-27001-information-security-management` — >-
-- `anthropic-cybersecurity/implementing-just-in-time-access-provisioning` — >-
-- `anthropic-cybersecurity/implementing-jwt-signing-and-verification` — >-
-- `anthropic-cybersecurity/implementing-kubernetes-network-policy-with-calico` — >-
-- `anthropic-cybersecurity/implementing-kubernetes-pod-security-standards` — >-
-- `anthropic-cybersecurity/implementing-llm-guardrails-for-security` — 'Implements input/output validation guardrails for LLM applications using
-- `anthropic-cybersecurity/implementing-log-forwarding-with-fluentd` — >-
-- `anthropic-cybersecurity/implementing-log-integrity-with-blockchain` — >-
-- `anthropic-cybersecurity/implementing-memory-protection-with-dep-aslr` — 'Implements memory protection mechanisms including DEP (Data Execution
-- `anthropic-cybersecurity/implementing-microsegmentation-with-guardicore` — 'Implements microsegmentation with Akamai Guardicore Segmentation to map
-- `anthropic-cybersecurity/implementing-mimecast-targeted-attack-protection` — >-
+- `anthropic-cybersecurity/implementing-iec-62443-security-zones` — Designs security zones and conduits for industrial control systems
+- `anthropic-cybersecurity/implementing-image-provenance-verification-with-cosign` — Signs and verifies container image provenance with Sigstore Cosign, covering key-based and keyless OIDC signing (Fulcio, Rekor transparency 
+- `anthropic-cybersecurity/implementing-immutable-backup-with-restic` — Implements ransomware-resistant backups using restic with S3-compatible
+- `anthropic-cybersecurity/implementing-infrastructure-as-code-security-scanning` — Implements automated security scanning for Infrastructure as Code using
+- `anthropic-cybersecurity/implementing-iso-27001-information-security-management` — Guides implementation of an ISO/IEC 27001:2022 Information Security Management System (ISMS) end to end: gap analysis and scoping, risk asse
+- `anthropic-cybersecurity/implementing-just-in-time-access-provisioning` — Implements Just-In-Time (JIT) access provisioning to eliminate standing privileges by granting temporary, time-bound access, covering approv
+- `anthropic-cybersecurity/implementing-jwt-signing-and-verification` — Implements secure JWT (RFC 7519) signing and verification using HMAC-SHA256, RSA-PSS, ES256, and EdDSA, including token expiration, claims v
+- `anthropic-cybersecurity/implementing-kubernetes-network-policy-with-calico` — Installs Calico as the cluster CNI and writes standard Kubernetes NetworkPolicy under it, covering default-deny baselines, policy ordering a
+- `anthropic-cybersecurity/implementing-kubernetes-pod-security-standards` — Chooses and applies the correct Kubernetes Pod Security Standard (Privileged, Baseline, Restricted) for a workload: what each profile forbid
+- `anthropic-cybersecurity/implementing-llm-guardrails-for-security` — Implements input/output validation guardrails for LLM applications using
+- `anthropic-cybersecurity/implementing-log-forwarding-with-fluentd` — Configures Fluent Bit as an endpoint log forwarder and Fluentd as the central aggregator for centralized log collection, routing, filtering,
+- `anthropic-cybersecurity/implementing-log-integrity-with-blockchain` — Builds an append-only log integrity chain using SHA-256 hash chaining, where each entry incorporates the previous entry's hash so tampering 
+- `anthropic-cybersecurity/implementing-memory-protection-with-dep-aslr` — Implements memory protection mechanisms including DEP (Data Execution
+- `anthropic-cybersecurity/implementing-microsegmentation-with-guardicore` — Implements microsegmentation with Akamai Guardicore Segmentation to map
+- `anthropic-cybersecurity/implementing-mimecast-targeted-attack-protection` — Deploys and configures Mimecast Targeted Threat Protection (TTP) modules -- URL Protect (click-time URL rewriting/analysis), Attachment Prot
 - `anthropic-cybersecurity/implementing-mitre-attack-coverage-mapping` — Implement MITRE ATT&CK coverage mapping to identify detection gaps, prioritize
-- `anthropic-cybersecurity/implementing-mobile-application-management` — 'Implements Mobile Application Management (MAM) policies to protect enterprise
-- `anthropic-cybersecurity/implementing-mtls-for-zero-trust-services` — 'Configures mutual TLS (mTLS) authentication between microservices using
-- `anthropic-cybersecurity/implementing-nerc-cip-compliance-controls` — 'Implements NERC CIP controls for Bulk Electric System (BES) cyber systems: asset
+- `anthropic-cybersecurity/implementing-mobile-application-management` — Implements Mobile Application Management (MAM) policies to protect enterprise
+- `anthropic-cybersecurity/implementing-mtls-for-zero-trust-services` — Configures mutual TLS (mTLS) authentication between microservices using
+- `anthropic-cybersecurity/implementing-nerc-cip-compliance-controls` — Implements NERC CIP controls for Bulk Electric System (BES) cyber systems: asset
 - `anthropic-cybersecurity/implementing-network-access-control-with-cisco-ise` — Deploys Cisco Identity Services Engine (ISE) as a RADIUS policy server for 802.1X
-- `anthropic-cybersecurity/implementing-network-access-control` — 'Implements 802.1X port-based network access control using RADIUS authentication,
+- `anthropic-cybersecurity/implementing-network-access-control` — Implements 802.1X port-based network access control using RADIUS authentication,
 - `anthropic-cybersecurity/implementing-network-deception-with-honeypots` — Deploy and manage network honeypots using OpenCanary, T-Pot, or Cowrie
 - `anthropic-cybersecurity/implementing-network-intrusion-prevention-with-suricata` — Deploys and configures Suricata as an inline network intrusion prevention system,
-- `anthropic-cybersecurity/implementing-network-policies-for-kubernetes` — >-
-- `anthropic-cybersecurity/implementing-network-segmentation-for-ot` — 'Implements OT network segmentation using VLANs, OT-aware firewalls, data diodes,
+- `anthropic-cybersecurity/implementing-network-policies-for-kubernetes` — Writes portable upstream Kubernetes NetworkPolicy YAML - default-deny-all, DNS egress, namespace and pod selector rules - that works on any 
+- `anthropic-cybersecurity/implementing-network-segmentation-for-ot` — Implements OT network segmentation using VLANs, OT-aware firewalls, data diodes,
 - `anthropic-cybersecurity/implementing-network-segmentation-with-firewall-zones` — Designs and implements network segmentation using firewall security zones, VLANs,
 - `anthropic-cybersecurity/implementing-network-traffic-analysis-with-arkime` — Queries Arkime (formerly Moloch) full packet capture via its API to search sessions,
 - `anthropic-cybersecurity/implementing-network-traffic-baselining` — Builds network traffic baselines from NetFlow/IPFIX CSV or JSON exports using Python
 - `anthropic-cybersecurity/implementing-next-generation-firewall-with-palo-alto` — Configures and deploys Palo Alto Networks next-generation firewalls end-to-end,
-- `anthropic-cybersecurity/implementing-opa-gatekeeper-for-policy-enforcement` — >-
-- `anthropic-cybersecurity/implementing-ot-incident-response-playbook` — 'Develops OT-specific incident response playbooks using a SANS PICERL-based Python
-- `anthropic-cybersecurity/implementing-ot-network-traffic-analysis-with-nozomi` — 'Deploy Nozomi Networks Guardian sensors for passive OT network traffic
+- `anthropic-cybersecurity/implementing-opa-gatekeeper-for-policy-enforcement` — Deploys OPA Gatekeeper via Helm as a Kubernetes admission controller and writes ConstraintTemplates with Rego plus instantiated Constraints 
+- `anthropic-cybersecurity/implementing-ot-incident-response-playbook` — Develops OT-specific incident response playbooks using a SANS PICERL-based Python
+- `anthropic-cybersecurity/implementing-ot-network-traffic-analysis-with-nozomi` — Deploy Nozomi Networks Guardian sensors for passive OT network traffic
 - `anthropic-cybersecurity/implementing-pam-for-database-access` — Deploy privileged access management for database systems including Oracle,
-- `anthropic-cybersecurity/implementing-passwordless-auth-with-microsoft-entra` — 'Implements passwordless authentication using Microsoft Entra ID with
+- `anthropic-cybersecurity/implementing-passwordless-auth-with-microsoft-entra` — Implements passwordless authentication using Microsoft Entra ID with
 - `anthropic-cybersecurity/implementing-passwordless-authentication-with-fido2` — Deploy FIDO2/WebAuthn passwordless authentication using security keys
-- `anthropic-cybersecurity/implementing-patch-management-for-ot-systems` — 'Implements a structured patch management program for OT/ICS environments
+- `anthropic-cybersecurity/implementing-patch-management-for-ot-systems` — Implements a structured patch management program for OT/ICS environments
 - `anthropic-cybersecurity/implementing-patch-management-workflow` — Patch management is the systematic process of identifying, testing, deploying,
 - `anthropic-cybersecurity/implementing-pci-dss-compliance-controls` — Implements PCI DSS 4.0.1's 12 requirements across 6 control objectives
-- `anthropic-cybersecurity/implementing-pod-security-admission-controller` — >-
-- `anthropic-cybersecurity/implementing-policy-as-code-with-open-policy-agent` — 'Implements policy-as-code enforcement with Open Policy Agent (OPA)
+- `anthropic-cybersecurity/implementing-pod-security-admission-controller` — Configures and operates the Kubernetes Pod Security Admission (PSA) controller that enforces Pod Security Standards: namespace enforce/audit
+- `anthropic-cybersecurity/implementing-policy-as-code-with-open-policy-agent` — Implements policy-as-code enforcement with Open Policy Agent (OPA)
 - `anthropic-cybersecurity/implementing-privileged-access-management-with-cyberark` — Deploy CyberArk Privileged Access Management to discover, vault, rotate,
 - `anthropic-cybersecurity/implementing-privileged-access-workstation` — Design and implement Privileged Access Workstations (PAWs) using the
-- `anthropic-cybersecurity/implementing-privileged-session-monitoring` — 'Implements privileged session monitoring and recording using PAM
+- `anthropic-cybersecurity/implementing-privileged-session-monitoring` — Implements privileged session monitoring and recording using PAM
 - `anthropic-cybersecurity/implementing-proofpoint-email-security-gateway` — Deploy and configure Proofpoint Email Protection as a secure email gateway
-- `anthropic-cybersecurity/implementing-purdue-model-network-segmentation` — 'Implement network segmentation based on the Purdue Enterprise Reference
-- `anthropic-cybersecurity/implementing-ransomware-backup-strategy` — 'Designs a ransomware-resilient backup strategy using the 3-2-1-1-0
-- `anthropic-cybersecurity/implementing-ransomware-kill-switch-detection` — 'Analyzes ransomware kill switch mechanisms, including mutex-based execution
+- `anthropic-cybersecurity/implementing-purdue-model-network-segmentation` — Implement network segmentation based on the Purdue Enterprise Reference
+- `anthropic-cybersecurity/implementing-ransomware-backup-strategy` — Designs a ransomware-resilient backup strategy using the 3-2-1-1-0
+- `anthropic-cybersecurity/implementing-ransomware-kill-switch-detection` — Analyzes ransomware kill switch mechanisms, including mutex-based execution
 - `anthropic-cybersecurity/implementing-rapid7-insightvm-for-scanning` — Deploy and configure Rapid7 InsightVM Security Console and Scan Engines,
-- `anthropic-cybersecurity/implementing-rbac-hardening-for-kubernetes` — >-
+- `anthropic-cybersecurity/implementing-rbac-hardening-for-kubernetes` — Hardens Kubernetes RBAC by designing least-privilege Roles and ClusterRoles, auditing RoleBindings, eliminating cluster-admin sprawl, separa
 - `anthropic-cybersecurity/implementing-rsa-key-pair-management` — Generates, stores, rotates, and manages RSA key pairs following NIST
 - `anthropic-cybersecurity/implementing-runtime-application-self-protection` — Deploy Runtime Application Self-Protection (RASP) agents to detect and
-- `anthropic-cybersecurity/implementing-runtime-security-with-tetragon` — >-
+- `anthropic-cybersecurity/implementing-runtime-security-with-tetragon` — Implements eBPF-based runtime observability and in-kernel enforcement in Kubernetes with Cilium Tetragon, monitoring process execution, file
 - `anthropic-cybersecurity/implementing-saml-sso-with-okta` — Implement SAML 2.0 Single Sign-On using Okta as the Identity Provider,
 - `anthropic-cybersecurity/implementing-scim-provisioning-with-okta` — Implement automated user lifecycle provisioning and deprovisioning using
-- `anthropic-cybersecurity/implementing-secret-scanning-with-gitleaks` — 'This skill covers implementing Gitleaks for detecting and preventing
-- `anthropic-cybersecurity/implementing-secrets-management-with-vault` — 'Deploy HashiCorp Vault for centralized secrets management, covering dynamic
+- `anthropic-cybersecurity/implementing-secret-scanning-with-gitleaks` — This skill covers implementing Gitleaks for detecting and preventing
+- `anthropic-cybersecurity/implementing-secrets-management-with-vault` — Deploy HashiCorp Vault for centralized secrets management, covering dynamic
 - `anthropic-cybersecurity/implementing-secrets-scanning-in-ci-cd` — Integrate gitleaks and trufflehog into CI/CD pipelines to detect leaked
-- `anthropic-cybersecurity/implementing-security-chaos-engineering` — 'Implements security chaos engineering experiments that deliberately
-- `anthropic-cybersecurity/implementing-security-information-sharing-with-stix2` — 'Create, validate, and share STIX 2.1 threat intelligence objects (indicators,
-- `anthropic-cybersecurity/implementing-security-monitoring-with-datadog` — 'Implements security monitoring using Datadog Cloud SIEM, Cloud Security
+- `anthropic-cybersecurity/implementing-security-chaos-engineering` — Implements security chaos engineering experiments that deliberately
+- `anthropic-cybersecurity/implementing-security-information-sharing-with-stix2` — Create, validate, and share STIX 2.1 threat intelligence objects (indicators,
+- `anthropic-cybersecurity/implementing-security-monitoring-with-datadog` — Implements security monitoring using Datadog Cloud SIEM, Cloud Security
 - `anthropic-cybersecurity/implementing-semgrep-for-custom-sast-rules` — Write custom Semgrep SAST rules in YAML to detect application-specific
 - `anthropic-cybersecurity/implementing-siem-correlation-rules-for-apt` — Write multi-event correlation rules in Splunk SPL and Sigma format that
 - `anthropic-cybersecurity/implementing-siem-use-case-tuning` — Tune SIEM detection rules in Splunk and Elastic to reduce false positives
-- `anthropic-cybersecurity/implementing-siem-use-cases-for-detection` — 'Implements SIEM detection use cases by designing correlation rules,
-- `anthropic-cybersecurity/implementing-sigstore-for-software-signing` — 'Implements Sigstore-based software signing and verification using Cosign
-- `anthropic-cybersecurity/implementing-soar-automation-with-phantom` — 'Implements Security Orchestration, Automation, and Response (SOAR) workflows
+- `anthropic-cybersecurity/implementing-siem-use-cases-for-detection` — Implements SIEM detection use cases by designing correlation rules,
+- `anthropic-cybersecurity/implementing-sigstore-for-software-signing` — Implements Sigstore-based software signing and verification using Cosign
+- `anthropic-cybersecurity/implementing-soar-automation-with-phantom` — Implements Security Orchestration, Automation, and Response (SOAR) workflows
 - `anthropic-cybersecurity/implementing-soar-playbook-for-phishing` — Automates phishing incident response by calling the Splunk SOAR (Phantom)
 - `anthropic-cybersecurity/implementing-soar-playbook-with-palo-alto-xsoar` — Build automated incident response playbooks in Cortex XSOAR (Demisto)
 - `anthropic-cybersecurity/implementing-stix-taxii-feed-integration` — Implements a STIX 2.1/TAXII 2.1 threat-intelligence feed consumer and
-- `anthropic-cybersecurity/implementing-supply-chain-security-with-in-toto` — >-
+- `anthropic-cybersecurity/implementing-supply-chain-security-with-in-toto` — Implements supply chain integrity verification for container builds with the in-toto framework: generating signing keys, defining a supply c
 - `anthropic-cybersecurity/implementing-syslog-centralization-with-rsyslog` — Configure rsyslog for centralized log collection with TLS encryption,
 - `anthropic-cybersecurity/implementing-taxii-server-with-opentaxii` — Deploy and configure a TAXII 2.1 server (Medallion) with Docker, publish
 - `anthropic-cybersecurity/implementing-threat-intelligence-lifecycle-management` — Build out a full CTI program around the six-phase threat intelligence
-- `anthropic-cybersecurity/implementing-threat-modeling-with-mitre-attack` — 'Implements threat modeling using the MITRE ATT&CK framework to map adversary
-- `anthropic-cybersecurity/implementing-ticketing-system-for-incidents` — 'Implements an integrated incident ticketing system connecting SIEM alerts
-- `anthropic-cybersecurity/implementing-usb-device-control-policy` — 'Implements USB device control policies to restrict unauthorized removable
+- `anthropic-cybersecurity/implementing-threat-modeling-with-mitre-attack` — Implements threat modeling using the MITRE ATT&CK framework to map adversary
+- `anthropic-cybersecurity/implementing-ticketing-system-for-incidents` — Implements an integrated incident ticketing system connecting SIEM alerts
+- `anthropic-cybersecurity/implementing-usb-device-control-policy` — Implements USB device control policies to restrict unauthorized removable
 - `anthropic-cybersecurity/implementing-velociraptor-for-ir-collection` — Deploy and configure Velociraptor for scalable endpoint forensic artifact
 - `anthropic-cybersecurity/implementing-vulnerability-management-with-greenbone` — Deploy and operate Greenbone/OpenVAS vulnerability management using the
 - `anthropic-cybersecurity/implementing-vulnerability-remediation-sla` — Design a vulnerability remediation SLA program covering asset tiering,
 - `anthropic-cybersecurity/implementing-vulnerability-sla-breach-alerting` — Build an automated SLA breach alerting system for vulnerability remediation,
 - `anthropic-cybersecurity/implementing-web-application-logging-with-modsecurity` — Configure ModSecurity WAF with the OWASP Core Rule Set (CRS) for web
-- `anthropic-cybersecurity/implementing-zero-knowledge-proof-for-authentication` — Implements the Schnorr identification protocol and a simplified Zero-Knowledge Password Proof (ZKPP)
-- `anthropic-cybersecurity/implementing-zero-standing-privilege-with-cyberark` — Deploy CyberArk Secure Cloud Access (SCA) to eliminate standing privileges in AWS, Azure, and GCP by
-- `anthropic-cybersecurity/implementing-zero-trust-dns-with-nextdns` — Configure NextDNS as an encrypted (DoH/DoT) zero trust DNS resolver that blocks malicious, phishing,
-- `anthropic-cybersecurity/implementing-zero-trust-for-saas-applications` — Secures SaaS apps (Microsoft 365, Google Workspace, Salesforce, Slack) via CASB/SSPM deployment, con
-- `anthropic-cybersecurity/implementing-zero-trust-in-cloud` — Guides zero trust implementation across AWS, Azure, and GCP per NIST SP 800-207 and BeyondCorp princ
-- `anthropic-cybersecurity/implementing-zero-trust-network-access-with-zscaler` — Configures Zero Trust Network Access using Zscaler Private Access (ZPA) to broker identity-based, co
-- `anthropic-cybersecurity/implementing-zero-trust-network-access` — Configures Zero Trust Network Access (ZTNA) in AWS, Azure, and GCP using identity-aware proxies, mic
-- `anthropic-cybersecurity/implementing-zero-trust-with-beyondcorp` — Configures Google BeyondCorp Enterprise Identity-Aware Proxy (IAP) as the access enforcement point f
-- `anthropic-cybersecurity/implementing-zero-trust-with-hashicorp-boundary` — Installs and configures HashiCorp Boundary as a default-deny, identity-aware proxy for infrastructur
-- `anthropic-cybersecurity/integrating-dast-with-owasp-zap-in-pipeline` — Integrates OWASP ZAP (Zed Attack Proxy) into GitHub Actions and GitLab CI pipelines, covering baseli
-- `anthropic-cybersecurity/integrating-sast-into-github-actions-pipeline` — Integrates CodeQL and Semgrep SAST scanning into GitHub Actions, covering scans on pull requests/pus
-- `anthropic-cybersecurity/intercepting-mobile-traffic-with-burpsuite` — 'Intercepts and analyzes HTTP/HTTPS traffic from mobile applications
-- `anthropic-cybersecurity/investigating-insider-threat-indicators` — 'Investigates insider threat indicators including data exfiltration attempts,
-- `anthropic-cybersecurity/investigating-phishing-email-incident` — 'Investigates phishing email incidents from initial user report through
-- `anthropic-cybersecurity/investigating-ransomware-attack-artifacts` — Forensically preserve memory and disk, collect ransom notes and encrypted file samples, and identify
-- `anthropic-cybersecurity/managing-cloud-identity-with-okta` — >-
-- `anthropic-cybersecurity/managing-intelligence-lifecycle` — 'Manages the end-to-end cyber threat intelligence lifecycle from planning
-- `anthropic-cybersecurity/managing-third-party-vendor-risk` — >-
-- `anthropic-cybersecurity/mapping-attack-paths-with-bloodhound-ce` — Collect Active Directory data with SharpHound and Entra ID data with AzureHound, ingest into BloodHo
-- `anthropic-cybersecurity/mapping-mitre-attack-techniques` — 'Maps observed adversary behaviors, security alerts, and detection rules
-- `anthropic-cybersecurity/migrating-to-post-quantum-cryptography` — Build a cryptographic inventory/CBOM with OpenSSL 3.5+, deploy hybrid post-quantum key exchange (X25
-- `anthropic-cybersecurity/modeling-threats-with-opencti` — Deploy OpenCTI (Filigran) via Docker Compose and use the pycti Python client to model threat actors,
-- `anthropic-cybersecurity/monitoring-darkweb-sources` — 'Monitors dark web forums, marketplaces, paste sites, and ransomware
-- `anthropic-cybersecurity/monitoring-scada-modbus-traffic-anomalies` — 'Monitors Modbus TCP traffic on SCADA and ICS networks to detect anomalous
-- `anthropic-cybersecurity/moving-laterally-with-netexec` — Use NetExec (nxc) to validate credentials, enumerate SMB shares/users/policy, password-spray safely 
-- `anthropic-cybersecurity/operating-havoc-c2` — Deploy a Havoc C2 team server with Yaotl malleable profiles, generate evasive Demon agents using ind
-- `anthropic-cybersecurity/operating-sliver-c2` — Stand up a Sliver C2 server and mTLS listeners, generate cross-platform implants and beacons, and ru
-- `anthropic-cybersecurity/operationalizing-misp-threat-feeds` — Stand up MISP, enable and cache curated threat feeds (CIRCL, abuse.ch, Feodo Tracker), apply warning
-- `anthropic-cybersecurity/orchestrating-llm-attacks-with-pyrit` — Build automated multi-turn adversarial attacks against conversational LLM targets using Microsoft Py
-- `anthropic-cybersecurity/parsing-artifacts-with-eric-zimmerman-tools` — Parse Windows forensic artifacts—$MFT/$J (MFTECmd), Prefetch (PECmd), registry hives (RECmd), shellb
+- `anthropic-cybersecurity/implementing-zero-knowledge-proof-for-authentication` — Implements the Schnorr identification protocol and a simplified Zero-Knowledge Password Proof (ZKPP) over the discrete logarithm problem, le
+- `anthropic-cybersecurity/implementing-zero-standing-privilege-with-cyberark` — Deploy CyberArk Secure Cloud Access (SCA) to eliminate standing privileges in AWS, Azure, and GCP by provisioning ephemeral, scoped roles on
+- `anthropic-cybersecurity/implementing-zero-trust-dns-with-nextdns` — Configure NextDNS as an encrypted (DoH/DoT) zero trust DNS resolver that blocks malicious, phishing, and cryptojacking domains via real-time
+- `anthropic-cybersecurity/implementing-zero-trust-for-saas-applications` — Secures SaaS apps (Microsoft 365, Google Workspace, Salesforce, Slack) via CASB/SSPM deployment, conditional access policies, OAuth app gove
+- `anthropic-cybersecurity/implementing-zero-trust-in-cloud` — Guides zero trust implementation across AWS, Azure, and GCP per NIST SP 800-207 and BeyondCorp principles, covering identity-centric access,
+- `anthropic-cybersecurity/implementing-zero-trust-network-access-with-zscaler` — Configures Zero Trust Network Access using Zscaler Private Access (ZPA) to broker identity-based, context-aware connections between authenti
+- `anthropic-cybersecurity/implementing-zero-trust-network-access` — Configures Zero Trust Network Access (ZTNA) in AWS, Azure, and GCP using identity-aware proxies, micro-segmentation, and continuous verifica
+- `anthropic-cybersecurity/implementing-zero-trust-with-beyondcorp` — Configures Google BeyondCorp Enterprise Identity-Aware Proxy (IAP) as the access enforcement point for web applications, defining Access Con
+- `anthropic-cybersecurity/implementing-zero-trust-with-hashicorp-boundary` — Installs and configures HashiCorp Boundary as a default-deny, identity-aware proxy for infrastructure access, including controller/worker se
+- `anthropic-cybersecurity/integrating-dast-with-owasp-zap-in-pipeline` — Integrates OWASP ZAP (Zed Attack Proxy) into GitHub Actions and GitLab CI pipelines, covering baseline, full, and API scan configuration aga
+- `anthropic-cybersecurity/integrating-sast-into-github-actions-pipeline` — Integrates CodeQL and Semgrep SAST scanning into GitHub Actions, covering scans on pull requests/pushes, rule tuning to cut false positives,
+- `anthropic-cybersecurity/intercepting-mobile-traffic-with-burpsuite` — Intercepts and analyzes HTTP/HTTPS traffic from mobile applications
+- `anthropic-cybersecurity/investigating-insider-threat-indicators` — Investigates insider threat indicators including data exfiltration attempts,
+- `anthropic-cybersecurity/investigating-phishing-email-incident` — Investigates phishing email incidents from initial user report through
+- `anthropic-cybersecurity/investigating-ransomware-attack-artifacts` — Forensically preserve memory and disk, collect ransom notes and encrypted file samples, and identify the ransomware variant using tools such
+- `anthropic-cybersecurity/managing-cloud-identity-with-okta` — Implement Okta as a centralized cloud identity provider: configure SSO with AWS, Azure, and GCP, deploy phishing-resistant MFA with Okta Fas
+- `anthropic-cybersecurity/managing-intelligence-lifecycle` — Manages the end-to-end cyber threat intelligence lifecycle from planning
+- `anthropic-cybersecurity/managing-third-party-vendor-risk` — Build and run a third-party/vendor risk management (TPRM) program aligned to NIST SP 800-161 C-SCRM: inventory and tier vendors, issue SIG/C
+- `anthropic-cybersecurity/mapping-attack-paths-with-bloodhound-ce` — Collect Active Directory data with SharpHound and Entra ID data with AzureHound, ingest into BloodHound Community Edition, and analyze on-pr
+- `anthropic-cybersecurity/mapping-mitre-attack-techniques` — Maps observed adversary behaviors, security alerts, and detection rules
+- `anthropic-cybersecurity/migrating-to-post-quantum-cryptography` — Build a cryptographic inventory/CBOM with OpenSSL 3.5+, deploy hybrid post-quantum key exchange (X25519MLKEM768) on TLS/VPN/SSH endpoints, g
+- `anthropic-cybersecurity/modeling-threats-with-opencti` — Deploy OpenCTI (Filigran) via Docker Compose and use the pycti Python client to model threat actors, intrusion sets, campaigns, and indicato
+- `anthropic-cybersecurity/monitoring-darkweb-sources` — Monitors dark web forums, marketplaces, paste sites, and ransomware
+- `anthropic-cybersecurity/monitoring-scada-modbus-traffic-anomalies` — Monitors Modbus TCP traffic on SCADA and ICS networks to detect anomalous
+- `anthropic-cybersecurity/moving-laterally-with-netexec` — Use NetExec (nxc) to validate credentials, enumerate SMB shares/users/policy, password-spray safely across lockout thresholds, execute comma
+- `anthropic-cybersecurity/operating-havoc-c2` — Deploy a Havoc C2 team server with Yaotl malleable profiles, generate evasive Demon agents using indirect syscalls and sleep obfuscation, an
+- `anthropic-cybersecurity/operating-sliver-c2` — Stand up a Sliver C2 server and mTLS listeners, generate cross-platform implants and beacons, and run post-exploitation, pivoting, and BOF/.
+- `anthropic-cybersecurity/operationalizing-misp-threat-feeds` — Stand up MISP, enable and cache curated threat feeds (CIRCL, abuse.ch, Feodo Tracker), apply warninglists to suppress false positives, query
+- `anthropic-cybersecurity/orchestrating-llm-attacks-with-pyrit` — Build automated multi-turn adversarial attacks against conversational LLM targets using Microsoft PyRIT's RedTeamingOrchestrator, CrescendoO
+- `anthropic-cybersecurity/parsing-artifacts-with-eric-zimmerman-tools` — Parse Windows forensic artifacts—$MFT/$J (MFTECmd), Prefetch (PECmd), registry hives (RECmd), shellbags, and Amcache—into normalized CSV/JSO
 - `anthropic-cybersecurity/performing-access-recertification-with-saviynt` — Configure and execute access recertification campaigns in Saviynt Enterprise
 - `anthropic-cybersecurity/performing-access-review-and-certification` — Designs and runs access review and certification campaigns-scoping,
 - `anthropic-cybersecurity/performing-active-directory-bloodhound-analysis` — Use BloodHound and SharpHound (or AzureHound) to enumerate Active Directory
@@ -622,20 +622,20 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/performing-agentless-vulnerability-scanning` — Configure and execute agentless vulnerability scanning using network
 - `anthropic-cybersecurity/performing-ai-driven-osint-correlation` — Use AI/LLM-based reasoning with Sherlock, theHarvester, and SpiderFoot
 - `anthropic-cybersecurity/performing-alert-triage-with-elastic-siem` — Perform systematic alert triage in Elastic Security SIEM—classifying,
-- `anthropic-cybersecurity/performing-android-app-static-analysis-with-mobsf` — 'Performs automated static analysis of Android applications using Mobile
-- `anthropic-cybersecurity/performing-api-fuzzing-with-restler` — 'Uses Microsoft RESTler to perform stateful REST API fuzzing: compiles
-- `anthropic-cybersecurity/performing-api-inventory-and-discovery` — 'Performs API inventory and discovery to identify all API endpoints in
-- `anthropic-cybersecurity/performing-api-rate-limiting-bypass` — 'Tests API rate limiting for bypass vulnerabilities using Python (requests/aiohttp)
-- `anthropic-cybersecurity/performing-api-security-testing-with-postman` — 'Uses Postman to build structured API security test collections covering
-- `anthropic-cybersecurity/performing-arp-spoofing-attack-simulation` — 'Simulates ARP spoofing/cache-poisoning attacks in authorized lab or
+- `anthropic-cybersecurity/performing-android-app-static-analysis-with-mobsf` — Performs automated static analysis of Android applications using Mobile
+- `anthropic-cybersecurity/performing-api-fuzzing-with-restler` — Uses Microsoft RESTler to perform stateful REST API fuzzing: compiles
+- `anthropic-cybersecurity/performing-api-inventory-and-discovery` — Performs API inventory and discovery to identify all API endpoints in
+- `anthropic-cybersecurity/performing-api-rate-limiting-bypass` — Tests API rate limiting for bypass vulnerabilities using Python (requests/aiohttp)
+- `anthropic-cybersecurity/performing-api-security-testing-with-postman` — Uses Postman to build structured API security test collections covering
+- `anthropic-cybersecurity/performing-arp-spoofing-attack-simulation` — Simulates ARP spoofing/cache-poisoning attacks in authorized lab or
 - `anthropic-cybersecurity/performing-asset-criticality-scoring-for-vulns` — Build a multi-factor asset criticality scoring model—incorporating data
 - `anthropic-cybersecurity/performing-authenticated-scan-with-openvas` — Configure and execute authenticated (credentialed) vulnerability scans using OpenVAS/Greenbone
 - `anthropic-cybersecurity/performing-authenticated-vulnerability-scan` — Plan and run authenticated (credentialed) vulnerability scans with scanners such as
 - `anthropic-cybersecurity/performing-automated-malware-analysis-with-cape` — Deploy and operate the CAPEv2 malware sandbox (a Cuckoo derivative) to run samples in a
 - `anthropic-cybersecurity/performing-aws-account-enumeration-with-scout-suite` — Run the agentless, open-source ScoutSuite tool (via pip install and the `scout` CLI)
-- `anthropic-cybersecurity/performing-aws-privilege-escalation-assessment` — 'Performing authorized privilege escalation assessments in AWS environments
-- `anthropic-cybersecurity/performing-bandwidth-throttling-attack-simulation` — 'Simulate bandwidth throttling and network degradation attacks using tc,
-- `anthropic-cybersecurity/performing-binary-exploitation-analysis` — 'Analyze ELF binaries for memory-corruption vulnerabilities and build proof-of-concept
+- `anthropic-cybersecurity/performing-aws-privilege-escalation-assessment` — Performing authorized privilege escalation assessments in AWS environments
+- `anthropic-cybersecurity/performing-bandwidth-throttling-attack-simulation` — Simulate bandwidth throttling and network degradation attacks using tc,
+- `anthropic-cybersecurity/performing-binary-exploitation-analysis` — Analyze ELF binaries for memory-corruption vulnerabilities and build proof-of-concept
 - `anthropic-cybersecurity/performing-blind-ssrf-exploitation` — Detect and exploit blind Server-Side Request Forgery (SSRF) using out-of-band
 - `anthropic-cybersecurity/performing-bluetooth-security-assessment` — Assess Bluetooth Low Energy (BLE) device security using Python's bleak asyncio
 - `anthropic-cybersecurity/performing-brand-monitoring-for-impersonation` — Monitor for brand impersonation attacks across domains, social media,
@@ -644,60 +644,60 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/performing-cloud-forensics-investigation` — Collect and analyze cloud forensic evidence using AWS CLI, Azure CLI, or gcloud
 - `anthropic-cybersecurity/performing-cloud-forensics-with-aws-cloudtrail` — Investigate AWS account compromise by querying CloudTrail with boto3's LookupEvents
 - `anthropic-cybersecurity/performing-cloud-incident-containment-procedures` — Execute cloud-native incident containment across AWS, Azure, and GCP using platform
-- `anthropic-cybersecurity/performing-cloud-log-forensics-with-athena` — 'Uses AWS Athena to query CloudTrail, VPC Flow Logs, S3 access logs,
-- `anthropic-cybersecurity/performing-cloud-native-forensics-with-falco` — 'Uses Falco YAML rules for runtime threat detection in containers and
+- `anthropic-cybersecurity/performing-cloud-log-forensics-with-athena` — Uses AWS Athena to query CloudTrail, VPC Flow Logs, S3 access logs,
+- `anthropic-cybersecurity/performing-cloud-native-forensics-with-falco` — Uses Falco YAML rules for runtime threat detection in containers and
 - `anthropic-cybersecurity/performing-cloud-native-threat-hunting-with-aws-detective` — Investigate AWS security incidents using Amazon Detective's behavior graphs,
-- `anthropic-cybersecurity/performing-cloud-penetration-testing-with-pacu` — 'Run authorized AWS penetration tests with Pacu, the open-source AWS exploitation
+- `anthropic-cybersecurity/performing-cloud-penetration-testing-with-pacu` — Run authorized AWS penetration tests with Pacu, the open-source AWS exploitation
 - `anthropic-cybersecurity/performing-cloud-storage-forensic-acquisition` — Perform forensic acquisition of cloud storage services including Google
-- `anthropic-cybersecurity/performing-container-escape-detection` — >-
-- `anthropic-cybersecurity/performing-container-image-hardening` — 'Harden container images by minimizing attack surface, stripping unnecessary
-- `anthropic-cybersecurity/performing-container-security-scanning-with-trivy` — >-
+- `anthropic-cybersecurity/performing-container-escape-detection` — Audits container and pod configuration for escape-enabling misconfiguration using the Kubernetes Python client - privileged flags, dangerous
+- `anthropic-cybersecurity/performing-container-image-hardening` — Harden container images by minimizing attack surface, stripping unnecessary
+- `anthropic-cybersecurity/performing-container-security-scanning-with-trivy` — Runs Trivy across every target type it supports - container images, filesystems, Git repositories, and Kubernetes clusters - for OS and depe
 - `anthropic-cybersecurity/performing-content-security-policy-bypass` — Analyze Content-Security-Policy headers and bypass them to achieve cross-site
 - `anthropic-cybersecurity/performing-credential-access-with-lazagne` — Extract stored credentials from compromised endpoints using the LaZagne
 - `anthropic-cybersecurity/performing-cryptographic-audit-of-application` — A cryptographic audit systematically reviews an application's use of
 - `anthropic-cybersecurity/performing-csrf-attack-simulation` — Testing web applications for Cross-Site Request Forgery vulnerabilities
 - `anthropic-cybersecurity/performing-cve-prioritization-with-kev-catalog` — Fetch and parse the CISA Known Exploited Vulnerabilities (KEV) catalog,
 - `anthropic-cybersecurity/performing-dark-web-monitoring-for-threats` — Dark web monitoring involves systematically scanning Tor hidden services,
-- `anthropic-cybersecurity/performing-deception-technology-deployment` — 'Deploys deception technology including honeypots, honeytokens, and decoy
+- `anthropic-cybersecurity/performing-deception-technology-deployment` — Deploys deception technology including honeypots, honeytokens, and decoy
 - `anthropic-cybersecurity/performing-directory-traversal-testing` — Test web applications for path traversal and Local/Remote File Inclusion
-- `anthropic-cybersecurity/performing-disk-forensics-investigation` — 'Conduct disk forensics investigations using forensic imaging, file system
+- `anthropic-cybersecurity/performing-disk-forensics-investigation` — Conduct disk forensics investigations using forensic imaging, file system
 - `anthropic-cybersecurity/performing-dmarc-policy-enforcement-rollout` — Execute a phased DMARC rollout by inventorying sending sources, configuring
-- `anthropic-cybersecurity/performing-dns-enumeration-and-zone-transfer` — 'Enumerates DNS records, attempts zone transfers, brute-forces subdomains,
-- `anthropic-cybersecurity/performing-dns-tunneling-detection` — 'Detects DNS tunneling by computing Shannon entropy of DNS query names,
-- `anthropic-cybersecurity/performing-docker-bench-security-assessment` — >-
-- `anthropic-cybersecurity/performing-dynamic-analysis-of-android-app` — 'Performs runtime dynamic analysis of Android applications using Frida,
-- `anthropic-cybersecurity/performing-dynamic-analysis-with-any-run` — 'Perform interactive dynamic malware analysis using the ANY.RUN cloud sandbox
-- `anthropic-cybersecurity/performing-endpoint-forensics-investigation` — 'Performs digital forensics investigation on compromised endpoints including
-- `anthropic-cybersecurity/performing-endpoint-vulnerability-remediation` — 'Performs vulnerability remediation on endpoints by prioritizing CVEs
-- `anthropic-cybersecurity/performing-entitlement-review-with-sailpoint-iiq` — 'Runs entitlement review and access certification campaigns in SailPoint
+- `anthropic-cybersecurity/performing-dns-enumeration-and-zone-transfer` — Enumerates DNS records, attempts zone transfers, brute-forces subdomains,
+- `anthropic-cybersecurity/performing-dns-tunneling-detection` — Detects DNS tunneling by computing Shannon entropy of DNS query names,
+- `anthropic-cybersecurity/performing-docker-bench-security-assessment` — Runs Docker Bench for Security, the open-source CIS Docker Benchmark audit script, across host configuration, daemon settings, images, and r
+- `anthropic-cybersecurity/performing-dynamic-analysis-of-android-app` — Performs runtime dynamic analysis of Android applications using Frida,
+- `anthropic-cybersecurity/performing-dynamic-analysis-with-any-run` — Perform interactive dynamic malware analysis using the ANY.RUN cloud sandbox
+- `anthropic-cybersecurity/performing-endpoint-forensics-investigation` — Performs digital forensics investigation on compromised endpoints including
+- `anthropic-cybersecurity/performing-endpoint-vulnerability-remediation` — Performs vulnerability remediation on endpoints by prioritizing CVEs
+- `anthropic-cybersecurity/performing-entitlement-review-with-sailpoint-iiq` — Runs entitlement review and access certification campaigns in SailPoint
 - `anthropic-cybersecurity/performing-external-network-penetration-test` — Conduct a comprehensive external network penetration test to identify
 - `anthropic-cybersecurity/performing-false-positive-reduction-in-siem` — Reduces SIEM false positives through systematic rule tuning, threshold
 - `anthropic-cybersecurity/performing-file-carving-with-foremost` — Recovers files from disk images and unallocated space using Foremost's
-- `anthropic-cybersecurity/performing-firmware-extraction-with-binwalk` — 'Performs firmware image extraction and analysis using binwalk to identify
-- `anthropic-cybersecurity/performing-firmware-malware-analysis` — 'Analyzes firmware images for embedded malware, backdoors, and unauthorized
-- `anthropic-cybersecurity/performing-fuzzing-with-aflplusplus` — 'Performs coverage-guided fuzzing of compiled binaries with AFL++, instrumenting
+- `anthropic-cybersecurity/performing-firmware-extraction-with-binwalk` — Performs firmware image extraction and analysis using binwalk to identify
+- `anthropic-cybersecurity/performing-firmware-malware-analysis` — Analyzes firmware images for embedded malware, backdoors, and unauthorized
+- `anthropic-cybersecurity/performing-fuzzing-with-aflplusplus` — Performs coverage-guided fuzzing of compiled binaries with AFL++, instrumenting
 - `anthropic-cybersecurity/performing-gcp-penetration-testing-with-gcpbucketbrute` — Performs authorized GCP security testing using GCPBucketBrute to enumerate
-- `anthropic-cybersecurity/performing-gcp-security-assessment-with-forseti` — 'Performing comprehensive security assessments of Google Cloud Platform
+- `anthropic-cybersecurity/performing-gcp-security-assessment-with-forseti` — Performing comprehensive security assessments of Google Cloud Platform
 - `anthropic-cybersecurity/performing-graphql-depth-limit-attack` — Execute and test GraphQL depth limit attacks using deeply nested recursive
-- `anthropic-cybersecurity/performing-graphql-introspection-attack` — 'Performs GraphQL introspection attacks that extract the full API schema
+- `anthropic-cybersecurity/performing-graphql-introspection-attack` — Performs GraphQL introspection attacks that extract the full API schema
 - `anthropic-cybersecurity/performing-graphql-security-assessment` — Assessing GraphQL API endpoints for introspection leaks, injection attacks,
 - `anthropic-cybersecurity/performing-hardware-security-module-integration` — Integrates Hardware Security Modules (HSMs) via the PKCS#11 interface
 - `anthropic-cybersecurity/performing-hash-cracking-with-hashcat` — Cracks password hashes with Hashcat, covering hash-type identification,
 - `anthropic-cybersecurity/performing-http-parameter-pollution-attack` — Executes HTTP Parameter Pollution attacks that inject duplicate request
-- `anthropic-cybersecurity/performing-ics-asset-discovery-with-claroty` — 'Performs ICS/OT asset discovery with Claroty xDome, combining passive
+- `anthropic-cybersecurity/performing-ics-asset-discovery-with-claroty` — Performs ICS/OT asset discovery with Claroty xDome, combining passive
 - `anthropic-cybersecurity/performing-indicator-lifecycle-management` — Tracks IOCs through discovery, enrichment/validation (VirusTotal, Shodan,
 - `anthropic-cybersecurity/performing-initial-access-with-evilginx3` — Perform authorized initial access using EvilGinx3 adversary-in-the-middle
-- `anthropic-cybersecurity/performing-insider-threat-investigation` — 'Investigates insider threat incidents involving employees, contractors,
-- `anthropic-cybersecurity/performing-ioc-enrichment-automation` — 'Automates Indicator of Compromise (IOC) enrichment by orchestrating
-- `anthropic-cybersecurity/performing-ios-app-security-assessment` — 'Performs comprehensive iOS application security assessments using Frida
-- `anthropic-cybersecurity/performing-iot-security-assessment` — 'Performs comprehensive security assessments of IoT devices and their
+- `anthropic-cybersecurity/performing-insider-threat-investigation` — Investigates insider threat incidents involving employees, contractors,
+- `anthropic-cybersecurity/performing-ioc-enrichment-automation` — Automates Indicator of Compromise (IOC) enrichment by orchestrating
+- `anthropic-cybersecurity/performing-ios-app-security-assessment` — Performs comprehensive iOS application security assessments using Frida
+- `anthropic-cybersecurity/performing-iot-security-assessment` — Performs comprehensive security assessments of IoT devices and their
 - `anthropic-cybersecurity/performing-ip-reputation-analysis-with-shodan` — Analyze IP address reputation using the Shodan API to identify open ports,
 - `anthropic-cybersecurity/performing-jwt-none-algorithm-attack` — Execute and test the JWT none algorithm attack, crafting tokens with
 - `anthropic-cybersecurity/performing-kerberoasting-attack` — Perform Kerberoasting, a post-exploitation technique that enumerates
-- `anthropic-cybersecurity/performing-kubernetes-cis-benchmark-with-kube-bench` — >-
-- `anthropic-cybersecurity/performing-kubernetes-etcd-security-assessment` — >-
-- `anthropic-cybersecurity/performing-kubernetes-penetration-testing` — >-
-- `anthropic-cybersecurity/performing-lateral-movement-detection` — 'Detects lateral movement techniques including Pass-the-Hash, PsExec,
+- `anthropic-cybersecurity/performing-kubernetes-cis-benchmark-with-kube-bench` — Turns kube-bench output into a finished CIS Kubernetes Benchmark audit: interpreting PASS/FAIL/WARN per control, judging which failures are 
+- `anthropic-cybersecurity/performing-kubernetes-etcd-security-assessment` — Assesses the security posture of the etcd cluster backing Kubernetes: encryption at rest, TLS peer and client transport, access control, bac
+- `anthropic-cybersecurity/performing-kubernetes-penetration-testing` — Evaluates Kubernetes cluster security by actively simulating attacker techniques against the API server, kubelet, etcd, pods, RBAC, network 
+- `anthropic-cybersecurity/performing-lateral-movement-detection` — Detects lateral movement techniques including Pass-the-Hash, PsExec,
 - `anthropic-cybersecurity/performing-lateral-movement-with-wmiexec` — Perform lateral movement across Windows networks using WMI-based remote
 - `anthropic-cybersecurity/performing-linux-log-forensics-investigation` — Perform forensic investigation of Linux system logs including syslog,
 - `anthropic-cybersecurity/performing-log-analysis-for-forensic-investigation` — Collect, parse, and correlate system, application, and security logs
@@ -705,123 +705,123 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/performing-malware-hash-enrichment-with-virustotal` — Enrich malware file hashes (MD5, SHA-1, SHA-256) using the VirusTotal
 - `anthropic-cybersecurity/performing-malware-ioc-extraction` — Malware IOC extraction is the process of analyzing malicious software
 - `anthropic-cybersecurity/performing-malware-persistence-investigation` — Systematically investigate all persistence mechanisms on Windows and
-- `anthropic-cybersecurity/performing-malware-triage-with-yara` — 'Performs rapid malware triage and classification using YARA rules that
+- `anthropic-cybersecurity/performing-malware-triage-with-yara` — Performs rapid malware triage and classification using YARA rules that
 - `anthropic-cybersecurity/performing-memory-forensics-with-volatility3-plugins` — Analyze memory dumps using Volatility3 plugins to detect injected code,
 - `anthropic-cybersecurity/performing-memory-forensics-with-volatility3` — Analyze volatile memory (RAM) dumps using the Volatility 3 framework
-- `anthropic-cybersecurity/performing-mobile-app-certificate-pinning-bypass` — 'Bypasses SSL/TLS certificate pinning implementations in Android and
-- `anthropic-cybersecurity/performing-mobile-device-forensics-with-cellebrite` — Acquire and analyze mobile device data using Cellebrite UFED Touch/4PC, UFED Physical Analyzer, and 
-- `anthropic-cybersecurity/performing-network-forensics-with-wireshark` — Capture and analyze network traffic using Wireshark and tshark to reconstruct network events from PC
-- `anthropic-cybersecurity/performing-network-packet-capture-analysis` — Perform forensic analysis of network packet captures (PCAP/PCAPNG) using Wireshark, tshark, and tcpd
-- `anthropic-cybersecurity/performing-network-traffic-analysis-with-tshark` — Automate network traffic analysis using tshark (Wireshark CLI) and pyshark to compute protocol distr
-- `anthropic-cybersecurity/performing-network-traffic-analysis-with-zeek` — Deploy Zeek (formerly Bro) as a passive network security monitor to generate structured logs of prot
-- `anthropic-cybersecurity/performing-nist-csf-maturity-assessment` — Conduct a NIST Cybersecurity Framework (CSF) 2.0 maturity assessment across the six core Functions (
-- `anthropic-cybersecurity/performing-oauth-scope-minimization-review` — 'Performs OAuth 2.0 scope minimization review to identify over-permissioned
-- `anthropic-cybersecurity/performing-oil-gas-cybersecurity-assessment` — Conduct cybersecurity assessments of upstream, midstream, and downstream oil and gas operations, cov
+- `anthropic-cybersecurity/performing-mobile-app-certificate-pinning-bypass` — Bypasses SSL/TLS certificate pinning implementations in Android and
+- `anthropic-cybersecurity/performing-mobile-device-forensics-with-cellebrite` — Acquire and analyze mobile device data using Cellebrite UFED Touch/4PC, UFED Physical Analyzer, and open-source alternatives (ALEAPP, iLEAPP
+- `anthropic-cybersecurity/performing-network-forensics-with-wireshark` — Capture and analyze network traffic using Wireshark and tshark to reconstruct network events from PCAP/PCAPNG files, extract transferred fil
+- `anthropic-cybersecurity/performing-network-packet-capture-analysis` — Perform forensic analysis of network packet captures (PCAP/PCAPNG) using Wireshark, tshark, and tcpdump to reconstruct network communication
+- `anthropic-cybersecurity/performing-network-traffic-analysis-with-tshark` — Automate network traffic analysis using tshark (Wireshark CLI) and pyshark to compute protocol distribution statistics, detect suspicious fl
+- `anthropic-cybersecurity/performing-network-traffic-analysis-with-zeek` — Deploy Zeek (formerly Bro) as a passive network security monitor to generate structured logs of protocol metadata (HTTP, DNS, TLS, SSH, SMTP
+- `anthropic-cybersecurity/performing-nist-csf-maturity-assessment` — Conduct a NIST Cybersecurity Framework (CSF) 2.0 maturity assessment across the six core Functions (Govern, Identify, Protect, Detect, Respo
+- `anthropic-cybersecurity/performing-oauth-scope-minimization-review` — Performs OAuth 2.0 scope minimization review to identify over-permissioned
+- `anthropic-cybersecurity/performing-oil-gas-cybersecurity-assessment` — Conduct cybersecurity assessments of upstream, midstream, and downstream oil and gas operations, covering pipeline SCADA, refinery DCS, safe
 - `anthropic-cybersecurity/performing-open-source-intelligence-gathering` — Open Source Intelligence (OSINT) gathering is the first active phase
-- `anthropic-cybersecurity/performing-osint-with-spiderfoot` — Automate OSINT collection with the SpiderFoot REST API and CLI (sf.py/spiderfoot-cli) across 200+ mo
-- `anthropic-cybersecurity/performing-ot-network-security-assessment` — 'This skill covers conducting comprehensive security assessments of Operational
-- `anthropic-cybersecurity/performing-ot-vulnerability-assessment-with-claroty` — Perform OT vulnerability assessments using the Claroty xDome platform for asset discovery, risk scor
-- `anthropic-cybersecurity/performing-ot-vulnerability-scanning-safely` — 'Perform vulnerability scanning in OT/ICS environments safely using passive
-- `anthropic-cybersecurity/performing-packet-injection-attack` — 'Crafts and injects custom network packets using Scapy, hping3, and Nemesis
+- `anthropic-cybersecurity/performing-osint-with-spiderfoot` — Automate OSINT collection with the SpiderFoot REST API and CLI (sf.py/spiderfoot-cli) across 200+ modules, selecting scan modes (footprint, 
+- `anthropic-cybersecurity/performing-ot-network-security-assessment` — This skill covers conducting comprehensive security assessments of Operational
+- `anthropic-cybersecurity/performing-ot-vulnerability-assessment-with-claroty` — Perform OT vulnerability assessments using the Claroty xDome platform for asset discovery, risk scoring, and vulnerability correlation, comb
+- `anthropic-cybersecurity/performing-ot-vulnerability-scanning-safely` — Perform vulnerability scanning in OT/ICS environments safely using passive
+- `anthropic-cybersecurity/performing-packet-injection-attack` — Crafts and injects custom network packets using Scapy, hping3, and Nemesis
 - `anthropic-cybersecurity/performing-paste-site-monitoring-for-credentials` — Monitor paste sites like Pastebin and GitHub Gists for leaked credentials,
-- `anthropic-cybersecurity/performing-phishing-simulation-with-gophish` — Deploy and run authorized phishing awareness campaigns with GoPhish, covering admin panel setup, SMT
-- `anthropic-cybersecurity/performing-physical-intrusion-assessment` — Conduct authorized physical penetration testing against facilities, server rooms, and restricted are
-- `anthropic-cybersecurity/performing-plc-firmware-security-analysis` — 'This skill covers analyzing Programmable Logic Controller (PLC) firmware
-- `anthropic-cybersecurity/performing-post-quantum-cryptography-migration` — 'Assesses organizational readiness for post-quantum cryptography migration
-- `anthropic-cybersecurity/performing-power-grid-cybersecurity-assessment` — Conduct cybersecurity assessments of power grid infrastructure spanning generation, transmission sub
-- `anthropic-cybersecurity/performing-privacy-impact-assessment` — 'Automates the Privacy Impact Assessment (PIA) workflow including data
-- `anthropic-cybersecurity/performing-privilege-escalation-assessment` — 'Performs privilege escalation assessments on compromised Linux and Windows
+- `anthropic-cybersecurity/performing-phishing-simulation-with-gophish` — Deploy and run authorized phishing awareness campaigns with GoPhish, covering admin panel setup, SMTP sending profiles, email template and l
+- `anthropic-cybersecurity/performing-physical-intrusion-assessment` — Conduct authorized physical penetration testing against facilities, server rooms, and restricted areas using tailgating, RFID badge cloning,
+- `anthropic-cybersecurity/performing-plc-firmware-security-analysis` — This skill covers analyzing Programmable Logic Controller (PLC) firmware
+- `anthropic-cybersecurity/performing-post-quantum-cryptography-migration` — Assesses organizational readiness for post-quantum cryptography migration
+- `anthropic-cybersecurity/performing-power-grid-cybersecurity-assessment` — Conduct cybersecurity assessments of power grid infrastructure spanning generation, transmission substations, distribution, and EMS control 
+- `anthropic-cybersecurity/performing-privacy-impact-assessment` — Automates the Privacy Impact Assessment (PIA) workflow including data
+- `anthropic-cybersecurity/performing-privilege-escalation-assessment` — Performs privilege escalation assessments on compromised Linux and Windows
 - `anthropic-cybersecurity/performing-privilege-escalation-on-linux` — Guides manual enumeration and automated tooling to escalate from a low-privilege
 - `anthropic-cybersecurity/performing-privileged-account-access-review` — Conducts systematic reviews of privileged accounts to validate access
 - `anthropic-cybersecurity/performing-privileged-account-discovery` — Discovers and inventories privileged accounts across enterprise infrastructure,
-- `anthropic-cybersecurity/performing-purple-team-atomic-testing` — 'Executes Atomic Red Team tests mapped to MITRE ATT&CK via Invoke-AtomicRedTeam
-- `anthropic-cybersecurity/performing-purple-team-exercise` — 'Performs purple team exercises by coordinating red team adversary emulation
-- `anthropic-cybersecurity/performing-ransomware-response` — 'Executes a structured ransomware incident response from detection through
-- `anthropic-cybersecurity/performing-ransomware-tabletop-exercise` — 'Plans and facilitates tabletop exercises simulating ransomware incidents,
+- `anthropic-cybersecurity/performing-purple-team-atomic-testing` — Executes Atomic Red Team tests mapped to MITRE ATT&CK via Invoke-AtomicRedTeam
+- `anthropic-cybersecurity/performing-purple-team-exercise` — Performs purple team exercises by coordinating red team adversary emulation
+- `anthropic-cybersecurity/performing-ransomware-response` — Executes a structured ransomware incident response from detection through
+- `anthropic-cybersecurity/performing-ransomware-tabletop-exercise` — Plans and facilitates tabletop exercises simulating ransomware incidents,
 - `anthropic-cybersecurity/performing-red-team-phishing-with-gophish` — Automates GoPhish phishing simulation campaigns using the Python gophish
 - `anthropic-cybersecurity/performing-red-team-with-covenant` — Conducts red team operations using the Covenant C2 framework for authorized
-- `anthropic-cybersecurity/performing-s7comm-protocol-security-analysis` — 'Perform security analysis of Siemens S7comm and S7CommPlus protocols
-- `anthropic-cybersecurity/performing-sca-dependency-scanning-with-snyk` — 'This skill covers implementing Software Composition Analysis (SCA) using
-- `anthropic-cybersecurity/performing-scada-hmi-security-assessment` — 'Perform security assessments of SCADA Human-Machine Interface (HMI)
+- `anthropic-cybersecurity/performing-s7comm-protocol-security-analysis` — Perform security analysis of Siemens S7comm and S7CommPlus protocols
+- `anthropic-cybersecurity/performing-sca-dependency-scanning-with-snyk` — This skill covers implementing Software Composition Analysis (SCA) using
+- `anthropic-cybersecurity/performing-scada-hmi-security-assessment` — Perform security assessments of SCADA Human-Machine Interface (HMI)
 - `anthropic-cybersecurity/performing-second-order-sql-injection` — Detect and exploit second-order SQL injection vulnerabilities where malicious
 - `anthropic-cybersecurity/performing-security-headers-audit` — Auditing HTTP security headers including CSP, HSTS, X-Frame-Options,
-- `anthropic-cybersecurity/performing-serverless-function-security-review` — 'Performing security reviews of serverless functions across AWS Lambda,
+- `anthropic-cybersecurity/performing-serverless-function-security-review` — Performing security reviews of serverless functions across AWS Lambda,
 - `anthropic-cybersecurity/performing-service-account-audit` — Audit service accounts across enterprise infrastructure to identify orphaned,
 - `anthropic-cybersecurity/performing-service-account-credential-rotation` — Automates credential rotation for service accounts across Active Directory,
 - `anthropic-cybersecurity/performing-soap-web-service-security-testing` — Performs security testing of SOAP web services by analyzing WSDL definitions
-- `anthropic-cybersecurity/performing-soc-tabletop-exercise` — 'Performs tabletop exercises for SOC teams simulating security incidents
-- `anthropic-cybersecurity/performing-soc2-type2-audit-preparation` — 'Automates SOC 2 Type II audit preparation including gap assessment against
+- `anthropic-cybersecurity/performing-soc-tabletop-exercise` — Performs tabletop exercises for SOC teams simulating security incidents
+- `anthropic-cybersecurity/performing-soc2-type2-audit-preparation` — Automates SOC 2 Type II audit preparation including gap assessment against
 - `anthropic-cybersecurity/performing-sqlite-database-forensics` — Performs forensic analysis of SQLite databases by examining B-tree page
 - `anthropic-cybersecurity/performing-ssl-certificate-lifecycle-management` — Automates the full SSL/TLS certificate lifecycle, including generating
-- `anthropic-cybersecurity/performing-ssl-stripping-attack` — >-
-- `anthropic-cybersecurity/performing-ssl-tls-inspection-configuration` — >-
-- `anthropic-cybersecurity/performing-ssl-tls-security-assessment` — >-
-- `anthropic-cybersecurity/performing-ssrf-vulnerability-exploitation` — >-
-- `anthropic-cybersecurity/performing-static-malware-analysis-with-pe-studio` — >-
-- `anthropic-cybersecurity/performing-steganography-detection` — >-
+- `anthropic-cybersecurity/performing-ssl-stripping-attack` — Simulates SSL stripping / HTTPS downgrade attacks using sslstrip, Bettercap, and mitmproxy in authorized lab environments to test HSTS enfor
+- `anthropic-cybersecurity/performing-ssl-tls-inspection-configuration` — Configure SSL/TLS break-and-inspect on next-generation firewalls and forward proxies to decrypt, inspect, and re-encrypt HTTPS traffic for m
+- `anthropic-cybersecurity/performing-ssl-tls-security-assessment` — Assess SSL/TLS server configurations using the sslyze Python scanning library to evaluate supported protocol versions, cipher suite strength
+- `anthropic-cybersecurity/performing-ssrf-vulnerability-exploitation` — Tests web application URL parameters for Server-Side Request Forgery by probing cloud metadata endpoints (AWS/GCP/Azure at 169.254.169.254),
+- `anthropic-cybersecurity/performing-static-malware-analysis-with-pe-studio` — Performs static analysis of Windows PE malware samples using PEStudio to examine file headers, imports, strings, and resources without execu
+- `anthropic-cybersecurity/performing-steganography-detection` — Detects and extracts hidden data embedded in images, audio, and other media files using steganalysis tools such as StegDetect, zsteg, stegso
 - `anthropic-cybersecurity/performing-subdomain-enumeration-with-subfinder` — Enumerate subdomains of target domains using ProjectDiscovery's Subfinder
-- `anthropic-cybersecurity/performing-supply-chain-attack-simulation` — >-
+- `anthropic-cybersecurity/performing-supply-chain-attack-simulation` — Simulates and detects software supply chain attacks: typosquatting detection via Levenshtein distance against popular PyPI package names, de
 - `anthropic-cybersecurity/performing-thick-client-application-penetration-test` — Conduct a thick client application penetration test to identify insecure
-- `anthropic-cybersecurity/performing-threat-emulation-with-atomic-red-team` — 'Executes Atomic Red Team tests for MITRE ATT&CK technique validation
-- `anthropic-cybersecurity/performing-threat-hunting-with-elastic-siem` — 'Performs proactive threat hunting in Elastic Security SIEM using KQL/EQL
-- `anthropic-cybersecurity/performing-threat-hunting-with-yara-rules` — 'Use YARA pattern-matching rules to hunt for malware, suspicious files,
-- `anthropic-cybersecurity/performing-threat-intelligence-sharing-with-misp` — >-
-- `anthropic-cybersecurity/performing-threat-landscape-assessment-for-sector` — >-
-- `anthropic-cybersecurity/performing-threat-modeling-with-owasp-threat-dragon` — >-
-- `anthropic-cybersecurity/performing-timeline-reconstruction-with-plaso` — >-
-- `anthropic-cybersecurity/performing-user-behavior-analytics` — 'Performs User and Entity Behavior Analytics (UEBA) to detect anomalous
-- `anthropic-cybersecurity/performing-vlan-hopping-attack` — >-
-- `anthropic-cybersecurity/performing-vulnerability-scanning-with-nessus` — 'Performs authenticated and unauthenticated vulnerability scanning using
+- `anthropic-cybersecurity/performing-threat-emulation-with-atomic-red-team` — Executes Atomic Red Team tests for MITRE ATT&CK technique validation
+- `anthropic-cybersecurity/performing-threat-hunting-with-elastic-siem` — Performs proactive threat hunting in Elastic Security SIEM using KQL/EQL
+- `anthropic-cybersecurity/performing-threat-hunting-with-yara-rules` — Use YARA pattern-matching rules to hunt for malware, suspicious files,
+- `anthropic-cybersecurity/performing-threat-intelligence-sharing-with-misp` — Uses PyMISP (the official MISP REST API library) to create events with structured IOCs (IPs, domains, hashes, URLs), enrich them with MITRE 
+- `anthropic-cybersecurity/performing-threat-landscape-assessment-for-sector` — Conducts a sector-specific threat landscape assessment (financial, healthcare, energy, government, etc.) by profiling targeting threat actor
+- `anthropic-cybersecurity/performing-threat-modeling-with-owasp-threat-dragon` — Uses OWASP Threat Dragon (web or desktop) to build data flow diagrams, identify threats with STRIDE, LINDDUN, CIA, DIE, or PLOT4ai methodolo
+- `anthropic-cybersecurity/performing-timeline-reconstruction-with-plaso` — Builds comprehensive forensic super-timelines using Plaso (log2timeline and psort) to correlate events across file system metadata, event lo
+- `anthropic-cybersecurity/performing-user-behavior-analytics` — Performs User and Entity Behavior Analytics (UEBA) to detect anomalous
+- `anthropic-cybersecurity/performing-vlan-hopping-attack` — Simulates VLAN hopping attacks using switch spoofing and 802.1Q double tagging techniques in authorized lab environments to test VLAN segmen
+- `anthropic-cybersecurity/performing-vulnerability-scanning-with-nessus` — Performs authenticated and unauthenticated vulnerability scanning using
 - `anthropic-cybersecurity/performing-web-application-firewall-bypass` — Bypasses Web Application Firewall protections using encoding tricks,
-- `anthropic-cybersecurity/performing-web-application-penetration-test` — 'Performs systematic security testing of web applications following the
+- `anthropic-cybersecurity/performing-web-application-penetration-test` — Performs systematic security testing of web applications following the
 - `anthropic-cybersecurity/performing-web-application-scanning-with-nikto` — Runs Nikto, an open-source web server and web application scanner,
 - `anthropic-cybersecurity/performing-web-application-vulnerability-triage` — Triages web application vulnerability findings from DAST/SAST scanners
 - `anthropic-cybersecurity/performing-web-cache-deception-attack` — Executes web cache deception attacks by exploiting path normalization
 - `anthropic-cybersecurity/performing-web-cache-poisoning-attack` — Exploiting web cache mechanisms to serve malicious content to other users
-- `anthropic-cybersecurity/performing-wifi-password-cracking-with-aircrack` — 'Captures WPA/WPA2 handshakes and performs offline password cracking
+- `anthropic-cybersecurity/performing-wifi-password-cracking-with-aircrack` — Captures WPA/WPA2 handshakes and performs offline password cracking
 - `anthropic-cybersecurity/performing-windows-artifact-analysis-with-eric-zimmerman-tools` — Performs comprehensive Windows forensic artifact analysis using Eric
 - `anthropic-cybersecurity/performing-wireless-network-penetration-test` — Execute a wireless network penetration test to assess WiFi security by
 - `anthropic-cybersecurity/performing-wireless-security-assessment-with-kismet` — Conduct wireless network security assessments using Kismet to detect
 - `anthropic-cybersecurity/performing-yara-rule-development-for-detection` — Develops precise YARA and YARA-X rules for malware detection by identifying
 - `anthropic-cybersecurity/post-exploiting-microsoft-graph-with-graphrunner` — Runs GraphRunner, a PowerShell post-exploitation toolset built on
 - `anthropic-cybersecurity/prioritizing-vulnerabilities-with-cvss-scoring` — The Common Vulnerability Scoring System (CVSS) is the industry standard
-- `anthropic-cybersecurity/processing-stix-taxii-feeds` — 'Processes STIX 2.1 threat intelligence bundles delivered via TAXII 2.1
-- `anthropic-cybersecurity/profiling-threat-actor-groups` — 'Develops comprehensive threat actor profiles for APT groups, criminal
+- `anthropic-cybersecurity/processing-stix-taxii-feeds` — Processes STIX 2.1 threat intelligence bundles delivered via TAXII 2.1
+- `anthropic-cybersecurity/profiling-threat-actor-groups` — Develops comprehensive threat actor profiles for APT groups, criminal
 - `anthropic-cybersecurity/recovering-deleted-files-with-photorec` — Recovers deleted files from disk images and storage media using PhotoRec's
-- `anthropic-cybersecurity/recovering-from-ransomware-attack` — 'Executes structured ransomware incident recovery following NIST/CISA
+- `anthropic-cybersecurity/recovering-from-ransomware-attack` — Executes structured ransomware incident recovery following NIST/CISA
 - `anthropic-cybersecurity/red-teaming-llms-with-garak` — Runs NVIDIA garak probe suites (jailbreak, prompt injection, data
 - `anthropic-cybersecurity/relaying-ntlm-for-adcs-esc8` — Uses Impacket's ntlmrelayx.py with a coercion tool (PetitPotam, Coercer,
-- `anthropic-cybersecurity/remediating-s3-bucket-misconfiguration` — 'Provides step-by-step procedures for remediating Amazon S3 bucket
-- `anthropic-cybersecurity/reverse-engineering-android-malware-with-jadx` — 'Reverse engineers malicious Android APK files using the JADX decompiler
-- `anthropic-cybersecurity/reverse-engineering-dotnet-malware-with-dnspy` — 'Reverse engineers .NET malware samples using the dnSpy decompiler and
-- `anthropic-cybersecurity/reverse-engineering-ios-app-with-frida` — 'Reverse engineers iOS applications using Frida dynamic instrumentation
-- `anthropic-cybersecurity/reverse-engineering-malware-with-ghidra` — 'Reverse engineers malware binaries using NSA''s Ghidra disassembler and
+- `anthropic-cybersecurity/remediating-s3-bucket-misconfiguration` — Provides step-by-step procedures for remediating Amazon S3 bucket
+- `anthropic-cybersecurity/reverse-engineering-android-malware-with-jadx` — Reverse engineers malicious Android APK files using the JADX decompiler
+- `anthropic-cybersecurity/reverse-engineering-dotnet-malware-with-dnspy` — Reverse engineers .NET malware samples using the dnSpy decompiler and
+- `anthropic-cybersecurity/reverse-engineering-ios-app-with-frida` — Reverse engineers iOS applications using Frida dynamic instrumentation
+- `anthropic-cybersecurity/reverse-engineering-malware-with-ghidra` — Reverse engineers malware binaries using NSA''s Ghidra disassembler and
 - `anthropic-cybersecurity/reverse-engineering-ransomware-encryption-routine` — Reverse engineer ransomware encryption routines to identify cryptographic
 - `anthropic-cybersecurity/reverse-engineering-rust-malware` — Reverse engineers Rust-compiled malware using IDA Pro and Ghidra, covering
-- `anthropic-cybersecurity/scanning-container-images-with-grype` — >-
-- `anthropic-cybersecurity/scanning-containers-with-trivy-in-cicd` — 'Integrates Aqua Security''s Trivy scanner into CI/CD pipelines to detect
-- `anthropic-cybersecurity/scanning-docker-images-with-trivy` — >-
+- `anthropic-cybersecurity/scanning-container-images-with-grype` — Scans container images, filesystems, and SBOMs for known CVEs with Anchore Grype, matching Syft-generated SBOM packages against NVD, GitHub 
+- `anthropic-cybersecurity/scanning-containers-with-trivy-in-cicd` — Integrates Aqua Security''s Trivy scanner into CI/CD pipelines to detect
+- `anthropic-cybersecurity/scanning-docker-images-with-trivy` — Scans a Docker image with Trivy for vulnerabilities in OS packages and language dependencies, misconfiguration, exposed secrets, and licence
 - `anthropic-cybersecurity/scanning-iac-and-images-with-trivy` — Scans container images, Infrastructure-as-Code (Terraform, CloudFormation,
 - `anthropic-cybersecurity/scanning-infrastructure-with-nessus` — Tenable Nessus is the industry-leading vulnerability scanner used to
-- `anthropic-cybersecurity/scanning-kubernetes-manifests-with-kubesec` — >-
-- `anthropic-cybersecurity/scanning-network-with-nmap-advanced` — 'Performs advanced network recon using Nmap''s Scripting Engine (NSE),
+- `anthropic-cybersecurity/scanning-kubernetes-manifests-with-kubesec` — Scores Kubernetes resource manifests with Kubesec to flag misconfiguration and privilege-escalation risk before deployment, mapping each fin
+- `anthropic-cybersecurity/scanning-network-with-nmap-advanced` — Performs advanced network recon using Nmap''s Scripting Engine (NSE),
 - `anthropic-cybersecurity/securing-agentic-ai-tool-invocation` — Implements defense-in-depth controls at an AI agent's tool-invocation
-- `anthropic-cybersecurity/securing-api-gateway-with-aws-waf` — 'Secures AWS API Gateway endpoints with AWS WAF by configuring managed
-- `anthropic-cybersecurity/securing-aws-iam-permissions` — 'Hardens AWS IAM configurations to enforce least-privilege access, covering
-- `anthropic-cybersecurity/securing-aws-lambda-execution-roles` — 'Hardens AWS Lambda execution roles by writing least-privilege IAM policies,
-- `anthropic-cybersecurity/securing-azure-with-microsoft-defender` — 'Deploys and configures Microsoft Defender for Cloud as a CNAPP for
-- `anthropic-cybersecurity/securing-container-registry-images` — 'Secures container registry images (ECR, ACR, GCR, Docker Hub) by scanning
-- `anthropic-cybersecurity/securing-container-registry-with-harbor` — >-
-- `anthropic-cybersecurity/securing-github-actions-workflows` — 'Hardens GitHub Actions workflows against supply chain attacks, credential
-- `anthropic-cybersecurity/securing-helm-chart-deployments` — >-
-- `anthropic-cybersecurity/securing-historian-server-in-ot-environment` — 'Audits and hardens process historian servers (OSIsoft PI, Honeywell PHD,
-- `anthropic-cybersecurity/securing-kubernetes-on-cloud` — 'Hardens managed Kubernetes clusters on EKS, AKS, and GKE by implementing
-- `anthropic-cybersecurity/securing-remote-access-to-ot-environment` — 'Designs and configures secure remote access to OT/ICS environments for
-- `anthropic-cybersecurity/securing-serverless-functions` — 'Hardens serverless compute platforms (AWS Lambda, Azure Functions, Google
-- `anthropic-cybersecurity/testing-android-intents-for-vulnerabilities` — 'Tests Android inter-process communication (IPC) through intents for
-- `anthropic-cybersecurity/testing-api-authentication-weaknesses` — 'Tests API authentication mechanisms for weaknesses including broken
-- `anthropic-cybersecurity/testing-api-for-broken-object-level-authorization` — 'Tests REST and GraphQL APIs for Broken Object Level Authorization (BOLA/IDOR,
-- `anthropic-cybersecurity/testing-api-for-mass-assignment-vulnerability` — 'Tests APIs for mass assignment (auto-binding), OWASP API3:2023, by identifying
+- `anthropic-cybersecurity/securing-api-gateway-with-aws-waf` — Secures AWS API Gateway endpoints with AWS WAF by configuring managed
+- `anthropic-cybersecurity/securing-aws-iam-permissions` — Hardens AWS IAM configurations to enforce least-privilege access, covering
+- `anthropic-cybersecurity/securing-aws-lambda-execution-roles` — Hardens AWS Lambda execution roles by writing least-privilege IAM policies,
+- `anthropic-cybersecurity/securing-azure-with-microsoft-defender` — Deploys and configures Microsoft Defender for Cloud as a CNAPP for
+- `anthropic-cybersecurity/securing-container-registry-images` — Secures container registry images (ECR, ACR, GCR, Docker Hub) by scanning
+- `anthropic-cybersecurity/securing-container-registry-with-harbor` — Configures the security features of the Harbor open-source container registry - integrated Trivy scanning, Cosign and Notary content trust p
+- `anthropic-cybersecurity/securing-github-actions-workflows` — Hardens GitHub Actions workflows against supply chain attacks, credential
+- `anthropic-cybersecurity/securing-helm-chart-deployments` — Secures Helm chart deployments by verifying chart signatures and provenance, rendering and linting templates for misconfiguration, enforcing
+- `anthropic-cybersecurity/securing-historian-server-in-ot-environment` — Audits and hardens process historian servers (OSIsoft PI, Honeywell PHD,
+- `anthropic-cybersecurity/securing-kubernetes-on-cloud` — Hardens managed Kubernetes clusters on EKS, AKS, and GKE by implementing
+- `anthropic-cybersecurity/securing-remote-access-to-ot-environment` — Designs and configures secure remote access to OT/ICS environments for
+- `anthropic-cybersecurity/securing-serverless-functions` — Hardens serverless compute platforms (AWS Lambda, Azure Functions, Google
+- `anthropic-cybersecurity/testing-android-intents-for-vulnerabilities` — Tests Android inter-process communication (IPC) through intents for
+- `anthropic-cybersecurity/testing-api-authentication-weaknesses` — Tests API authentication mechanisms for weaknesses including broken
+- `anthropic-cybersecurity/testing-api-for-broken-object-level-authorization` — Tests REST and GraphQL APIs for Broken Object Level Authorization (BOLA/IDOR,
+- `anthropic-cybersecurity/testing-api-for-mass-assignment-vulnerability` — Tests APIs for mass assignment (auto-binding), OWASP API3:2023, by identifying
 - `anthropic-cybersecurity/testing-api-security-with-owasp-top-10` — Systematically assesses REST, GraphQL, and gRPC API endpoints against the OWASP
 - `anthropic-cybersecurity/testing-cors-misconfiguration` — Identifying and exploiting Cross-Origin Resource Sharing misconfigurations
 - `anthropic-cybersecurity/testing-for-broken-access-control` — Systematically tests web applications and APIs for broken access control
@@ -837,15 +837,15 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `anthropic-cybersecurity/testing-for-xss-vulnerabilities` — Tests web applications for reflected, stored, and DOM-based Cross-Site
 - `anthropic-cybersecurity/testing-for-xxe-injection-vulnerabilities` — Discovering and exploiting XML External Entity injection vulnerabilities
 - `anthropic-cybersecurity/testing-jwt-token-security` — Assessing JSON Web Token implementations for cryptographic weaknesses,
-- `anthropic-cybersecurity/testing-mobile-api-authentication` — 'Tests authentication and authorization mechanisms in mobile application
+- `anthropic-cybersecurity/testing-mobile-api-authentication` — Tests authentication and authorization mechanisms in mobile application
 - `anthropic-cybersecurity/testing-oauth2-implementation-flaws` — Tests OAuth 2.0 and OpenID Connect implementations for authorization code
 - `anthropic-cybersecurity/testing-prompt-injection-in-rag-pipelines` — Probes Retrieval-Augmented Generation pipelines for indirect prompt injection
 - `anthropic-cybersecurity/testing-ransomware-recovery-procedures` — Tests and validates ransomware recovery procedures - backup restore operations
 - `anthropic-cybersecurity/testing-websocket-api-security` — Tests WebSocket API implementations for missing upgrade-handshake authentication,
 - `anthropic-cybersecurity/tracking-threat-actor-infrastructure` — Discovers and maps adversary-controlled infrastructure (C2 servers,
-- `anthropic-cybersecurity/triaging-security-alerts-in-splunk` — 'Triages security alerts in Splunk Enterprise Security by classifying
+- `anthropic-cybersecurity/triaging-security-alerts-in-splunk` — Triages security alerts in Splunk Enterprise Security by classifying
 - `anthropic-cybersecurity/triaging-security-incident-with-ir-playbook` — Classifies and prioritizes security incidents using structured IR
-- `anthropic-cybersecurity/triaging-security-incident` — 'Performs initial triage of security incidents using the NIST SP
+- `anthropic-cybersecurity/triaging-security-incident` — Performs initial triage of security incidents using the NIST SP
 - `anthropic-cybersecurity/triaging-vulnerabilities-with-ssvc-framework` — Triages and prioritizes vulnerabilities with CISA's Stakeholder-Specific
 - `anthropic-cybersecurity/triaging-windows-with-kape` — Runs KAPE (Kroll Artifact Parser and Extractor) to collect targeted
 - `anthropic-cybersecurity/validating-backup-integrity-for-recovery` — Validates backup integrity through cryptographic hash verification,
@@ -854,119 +854,122 @@ Auto-generated: one line per skill. Browse before digging into folders.
 
 ## bitsec (2)
 
-- `bitsec/scabench` — ScaBench — a framework for evaluating AI audit agents and security tools on real-world smart-contrac
-- `bitsec/web3-audit-corpus` — Open dataset of public Web3 smart-contract security audits from Bitsec-AI — 2026-10-22 snapshot with
+- `bitsec/scabench` — ScaBench — a framework for evaluating AI audit agents and security tools on real-world smart-contract vulnerabilities, from Bitsec-AI (MIT).
+- `bitsec/web3-audit-corpus` — Open dataset of public Web3 smart-contract security audits from Bitsec-AI — 2026-10-22 snapshot with 63 publishers, 12,767 audits, 11,027 pr
 
 ## claude-bughunter (83)
 
-- `claude-bughunter/cbh-apk-redteam-pipeline` — End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirr
-- `claude-bughunter/cbh-bb-local-toolkit` — "Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (S
-- `claude-bughunter/cbh-bb-methodology` — Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost abo
-- `claude-bughunter/cbh-bug-bounty` — "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, fin
-- `claude-bughunter/cbh-cloud-iam-deep` — Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and 
-- `claude-bughunter/cbh-enterprise-vpn-attack` — External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/
-- `claude-bughunter/cbh-evidence-hygiene` — "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol
-- `claude-bughunter/cbh-hunt-api-misconfig` — "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mas
-- `claude-bughunter/cbh-hunt-aspnet` — Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey rec
-- `claude-bughunter/cbh-hunt-ato` — "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset fl
-- `claude-bughunter/cbh-hunt-auth-bypass` — Hunting skill for auth bypass vulnerabilities. Built from 12 public bug bounty reports across SAML X
-- `claude-bughunter/cbh-hunt-brute-force` — "Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-
-- `claude-bughunter/cbh-hunt-business-logic` — Hunting skill for business logic vulnerabilities. Built from 12 public bug bounty reports. Covers co
-- `claude-bughunter/cbh-hunt-cache-poison` — Hunting skill for cache poison vulnerabilities. Built from 10 public bug bounty reports including X-
-- `claude-bughunter/cbh-hunt-captcha-bypass` — "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (serve
-- `claude-bughunter/cbh-hunt-cicd` — "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnreq
-- `claude-bughunter/cbh-hunt-clickjacking` — "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target
-- `claude-bughunter/cbh-hunt-cloud-misconfig` — "Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), per
-- `claude-bughunter/cbh-hunt-cors` — "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex
-- `claude-bughunter/cbh-hunt-csrf` — Hunting skill for csrf vulnerabilities. Built from 15 public bug bounty reports including modern var
-- `claude-bughunter/cbh-hunt-deserialization` — Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Pytho
-- `claude-bughunter/cbh-hunt-dispatch` — Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack sk
-- `claude-bughunter/cbh-hunt-dom` — "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), Po
-- `claude-bughunter/cbh-hunt-exceptional-conditions` — "Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong typ
-- `claude-bughunter/cbh-hunt-file-upload` — "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal vi
-- `claude-bughunter/cbh-hunt-fintech-graphql` — "Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, wi
-- `claude-bughunter/cbh-hunt-forgot-password` — "Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username en
-- `claude-bughunter/cbh-hunt-graphql` — Hunting skill for graphql vulnerabilities. Built from 12 public bug bounty reports across IDOR via n
-- `claude-bughunter/cbh-hunt-grpc` — "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing aut
-- `claude-bughunter/cbh-hunt-host-header` — "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X
-- `claude-bughunter/cbh-hunt-html-injection` — "Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisat
-- `claude-bughunter/cbh-hunt-http-smuggling` — "Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end serve
-- `claude-bughunter/cbh-hunt-idor` — Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting id
-- `claude-bughunter/cbh-hunt-jwt-crypto` — "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that l
-- `claude-bughunter/cbh-hunt-k8s` — "Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST
-- `claude-bughunter/cbh-hunt-laravel` — Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace 
-- `claude-bughunter/cbh-hunt-ldap` — "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfil
-- `claude-bughunter/cbh-hunt-lfi` — "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read
-- `claude-bughunter/cbh-hunt-llm-ai` — "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown
-- `claude-bughunter/cbh-hunt-mfa-bypass` — "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password 
-- `claude-bughunter/cbh-hunt-misc` — Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports. Use when hunting m
-- `claude-bughunter/cbh-hunt-nextjs` — Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth
-- `claude-bughunter/cbh-hunt-nodejs` — Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Expr
-- `claude-bughunter/cbh-hunt-nosqli` — Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command
-- `claude-bughunter/cbh-hunt-ntlm-info` — "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous
-- `claude-bughunter/cbh-hunt-oauth` — Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting o
-- `claude-bughunter/cbh-hunt-open-redirect` — Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing ch
-- `claude-bughunter/cbh-hunt-race-condition` — Hunting skill for race condition vulnerabilities. Built from 12 public bug bounty reports including 
-- `claude-bughunter/cbh-hunt-rag-vector` — "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding W
-- `claude-bughunter/cbh-hunt-rce` — Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce
-- `claude-bughunter/cbh-hunt-saml` — "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Si
-- `claude-bughunter/cbh-hunt-session` — "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient
-- `claude-bughunter/cbh-hunt-shadow-api` — "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumer
-- `claude-bughunter/cbh-hunt-sharepoint` — Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous end
-- `claude-bughunter/cbh-hunt-source-leak` — Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeSc
-- `claude-bughunter/cbh-hunt-spa-api` — Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for br
-- `claude-bughunter/cbh-hunt-springboot` — Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, sh
-- `claude-bughunter/cbh-hunt-sqli` — Hunting skill for sqli vulnerabilities. Built from 12 public bug bounty reports including modern NoS
-- `claude-bughunter/cbh-hunt-ssrf` — Hunting skill for ssrf vulnerabilities. Built from 15 public bug bounty reports including AWS metada
-- `claude-bughunter/cbh-hunt-ssti` — "Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker
-- `claude-bughunter/cbh-hunt-subdomain` — Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Micros
-- `claude-bughunter/cbh-hunt-tls-network` — "Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expir
-- `claude-bughunter/cbh-hunt-websocket` — "Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin valida
-- `claude-bughunter/cbh-hunt-xss` — Hunting skill for xss vulnerabilities. Built from 174 public bug bounty reports. Use when hunting xs
-- `claude-bughunter/cbh-hunt-xxe` — Hunting skill for xxe vulnerabilities. Built from 10 public bug bounty reports including SVG-upload 
-- `claude-bughunter/cbh-ios-redteam-pipeline` — End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-
-- `claude-bughunter/cbh-m365-entra-attack` — Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user e
-- `claude-bughunter/cbh-meme-coin-audit` — Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP
-- `claude-bughunter/cbh-mid-engagement-ir-detection` — Methodology for detecting client SOC patches, attacker activity, and security-state changes that occ
-- `claude-bughunter/cbh-offensive-osint` — "Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlis
-- `claude-bughunter/cbh-okta-attack` — Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentic
-- `claude-bughunter/cbh-osint-methodology` — "Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments. 
-- `claude-bughunter/cbh-recon-scope-triage` — Triage ASM/recon output for ownership before testing — separate the target's real assets from namesp
-- `claude-bughunter/cbh-redteam-mindset` — Red-team operator discipline — the mindset corrections that separate offensive testing from defensiv
-- `claude-bughunter/cbh-redteam-report-template` — Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impa
-- `claude-bughunter/cbh-report-writing` — Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelin
-- `claude-bughunter/cbh-security-arsenal` — Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditi
-- `claude-bughunter/cbh-supply-chain-attack-recon` — External recon for software supply-chain attack surface — package-namespace squatting candidates, de
-- `claude-bughunter/cbh-triage-validation` — Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission g
-- `claude-bughunter/cbh-vmware-vcenter-attack` — VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE
-- `claude-bughunter/cbh-web2-recon` — Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery
-- `claude-bughunter/cbh-web3-audit` — Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete p
-- `claude-bughunter/overview` — Claude-BugHunter skill bundle (elementalsouls/Claude-BugHunter, MIT code / CC BY 4.0 content, 7,120 
+- `claude-bughunter/cbh-apk-redteam-pipeline` — End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret
+- `claude-bughunter/cbh-bb-local-toolkit` — Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, t
+- `claude-bughunter/cbh-bb-methodology` — Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator 
+- `claude-bughunter/cbh-bug-bounty` — Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for s
+- `claude-bughunter/cbh-cloud-iam-deep` — Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege anal
+- `claude-bughunter/cbh-enterprise-vpn-attack` — External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto
+- `claude-bughunter/cbh-evidence-hygiene` — Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotatio
+- `claude-bughunter/cbh-hunt-api-misconfig` — Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:a
+- `claude-bughunter/cbh-hunt-aspnet` — Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-patte
+- `claude-bughunter/cbh-hunt-ato` — Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects toke
+- `claude-bughunter/cbh-hunt-auth-bypass` — Hunting skill for auth bypass vulnerabilities. Built from 12 public bug bounty reports across SAML XSW / parser-differential (GitHub Enterpr
+- `claude-bughunter/cbh-hunt-brute-force` — Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, u
+- `claude-bughunter/cbh-hunt-business-logic` — Hunting skill for business logic vulnerabilities. Built from 12 public bug bounty reports. Covers coupon-race-stacking (Instacart, Stripe, R
+- `claude-bughunter/cbh-hunt-cache-poison` — Hunting skill for cache poison vulnerabilities. Built from 10 public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-
+- `claude-bughunter/cbh-hunt-captcha-bypass` — Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA to
+- `claude-bughunter/cbh-hunt-cicd` — Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted ru
+- `claude-bughunter/cbh-hunt-clickjacking` — Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick vi
+- `claude-bughunter/cbh-hunt-cloud-misconfig` — Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), permissive bucket policies (PutObjectAcl pub
+- `claude-bughunter/cbh-hunt-cors` — Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs p
+- `claude-bughunter/cbh-hunt-csrf` — Hunting skill for csrf vulnerabilities. Built from 15 public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain b
+- `claude-bughunter/cbh-hunt-deserialization` — Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby
+- `claude-bughunter/cbh-hunt-dispatch` — Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack skills, and loads the Red Team or WAPT ski
+- `claude-bughunter/cbh-hunt-dom` — Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check
+- `claude-bughunter/cbh-hunt-exceptional-conditions` — Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byt
+- `claude-bughunter/cbh-hunt-file-upload` — Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques)
+- `claude-bughunter/cbh-hunt-fintech-graphql` — Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/
+- `claude-bughunter/cbh-hunt-forgot-password` — Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for val
+- `claude-bughunter/cbh-hunt-graphql` — Hunting skill for graphql vulnerabilities. Built from 12 public bug bounty reports across IDOR via node() / GID, mutation IDOR including AI/
+- `claude-bughunter/cbh-hunt-grpc` — Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on inter
+- `claude-bughunter/cbh-hunt-host-header` — Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host
+- `claude-bughunter/cbh-hunt-html-injection` — Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbit
+- `claude-bughunter/cbh-hunt-http-smuggling` — Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end server disagree on where one request ends and 
+- `claude-bughunter/cbh-hunt-idor` — Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting idor on any target.
+- `claude-bughunter/cbh-hunt-jwt-crypto` — Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any iden
+- `claude-bughunter/cbh-hunt-k8s` — Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 23
+- `claude-bughunter/cbh-hunt-laravel` — Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon d
+- `claude-bughunter/cbh-hunt-ldap` — Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-s
+- `claude-bughunter/cbh-hunt-lfi` — Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain R
+- `claude-bughunter/cbh-hunt-llm-ai` — Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (O
+- `claude-bughunter/cbh-hunt-mfa-bypass` — Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA c
+- `claude-bughunter/cbh-hunt-misc` — Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports. Use when hunting misc on any target.
+- `claude-bughunter/cbh-hunt-nextjs` — Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cach
+- `claude-bughunter/cbh-hunt-nodejs` — Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_
+- `claude-bughunter/cbh-hunt-nosqli` — Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data
+- `claude-bughunter/cbh-hunt-ntlm-info` — Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetB
+- `claude-bughunter/cbh-hunt-oauth` — Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target.
+- `claude-bughunter/cbh-hunt-open-redirect` — Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains. URL parameter manipulation, JavaSc
+- `claude-bughunter/cbh-hunt-race-condition` — Hunting skill for race condition vulnerabilities. Built from 12 public bug bounty reports including modern HTTP/2 single-packet attack cases
+- `claude-bughunter/cbh-hunt-rag-vector` — Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning 
+- `claude-bughunter/cbh-hunt-rce` — Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce on any target.
+- `claude-bughunter/cbh-hunt-saml` — Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed elemen
+- `claude-bughunter/cbh-hunt-session` — Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change
+- `claude-bughunter/cbh-hunt-shadow-api` — Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/b
+- `claude-bughunter/cbh-hunt-sharepoint` — Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, l
+- `claude-bughunter/cbh-hunt-source-leak` — Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON en
+- `claude-bughunter/cbh-hunt-spa-api` — Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentica
+- `claude-bughunter/cbh-hunt-springboot` — Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpE
+- `claude-bughunter/cbh-hunt-sqli` — Hunting skill for sqli vulnerabilities. Built from 12 public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911
+- `claude-bughunter/cbh-hunt-ssrf` — Hunting skill for ssrf vulnerabilities. Built from 15 public bug bounty reports including AWS metadata SSRF (HackerOne $25k Analytics PDF, S
+- `claude-bughunter/cbh-hunt-ssti` — Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker (Java), ERB (Rails), Spring, Velocity, M
+- `claude-bughunter/cbh-hunt-subdomain` — Hunting skill for subdomain takeover vulnerabilities. Includes modern provider fingerprints — Microsoft Azure DevOps `cloudapp.azure.com` re
+- `claude-bughunter/cbh-hunt-tls-network` — Hunt TLS/SSL and DNS misconfigurations — missing HSTS (downgrade attack), weak cipher suites, expired/invalid certificates, mTLS bypass, mis
+- `claude-bughunter/cbh-hunt-websocket` — Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message 
+- `claude-bughunter/cbh-hunt-xss` — Hunting skill for xss vulnerabilities. Built from 174 public bug bounty reports. Use when hunting xss on any target. For markup injection th
+- `claude-bughunter/cbh-hunt-xxe` — Hunting skill for xxe vulnerabilities. Built from 10 public bug bounty reports including SVG-upload XXE, Office-doc (PPTX/DOCX) XXE, SOAP XX
+- `claude-bughunter/cbh-ios-redteam-pipeline` — End-to-end iOS red-team pipeline — IPA acquisition (App Store extraction, TestFlight, enterprise/ad-hoc sideload), class-dump/Hopper/Ghidra 
+- `claude-bughunter/cbh-m365-entra-attack` — Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening statu
+- `claude-bughunter/cbh-meme-coin-audit` — Meme coin and token security audit — rug pull detection (honeypot, hidden mint, fee manipulation, LP lock bypass), Solana SPL token analysis
+- `claude-bughunter/cbh-mid-engagement-ir-detection` — Methodology for detecting client SOC patches, attacker activity, and security-state changes that occur DURING a red-team engagement — and co
+- `claude-bughunter/cbh-offensive-osint` — Operational arsenal for authorized external red-team and bug-bounty recon. Concrete probes, wordlists, regexes, dorks, curl one-liners for: 
+- `claude-bughunter/cbh-okta-attack` — Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration
+- `claude-bughunter/cbh-osint-methodology` — Plan and run OSINT for authorized red-team reconnaissance and external attack-surface assessments. Use for seed discovery, asset expansion a
+- `claude-bughunter/cbh-recon-scope-triage` — Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise. Automated recon key
+- `claude-bughunter/cbh-redteam-mindset` — Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT. Built from authorized red-team w
+- `claude-bughunter/cbh-redteam-report-template` — Client-facing red-team deliverable format — codifies the Subject / Observations / Description / Impact / Recommendation / PoC structure used
+- `claude-bughunter/cbh-report-writing` — Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scori
+- `claude-bughunter/cbh-security-arsenal` — Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditionally-valid-with-chain table. Use when 
+- `claude-bughunter/cbh-supply-chain-attack-recon` — External recon for software supply-chain attack surface — package-namespace squatting candidates, dependency-confusion vulnerabilities, GitH
+- `claude-bughunter/cbh-triage-validation` — Finding validation before writing any report — 7-Question Gate (all 7 questions), 4 pre-submission gates, always-rejected list, conditionall
+- `claude-bughunter/cbh-vmware-vcenter-attack` — VMware vSphere / vCenter Server external attack matrix — version fingerprinting, the high-impact CVE chain (CVE-2021-21972 vRealize unauth f
+- `claude-bughunter/cbh-web2-recon` — Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, wa
+- `claude-bughunter/cbh-web3-audit` — Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentr
+- `claude-bughunter/overview` — Claude-BugHunter skill bundle (elementalsouls/Claude-BugHunter, MIT code / CC BY 4.0 content, 7,120 stars) — 82 hunting + methodology skills
 
-## curated (1)
+## curated (4)
 
 - `curated/idor-critical-chain` — Use when hunting IDOR/authz bugs or upgrading IDOR severity.
+- `curated/sc-audit-orchestrator` — Use for Solidity repo audits with parallel agent passes.
+- `curated/web3-audit-kill-signals` — Use when picking a DeFi/Web3 bounty target to hunt.
+- `curated/wooyun-business-logic` — Use for web business-logic hunting (WooYun corpus).
 
 ## osmedeus-expert (1)
 
-- `osmedeus-expert/osmedeus-expert` — "Expert guide for the Osmedeus security automation workflow engine. Use when: (1) writing or editing
+- `osmedeus-expert/osmedeus-expert` — Expert guide for the Osmedeus security automation workflow engine. Use when: (1) writing or editing YAML workflows (modules and flows), (2) 
 
 ## securitytesting (1)
 
-- `securitytesting/bug-bounty-hunting-checklist` — Practical web app bug bounty hunting checklist from The-XSS-Rat/SecurityTesting — strategy, recon, a
+- `securitytesting/bug-bounty-hunting-checklist` — Practical web app bug bounty hunting checklist from The-XSS-Rat/SecurityTesting — strategy, recon, auth/session, SQLi, XSS (stored/reflected
 
 ## shannon (1)
 
-- `shannon/shannon` — Use Shannon documentation when the user asks to run Shannon, assess an application, or manage a Shan
+- `shannon/shannon` — Use Shannon documentation when the user asks to run Shannon, assess an application, or manage a Shannon scan.
 
 ## strix (9)
 
-- `strix/application-security-testing` — Application security testing (AppSec) across a whole product with Strix — decide which asset needs w
-- `strix/ci-security-scanning-with-strix` — Add security scanning to CI/CD with Strix — GitHub Actions, GitLab CI, or any pipeline — so every pu
-- `strix/find-security-vulnerabilities-in-code` — Find security vulnerabilities in a codebase or repository with Strix — a white-box AI security revie
-- `strix/fix-security-vulnerabilities-with-strix` — Fix security vulnerabilities found by a Strix pentest (open-source CLI or app.strix.ai cloud) — tria
-- `strix/managed-pentesting-with-strix` — Run a managed pentest of a web app, API, repository, or local workspace on the app.strix.ai platform
-- `strix/owasp-top-10-testing` — Test an application against the OWASP Top 10 with Strix — autonomous AI agents that attempt real exp
-- `strix/penetration-testing-with-strix` — Pentest a web app, API, codebase, repository, URL, domain, or IP with Strix — autonomous AI penetrat
-- `strix/strix-api-security-testing` — Security-test a REST, GraphQL, or gRPC API with Strix — autonomous agents that enumerate endpoints f
-- `strix/web-app-penetration-testing` — Pentest a web app or website end to end — black-box testing of a live URL, staging environment, or l
+- `strix/application-security-testing` — Application security testing (AppSec) across a whole product with Strix — decide which asset needs which test (source code, running web app,
+- `strix/ci-security-scanning-with-strix` — Add security scanning to CI/CD with Strix — GitHub Actions, GitLab CI, or any pipeline — so every pull request gets a diff-scoped AI pentest
+- `strix/find-security-vulnerabilities-in-code` — Find security vulnerabilities in a codebase or repository with Strix — a white-box AI security review that reads your source, reasons about 
+- `strix/fix-security-vulnerabilities-with-strix` — Fix security vulnerabilities found by a Strix pentest (open-source CLI or app.strix.ai cloud) — triage by severity, patch the root cause rat
+- `strix/managed-pentesting-with-strix` — Run a managed pentest of a web app, API, repository, or local workspace on the app.strix.ai platform with the `strix cloud` CLI or REST API 
+- `strix/owasp-top-10-testing` — Test an application against the OWASP Top 10 with Strix — autonomous AI agents that attempt real exploits for each category of the current O
+- `strix/penetration-testing-with-strix` — Pentest a web app, API, codebase, repository, URL, domain, or IP with Strix — autonomous AI penetration testing that exploits and proves vul
+- `strix/strix-api-security-testing` — Security-test a REST, GraphQL, or gRPC API with Strix — autonomous agents that enumerate endpoints from an OpenAPI/GraphQL schema (or by cra
+- `strix/web-app-penetration-testing` — Pentest a web app or website end to end — black-box testing of a live URL, staging environment, or local dev server that finds and exploits 
