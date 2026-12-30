@@ -1,12 +1,12 @@
 # Bug bounty skills
 
-> Status: frozen training and duplicate-check corpus. This repo is kept complete on purpose as reference material; active development moved to its successor, vulnexgg. New skills land there, not here.
+> Status: training and duplicate-check corpus, plus curated additions. The bulk of this repo is kept complete on purpose as reference material; active machine development lives in its successor, vulnexgg, and selected curated skills land in both places.
 
 A collection of skills for learning bug bounty hunting, gathered from open-source repos and put in one place with notes on the recon tools that go with them. It is a library and a set of notes, not a scanner and not a submit button.
 
 ## What is inside
 
-945 skills, in nine groups:
+946 skills, in nine groups:
 
 - skills/anthropic-cybersecurity/ holds 818 structured cybersecurity skills across 29 domains, mapped to MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF, and MITRE F3. This is the reference shelf. When a hunt touches a specific domain, the playbook for it is usually already written here.
 - skills/claude-bughunter/ holds 83 skills for bug hunting and external red-team work, with 681 disclosed-report patterns across 24 vulnerability classes, plus an overview folder with the usage guide. This is the set to reach for first when hunting.
@@ -16,7 +16,7 @@ A collection of skills for learning bug bounty hunting, gathered from open-sourc
 - skills/osmedeus-expert/ holds 1 skill for driving the Osmedeus recon engine.
 - skills/securitytesting/ holds 1 skill: the web-application hunting checklist from The-XSS-Rat/SecurityTesting, 18 sections from strategy and recon through XSS, SQLi, SSRF, and chaining. Use it to plan coverage before a hunt.
 - skills/bitsec/ holds 2 skills from Bitsec-AI: web3-audit-corpus, the open dataset of 12,767 public audits and 175,640 findings (2015–2026) to use as a reference library before a hunt, and scabench, the benchmark for scoring AI audit agents on 31 real contest projects with the Nethermind AuditAgent scoring algorithm. The Bittensor and subnet repos from the same org were skipped.
-- skills/curated/ holds 4 original skills written from live hunt lessons (start with idor-critical-chain: the IDOR-to-Critical upgrade playbook). INDEX.md lists every skill with its description.
+- skills/curated/ holds 5 original skills written from live hunt lessons (start with idor-critical-chain: the IDOR-to-Critical upgrade playbook; browser-agent-hunting is the Playwright-pattern exploration playbook, with its runnable lane in vulnexgg). INDEX.md lists every skill with its description.
 
 
 

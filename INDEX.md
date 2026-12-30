@@ -943,8 +943,9 @@ Auto-generated: one line per skill. Browse before digging into folders.
 - `claude-bughunter/cbh-web3-audit` — Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentr
 - `claude-bughunter/overview` — Claude-BugHunter skill bundle (elementalsouls/Claude-BugHunter, MIT code / CC BY 4.0 content, 7,120 stars) — 82 hunting + methodology skills
 
-## curated (4)
+## curated (5)
 
+- `curated/browser-agent-hunting` — Use when exploring an in-scope web target with a Playwright-pattern browser agent, own test accounts, scope and egress gates, HAR capture, and hashed screenshot evidence.
 - `curated/idor-critical-chain` — Use when hunting IDOR/authz bugs or upgrading IDOR severity.
 - `curated/sc-audit-orchestrator` — Use for Solidity repo audits with parallel agent passes.
 - `curated/web3-audit-kill-signals` — Use when picking a DeFi/Web3 bounty target to hunt.
