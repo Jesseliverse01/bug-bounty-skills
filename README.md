@@ -26,7 +26,7 @@ Every skill folder keeps its own license file and an audit verdict file from the
 
 Work the phases in order: quiet recon, fingerprinting, hunting, validating, reporting. Pick a skill by phase, not by name, using INDEX.md. Run the recon tools first and read what they return before touching anything else.
 
-Agents start at AGENTS.md for routing and gates, SOUL.md for voice and stance. Drafts follow DESIGN.md, the humanized writing standard. QUALITY.md holds the agent quality standard and the self-learning loop: tools/humanize_learn.py records masked edit, lint, and outcome lessons, tools/hunt_learn.py records hunt outcomes, duplicate checks, and owner corrections, both in ledgers outside this repo.
+Agents start at AGENTS.md for routing and gates, SOUL.md for voice and stance. Drafts follow DESIGN.md, the humanized writing standard. QUALITY.md holds the agent quality standard and the self-learning loop: tools/humanize_learn.py records masked edit, lint, and outcome lessons, tools/hunt_learn.py records hunt outcomes, duplicate checks, and owner corrections, both in ledgers outside this repo. tools/privy_wallet.py plans and validates Privy connect-wallet flows for hunts that need one, embedded email one-time code, external wallet, or a scoped session signer, with own test accounts inside program scope. It dials nothing on its own; live connect stays labelled NOT RUN until the owner runs it, and evidence records with the wallet address stay outside this repo.
 
 The rules that matter most are short. Only test targets you are authorized to test, inside a published program scope. A finding without a reproduction is a note, not a report. Nothing here files a report for you; reports go through your own account on the bounty platform.
 

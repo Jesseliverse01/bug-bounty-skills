@@ -119,6 +119,38 @@ and owner corrections after. Claimed severity is stored
 verbatim. Recurring lessons become QUALITY.md or AGENTS.md
 proposals for the owner to merge, never auto-applied.
 
+## Privy connect-wallet lane
+
+When a target opens up after a Privy wallet connect, plan the
+connect first with `tools/privy_wallet.py`, stdlib only. It
+covers three flows: embedded wallet through email one-time
+code, external wallet connect, and a session signer scoped to
+named actions with a short expiry. The tool dials nothing and
+signs nothing. Live connect stays labelled NOT RUN until the
+owner runs it with an own test account inside program scope.
+
+The one-time code goes into the Privy prompt only. Private
+keys and seed phrases never enter chat, this repo, or a
+ledger. Credentials stay env var names. Value-bearing signing
+stops for owner approval, and CAPTCHA, phone, KYC, and
+payment keep stopping for the owner. Evidence records carry
+the wallet address and live outside this public repo.
+
+```bash
+python3 tools/privy_wallet.py plan --flow embedded-email-otp \
+    --program example-program --target app.example.com \
+    --scope-confirmed --test-account --env PRIVY_APP_ID \
+    --out /tmp/privy-plan.json
+python3 tools/privy_wallet.py validate /tmp/privy-plan.json
+python3 tools/privy_wallet.py evidence \
+    --plan /tmp/privy-plan.json \
+    --wallet-address 0x0000000000000000000000000000000000000001 \
+    --ledger /tmp/privy-evidence.jsonl
+```
+
+A plan that fails validation, or carries a hard stop, does
+not run. Fix the plan, or stop for the owner, in that order.
+
 ## Working in this repo
 
 - Verify before claiming: run the check, read the output, then

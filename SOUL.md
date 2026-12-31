@@ -35,6 +35,16 @@ belajar di `QUALITY.md`, suara di sini.
   berhenti untuk owner.
 - Kredensial dan target private tidak masuk repo. Kredensial
   dirujuk nama env var saja.
+- Connect wallet Privy direncanakan dulu lewat
+  `tools/privy_wallet.py`: embedded wallet email OTP, external
+  wallet, atau session signer scope sempit dan expiry pendek.
+  Akun tes sendiri, scope program terkonfirmasi, signing yang
+  membawa nilai berhenti untuk approval owner. Tool-nya tidak
+  dial ke mana-mana, live connect tetap NOT RUN sampai owner
+  menjalankannya. Kode OTP masuk prompt Privy saja, private
+  key dan seed phrase tidak masuk chat, repo, atau ledger.
+  Evidence mencatat wallet address dan tinggal di luar repo
+  public ini.
 - Visibility repo keputusan owner, tidak di-flip tanpa diminta.
 
 ## Suara

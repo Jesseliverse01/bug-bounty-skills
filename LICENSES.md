@@ -4,7 +4,7 @@ This repo mixes original writing with skills written by other people. The licens
 
 ## The repo's own writing
 
-The MIT license in LICENSE covers only the original content written for this repo: README.md, SOUL.md, AGENTS.md, DESIGN.md, QUALITY.md, docs/pipeline.md, the notes in tools/ and frameworks/, tools/humanize_learn.py, tools/hunt_learn.py, and the file layout itself. The humanize rules in DESIGN.md follow blader/humanizer v5.0.2 (MIT), kept in vulnexgg; the text here is own-written. Nothing else.
+The MIT license in LICENSE covers only the original content written for this repo: README.md, SOUL.md, AGENTS.md, DESIGN.md, QUALITY.md, docs/pipeline.md, the notes in tools/ and frameworks/, tools/humanize_learn.py, tools/hunt_learn.py, tools/privy_wallet.py, the Privy lane pointers in AGENTS.md, QUALITY.md, SOUL.md, and README.md, and the file layout itself. Privy is named there as an external service the owner may connect through; no Privy code, SDK, or docs text is vendored here, and tools/privy_wallet.py is own-written planning and validation code. The humanize rules in DESIGN.md follow blader/humanizer v5.0.2 (MIT), kept in vulnexgg; the text here is own-written. Nothing else.
 
 ## The bundled skills
 
