@@ -24,6 +24,7 @@ start, in which order, and which gates never skip.
   historical findings, `tools/non-dupe-stack.md` for the
   pre-hunt check.
 - Voice and stance: `SOUL.md`. Draft writing: `DESIGN.md`.
+- Agent quality and the learning loop: `QUALITY.md`.
 
 Read the skill before running its steps. Check the audit
 verdict in the skill folder, because some skills are reference
@@ -98,6 +99,25 @@ DESIGN.md proposals for the owner to merge, never auto-applied.
 The ledger lives outside this public repo with the hunt
 records. Pending reports stay out of the outcome denominator,
 bounced is never-submitted.
+
+Hunting learns the same way through `tools/hunt_learn.py`,
+stdlib only, under the standard in `QUALITY.md`:
+
+```bash
+python3 tools/hunt_learn.py recall LEDGER "web2 idor session"
+python3 tools/hunt_learn.py record-dupe LEDGER pre clean
+python3 tools/hunt_learn.py record-hunt LEDGER accepted \
+    --bug-class idor --severity high \
+    --dupe-pre --dupe-post --proof --negctl
+python3 tools/hunt_learn.py record-correction LEDGER "owner words"
+python3 tools/hunt_learn.py stats LEDGER
+python3 tools/hunt_learn.py promote LEDGER
+```
+
+Recall before the hunt, record duplicate verdicts, outcome,
+and owner corrections after. Claimed severity is stored
+verbatim. Recurring lessons become QUALITY.md or AGENTS.md
+proposals for the owner to merge, never auto-applied.
 
 ## Working in this repo
 

@@ -26,7 +26,7 @@ Every skill folder keeps its own license file and an audit verdict file from the
 
 Work the phases in order: quiet recon, fingerprinting, hunting, validating, reporting. Pick a skill by phase, not by name, using INDEX.md. Run the recon tools first and read what they return before touching anything else.
 
-Agents start at AGENTS.md for routing and gates, SOUL.md for voice and stance. Drafts follow DESIGN.md, the humanized writing standard, with the self-learning loop in tools/humanize_learn.py recording masked edit, lint, and outcome lessons outside this repo.
+Agents start at AGENTS.md for routing and gates, SOUL.md for voice and stance. Drafts follow DESIGN.md, the humanized writing standard. QUALITY.md holds the agent quality standard and the self-learning loop: tools/humanize_learn.py records masked edit, lint, and outcome lessons, tools/hunt_learn.py records hunt outcomes, duplicate checks, and owner corrections, both in ledgers outside this repo.
 
 The rules that matter most are short. Only test targets you are authorized to test, inside a published program scope. A finding without a reproduction is a note, not a report. Nothing here files a report for you; reports go through your own account on the bounty platform.
 
